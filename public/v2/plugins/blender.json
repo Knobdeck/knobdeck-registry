@@ -4,35 +4,42 @@
   "name": "Blender",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.1.0",
-    "released": "2026-11-23T16:25:50Z",
+    "version": "1.2.0",
+    "released": "2026-11-29T10:55:56Z",
     "platforms": {
       "linux": {
         "id": "blender-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.1.0/blender_linux_1.1.0.knobdeck",
-        "sha256": "a19f4dc6af0d0606e42ff45661dc6e0695e56b50ea588985f60798cb734c451a",
-        "size": 309992,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.2.0/blender_linux_1.2.0.knobdeck",
+        "sha256": "2123ed8ca7a695be5d5b999ef2b9e11b0fc6d8f4fdb96811a72260a3769489f4",
+        "size": 315370,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/blender-linux/readme.md"
       },
       "macos": {
         "id": "blender-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.1.0/blender_macos_1.1.0.knobdeck",
-        "sha256": "9d4f0896d2165839c595f46acce64d7c691c71257b8047b697004fc6fe86afc2",
-        "size": 558046,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.2.0/blender_macos_1.2.0.knobdeck",
+        "sha256": "e0d2e6987bde22af19e8dfee3ed98f8d44e0642a7b928aca2c9c1abb52159dbc",
+        "size": 566615,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/blender-macos/readme.md"
       },
       "windows": {
         "id": "blender-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.1.0/blender_windows_1.1.0.knobdeck",
-        "sha256": "f55fe9d3ef8e73d60d791b4bad015ee889b92d313e969246291ab7a2501ef7b1",
-        "size": 214832,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.2.0/blender_windows_1.2.0.knobdeck",
+        "sha256": "85f44d7d40c791888596fa2f98d5098ff1e3301445367c885f28d5df4fd10d6b",
+        "size": 220455,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/blender-windows/readme.md"
       }
     }
   },
-  "changelog": "- Declares the KnobDeck add-on for Blender, so KnobDeck shows where to get it and whether it is connected.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.2.0",
+      "tag": "blender-v1.2.0",
+      "released": "2026-11-29T10:55:56Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.1.0",
       "tag": "blender-v1.1.0",
@@ -100,6 +107,24 @@
       "max": 10000,
       "step": 1,
       "unit": null
+    },
+    "frame-dial": {
+      "type": "dial",
+      "label": "Frame (dial)",
+      "icon": "film",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Frames per tick",
+          "default": "1"
+        }
+      ]
     },
     "jump-start": {
       "type": "button",
@@ -360,6 +385,24 @@
       "step": 1,
       "unit": "px"
     },
+    "brush-size-dial": {
+      "type": "dial",
+      "label": "Brush Size (dial)",
+      "icon": "brush",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Pixels per tick",
+          "default": "5"
+        }
+      ]
+    },
     "brush-strength": {
       "type": "slider",
       "label": "Brush Strength",
@@ -381,6 +424,24 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "brush-strength-dial": {
+      "type": "dial",
+      "label": "Brush Strength (dial)",
+      "icon": "brush",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Percent per tick",
+          "default": "5"
+        }
+      ]
     },
     "transform": {
       "type": "slider",
@@ -424,6 +485,45 @@
       "max": 10000,
       "step": 0.01,
       "unit": null
+    },
+    "transform-dial": {
+      "type": "dial",
+      "label": "Object Transform (dial)",
+      "icon": "move-3d",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "property",
+          "type": "select",
+          "label": "Property",
+          "default": "location",
+          "options": [
+            "location",
+            "rotation",
+            "scale"
+          ]
+        },
+        {
+          "key": "axis",
+          "type": "select",
+          "label": "Axis",
+          "default": "x",
+          "options": [
+            "x",
+            "y",
+            "z"
+          ]
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step per tick"
+        }
+      ]
     }
   },
   "companions": [

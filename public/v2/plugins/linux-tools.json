@@ -4,21 +4,28 @@
   "name": "Linux Tools",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.5.3",
-    "released": "2026-11-25T10:05:57Z",
+    "version": "1.6.0",
+    "released": "2026-11-29T10:56:33Z",
     "platforms": {
       "linux": {
         "id": "linux-tools",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/linux-tools-v1.5.3/linux-tools_linux_1.5.3.knobdeck",
-        "sha256": "0fe40fd732ecddefdf87738a039f1eecdf80e8c8cadb46e904713b05a6b1ba77",
-        "size": 1107578,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/linux-tools-v1.6.0/linux-tools_linux_1.6.0.knobdeck",
+        "sha256": "f50a78104d08f4b9eda355c2ee84e3a54e6a7a24fa68ae7b0fa33c4f4709f7bc",
+        "size": 1117196,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/linux-tools/readme.md"
       }
     }
   },
-  "changelog": "- System Stats: a GPU input (shown for GPU) picks which GPU to show when the PC has several; one GPU needs no choice. Automatic follows the busiest. NVIDIA cards are no longer hidden by an idle AMD or Intel GPU.",
+  "changelog": "- Dial counterparts for App Volume, Device Volume and Display Brightness (for hardware dials: turn left / right changes the value by the step, a press mutes where there is a mute).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.6.0",
+      "tag": "linux-tools-v1.6.0",
+      "released": "2026-11-29T10:56:33Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.5.3",
       "tag": "linux-tools-v1.5.3",
@@ -1351,6 +1358,28 @@
       "step": 1,
       "unit": "%"
     },
+    "app-volume-dial": {
+      "type": "dial",
+      "label": "App Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "linux"
+      ],
+      "inputs": [
+        {
+          "key": "app",
+          "type": "select",
+          "label": "App",
+          "default": "__foreground__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
+    },
     "toggle-mic-mute": {
       "type": "toggle",
       "label": "Mute Microphone",
@@ -1560,6 +1589,38 @@
       "step": 1,
       "unit": "%"
     },
+    "device-volume-dial": {
+      "type": "dial",
+      "label": "Device Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "linux"
+      ],
+      "inputs": [
+        {
+          "key": "flow",
+          "type": "select",
+          "label": "Type",
+          "default": "output",
+          "options": [
+            "output",
+            "input"
+          ]
+        },
+        {
+          "key": "device",
+          "type": "select",
+          "label": "Device",
+          "default": "__default__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
+    },
     "brightness": {
       "type": "slider",
       "label": "Display Brightness",
@@ -1585,6 +1646,28 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Display Brightness (dial)",
+      "icon": "sun",
+      "platforms": [
+        "linux"
+      ],
+      "inputs": [
+        {
+          "key": "display",
+          "type": "select",
+          "label": "Display",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "set-brightness": {
       "type": "button",

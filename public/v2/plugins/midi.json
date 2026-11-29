@@ -4,35 +4,42 @@
   "name": "MIDI",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:31:48Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:56:39Z",
     "platforms": {
       "linux": {
         "id": "midi-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.0.1/midi_linux_1.0.1.knobdeck",
-        "sha256": "5249cbff91c7bfc9831db2961b4d5b3ac0b15bbf1bf8c042521c157da25a17a0",
-        "size": 318852,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.1.0/midi_linux_1.1.0.knobdeck",
+        "sha256": "ec55371887f8ce29a08e121dd0e39403cb8052d177b41bd2d3f78944b8338ed5",
+        "size": 324237,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/midi-linux/readme.md"
       },
       "macos": {
         "id": "midi-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.0.1/midi_macos_1.0.1.knobdeck",
-        "sha256": "b34a9fa4d58e3c2fdb8f6272033ae6d4c53199e5a7c7aed584d01e92d609516a",
-        "size": 574422,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.1.0/midi_macos_1.1.0.knobdeck",
+        "sha256": "51474637a47fd2cf36a89223e80f7ee50b973e6e74acfddf1dd012bc38349806",
+        "size": 584469,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/midi-macos/readme.md"
       },
       "windows": {
         "id": "midi-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.0.1/midi_windows_1.0.1.knobdeck",
-        "sha256": "5f784d9884c2ea58f96a16b34effe15c4cbcd7a0f51d4eff7f46a4d08fbc0a7c",
-        "size": 227646,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.1.0/midi_windows_1.1.0.knobdeck",
+        "sha256": "f69e41d5a81e18625ee3919cec71c3a49e84a0a7a2fcc27532bd3443da8fa5e3",
+        "size": 233082,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/midi-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). CC Dial is now CC Value (id `cc-value`); place it again on tiles that used the old one.",
   "setup": false,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "midi-v1.1.0",
+      "released": "2026-11-29T10:56:39Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "midi-v1.0.1",
@@ -243,9 +250,9 @@
         }
       ]
     },
-    "cc-dial": {
+    "cc-value": {
       "type": "slider",
-      "label": "CC Dial",
+      "label": "CC Value",
       "icon": "circle-gauge",
       "platforms": [
         "linux",
@@ -306,6 +313,66 @@
       "max": 127,
       "step": 1,
       "unit": null
+    },
+    "cc-value-dial": {
+      "type": "dial",
+      "label": "CC Value (dial)",
+      "icon": "circle-gauge",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "port",
+          "type": "select",
+          "label": "Send to",
+          "default": ""
+        },
+        {
+          "key": "channel",
+          "type": "select",
+          "label": "Channel",
+          "default": "1",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        {
+          "key": "controller",
+          "type": "text",
+          "label": "Controller (CC number)",
+          "default": "1"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step",
+          "default": "1"
+        },
+        {
+          "key": "feedback",
+          "type": "select",
+          "label": "Follow values from (optional)",
+          "default": "none"
+        }
+      ]
     },
     "program": {
       "type": "button",

@@ -4,28 +4,35 @@
   "name": "Streamlabs Desktop",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.1.1",
-    "released": "2026-11-19T13:32:29Z",
+    "version": "1.2.0",
+    "released": "2026-11-29T10:57:09Z",
     "platforms": {
       "macos": {
         "id": "streamlabs-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.1.1/streamlabs_macos_1.1.1.knobdeck",
-        "sha256": "9be6173ded38bf1ea24ab9c7ebabe2875fc24dd91f4a6fe9de22adc4a387378c",
-        "size": 1124714,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.2.0/streamlabs_macos_1.2.0.knobdeck",
+        "sha256": "eb6c9fa245826fa9bc12d1ad52e61b644e1425f9380d4424f77469c8e3db2cad",
+        "size": 1134264,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/streamlabs-macos/readme.md"
       },
       "windows": {
         "id": "streamlabs-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.1.1/streamlabs_windows_1.1.1.knobdeck",
-        "sha256": "76c562d4084cbcb50e3f25efeafe5dca26c5a9e42f98e6b25bd80367494852dc",
-        "size": 438545,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.2.0/streamlabs_windows_1.2.0.knobdeck",
+        "sha256": "357c90fb0a1dda3a46165168fd56658bdad65a42abc22e1ffda252668f8a2794",
+        "size": 444317,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/streamlabs-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": true,
   "versions": [
+    {
+      "version": "1.2.0",
+      "tag": "streamlabs-v1.2.0",
+      "released": "2026-11-29T10:57:09Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.1.1",
       "tag": "streamlabs-v1.1.1",
@@ -236,6 +243,28 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "audio-volume-dial": {
+      "type": "dial",
+      "label": "Audio Source Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "source",
+          "type": "select",
+          "label": "Audio source"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     }
   },
   "companions": []

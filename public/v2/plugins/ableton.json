@@ -4,28 +4,35 @@
   "name": "Ableton Live",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.1.0",
-    "released": "2026-11-23T16:25:47Z",
+    "version": "1.2.0",
+    "released": "2026-11-29T10:55:51Z",
     "platforms": {
       "macos": {
         "id": "ableton-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ableton-v1.1.0/ableton_macos_1.1.0.knobdeck",
-        "sha256": "ab1952f7c9f3d70b6de519c9bf7ab2ce0236932be0725c0e24df8fe1716a2732",
-        "size": 2242283,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ableton-v1.2.0/ableton_macos_1.2.0.knobdeck",
+        "sha256": "3f130f6edd7a252bd867b18985748e538c0db1927b049e8d03854ec69a6d3732",
+        "size": 2253158,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ableton-macos/readme.md"
       },
       "windows": {
         "id": "ableton-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ableton-v1.1.0/ableton_windows_1.1.0.knobdeck",
-        "sha256": "4707f75050c81dec376f9a8fb25531334ccaaaf24311ef3318a1353316c15589",
-        "size": 1018331,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ableton-v1.2.0/ableton_windows_1.2.0.knobdeck",
+        "sha256": "5739a33ee4578e04180ac67addbbda3e56cfe0dc5e9550eec019276fe2370b58",
+        "size": 1022681,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ableton-windows/readme.md"
       }
     }
   },
-  "changelog": "- Declares the KnobDeck Remote Script, so KnobDeck shows where to get it and whether it is connected.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). Select Track (dial) and Select Scene (dial) lost the word \"(dial)\".",
   "setup": true,
   "versions": [
+    {
+      "version": "1.2.0",
+      "tag": "ableton-v1.2.0",
+      "released": "2026-11-29T10:55:51Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.1.0",
       "tag": "ableton-v1.1.0",
@@ -321,6 +328,23 @@
       "step": 0.1,
       "unit": "BPM"
     },
+    "tempo-dial": {
+      "type": "dial",
+      "label": "Tempo (dial)",
+      "icon": "gauge",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "BPM per tick",
+          "default": "1"
+        }
+      ]
+    },
     "previous-locator": {
       "type": "button",
       "label": "Previous Locator",
@@ -372,6 +396,23 @@
       "step": 0.1,
       "unit": "dB"
     },
+    "master-volume-dial": {
+      "type": "dial",
+      "label": "Master Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "dB per tick",
+          "default": "1"
+        }
+      ]
+    },
     "track-volume": {
       "type": "slider",
       "label": "Track Volume",
@@ -399,6 +440,29 @@
       "step": 0.1,
       "unit": "dB"
     },
+    "track-volume-dial": {
+      "type": "dial",
+      "label": "Track Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "track",
+          "type": "select",
+          "label": "Track",
+          "default": "selected"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "dB per tick",
+          "default": "1"
+        }
+      ]
+    },
     "track-pan": {
       "type": "slider",
       "label": "Track Pan",
@@ -425,6 +489,29 @@
       "max": 50,
       "step": 1,
       "unit": null
+    },
+    "track-pan-dial": {
+      "type": "dial",
+      "label": "Track Pan (dial)",
+      "icon": "move-horizontal",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "track",
+          "type": "select",
+          "label": "Track",
+          "default": "selected"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Pan per tick",
+          "default": "2"
+        }
+      ]
     },
     "mute": {
       "type": "toggle",
@@ -552,7 +639,7 @@
     },
     "select-track": {
       "type": "slider",
-      "label": "Select Track (dial)",
+      "label": "Select Track",
       "icon": "list-music",
       "platforms": [
         "macos",
@@ -564,9 +651,19 @@
       "step": 1,
       "unit": null
     },
+    "select-track-dial": {
+      "type": "dial",
+      "label": "Select Track (dial)",
+      "icon": "list-music",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": []
+    },
     "select-scene": {
       "type": "slider",
-      "label": "Select Scene (dial)",
+      "label": "Select Scene",
       "icon": "rows-3",
       "platforms": [
         "macos",
@@ -577,6 +674,16 @@
       "max": 999,
       "step": 1,
       "unit": null
+    },
+    "select-scene-dial": {
+      "type": "dial",
+      "label": "Select Scene (dial)",
+      "icon": "rows-3",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": []
     },
     "tracks-wheel": {
       "type": "wheel",
@@ -703,6 +810,64 @@
       "step": 1,
       "unit": "%"
     },
+    "device-parameter-dial": {
+      "type": "dial",
+      "label": "Device Parameter (dial)",
+      "icon": "sliders-horizontal",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "slot",
+          "type": "select",
+          "label": "Parameter",
+          "default": "1",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "key": "bank",
+          "type": "select",
+          "label": "Bank",
+          "default": "follow",
+          "options": [
+            "follow",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Percent per tick",
+          "default": "2"
+        }
+      ]
+    },
     "selected-parameter": {
       "type": "slider",
       "label": "Selected Parameter",
@@ -723,6 +888,23 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "selected-parameter-dial": {
+      "type": "dial",
+      "label": "Selected Parameter (dial)",
+      "icon": "sliders-horizontal",
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Percent per tick",
+          "default": "2"
+        }
+      ]
     },
     "previous-bank": {
       "type": "button",

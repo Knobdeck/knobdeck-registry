@@ -2,6 +2,1158 @@
   "id": "usb-camera",
   "versions": [
     {
+      "version": "1.1.0",
+      "tag": "usb-camera-v1.1.0",
+      "released": "2026-11-29T10:57:17Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "usb-camera",
+        "version": "1.1.0",
+        "name": "USB Camera",
+        "summary": "Webcam sliders and switches for every control the camera supports: brightness, white balance, exposure, focus, zoom, pan and tilt.",
+        "tags": [
+          "Streaming",
+          "Camera"
+        ],
+        "featured": false,
+        "sort": 113
+      },
+      "platforms": {
+        "linux": {
+          "id": "usb-camera-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/usb-camera-v1.1.0/usb-camera_linux_1.1.0.knobdeck",
+          "sha256": "b511d163183f25c278093645db1dde0cb64f132df202a6552f2e4d792c09c7df",
+          "size": 299536,
+          "file": "usb-camera_linux_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/usb-camera-v1.1.0/usb-camera_linux_readme.md",
+          "readmeFile": "usb-camera_linux_readme.md",
+          "name": "USB Camera",
+          "description": "Webcam controls: brightness, contrast, white balance, exposure, focus, zoom, pan and tilt, for every control the camera supports.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "usb-camera-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/usb-camera-v1.1.0/usb-camera_windows_1.1.0.knobdeck",
+          "sha256": "d642808a64e1d5352ddf357ab8abdc838d8112091acc3c7e3c27275f8a5b3a47",
+          "size": 199871,
+          "file": "usb-camera_windows_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/usb-camera-v1.1.0/usb-camera_windows_readme.md",
+          "readmeFile": "usb-camera_windows_readme.md",
+          "name": "USB Camera",
+          "description": "Webcam controls: brightness, contrast, white balance, exposure, focus, zoom, pan and tilt, for every control the camera supports.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "brightness": {
+          "type": "slider",
+          "label": "Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "brightness-dial": {
+          "type": "dial",
+          "label": "Brightness (dial)",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "contrast": {
+          "type": "slider",
+          "label": "Contrast",
+          "icon": "contrast",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "contrast-dial": {
+          "type": "dial",
+          "label": "Contrast (dial)",
+          "icon": "contrast",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "saturation": {
+          "type": "slider",
+          "label": "Saturation",
+          "icon": "droplet",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "saturation-dial": {
+          "type": "dial",
+          "label": "Saturation (dial)",
+          "icon": "droplet",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "hue": {
+          "type": "slider",
+          "label": "Hue",
+          "icon": "palette",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "hue-dial": {
+          "type": "dial",
+          "label": "Hue (dial)",
+          "icon": "palette",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "sharpness": {
+          "type": "slider",
+          "label": "Sharpness",
+          "icon": "triangle",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "sharpness-dial": {
+          "type": "dial",
+          "label": "Sharpness (dial)",
+          "icon": "triangle",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "gamma": {
+          "type": "slider",
+          "label": "Gamma",
+          "icon": "sun-dim",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "gamma-dial": {
+          "type": "dial",
+          "label": "Gamma (dial)",
+          "icon": "sun-dim",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "gain": {
+          "type": "slider",
+          "label": "Gain",
+          "icon": "gauge",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "gain-dial": {
+          "type": "dial",
+          "label": "Gain (dial)",
+          "icon": "gauge",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "backlight": {
+          "type": "slider",
+          "label": "Backlight Compensation",
+          "icon": "sun-medium",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "backlight-dial": {
+          "type": "dial",
+          "label": "Backlight Compensation (dial)",
+          "icon": "sun-medium",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "white-balance": {
+          "type": "slider",
+          "label": "White Balance",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "white-balance-dial": {
+          "type": "dial",
+          "label": "White Balance (dial)",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "exposure": {
+          "type": "slider",
+          "label": "Exposure",
+          "icon": "aperture",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "exposure-dial": {
+          "type": "dial",
+          "label": "Exposure (dial)",
+          "icon": "aperture",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "focus": {
+          "type": "slider",
+          "label": "Focus",
+          "icon": "focus",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "focus-dial": {
+          "type": "dial",
+          "label": "Focus (dial)",
+          "icon": "focus",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "zoom": {
+          "type": "slider",
+          "label": "Zoom",
+          "icon": "zoom-in",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "zoom-dial": {
+          "type": "dial",
+          "label": "Zoom (dial)",
+          "icon": "zoom-in",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "pan": {
+          "type": "slider",
+          "label": "Pan",
+          "icon": "move-horizontal",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "pan-dial": {
+          "type": "dial",
+          "label": "Pan (dial)",
+          "icon": "move-horizontal",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "tilt": {
+          "type": "slider",
+          "label": "Tilt",
+          "icon": "move-vertical",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "tilt-dial": {
+          "type": "dial",
+          "label": "Tilt (dial)",
+          "icon": "move-vertical",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "roll": {
+          "type": "slider",
+          "label": "Roll",
+          "icon": "rotate-cw",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "roll-dial": {
+          "type": "dial",
+          "label": "Roll (dial)",
+          "icon": "rotate-cw",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "iris": {
+          "type": "slider",
+          "label": "Iris",
+          "icon": "circle-dot",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "iris-dial": {
+          "type": "dial",
+          "label": "Iris (dial)",
+          "icon": "circle-dot",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "auto-exposure": {
+          "type": "toggle",
+          "label": "Auto Exposure",
+          "icon": "video",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "video-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "video"
+            }
+          ]
+        },
+        "auto-white-balance": {
+          "type": "toggle",
+          "label": "Auto White Balance",
+          "icon": "video",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "video-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "video"
+            }
+          ]
+        },
+        "autofocus": {
+          "type": "toggle",
+          "label": "Autofocus",
+          "icon": "video",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "video-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "video"
+            }
+          ]
+        },
+        "auto-hue": {
+          "type": "toggle",
+          "label": "Auto Hue",
+          "icon": "video",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "video-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "video"
+            }
+          ]
+        },
+        "control": {
+          "type": "slider",
+          "label": "Camera Control",
+          "icon": "sliders-horizontal",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "control",
+              "type": "select",
+              "label": "Control"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "control-dial": {
+          "type": "dial",
+          "label": "Camera Control (dial)",
+          "icon": "sliders-horizontal",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "control",
+              "type": "select",
+              "label": "Control"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "switch": {
+          "type": "toggle",
+          "label": "Camera Switch",
+          "icon": "toggle-right",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "control",
+              "type": "select",
+              "label": "Control"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "toggle-left"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "toggle-right"
+            }
+          ]
+        },
+        "option": {
+          "type": "button",
+          "label": "Camera Option",
+          "icon": "list",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "control",
+              "type": "select",
+              "label": "Control"
+            },
+            {
+              "key": "direction",
+              "type": "select",
+              "label": "Each press",
+              "default": "next",
+              "options": [
+                "next",
+                "previous"
+              ]
+            }
+          ]
+        },
+        "set": {
+          "type": "button",
+          "label": "Set Camera Control",
+          "icon": "sliders-horizontal",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "control",
+              "type": "select",
+              "label": "Control"
+            },
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Position (%)",
+              "default": "50"
+            }
+          ]
+        },
+        "reset": {
+          "type": "button",
+          "label": "Reset Camera Control",
+          "icon": "rotate-ccw",
+          "platforms": [
+            "linux",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "camera",
+              "type": "select",
+              "label": "Camera",
+              "default": "__first__"
+            },
+            {
+              "key": "control",
+              "type": "select",
+              "label": "Control",
+              "default": ""
+            },
+            {
+              "key": "all",
+              "type": "checkbox",
+              "label": "Reset every control of the camera"
+            }
+          ]
+        }
+      },
+      "setup": false,
+      "uses": []
+    },
+    {
       "version": "1.0.0",
       "tag": "usb-camera-v1.0.0",
       "released": "2026-11-28T17:35:51Z",

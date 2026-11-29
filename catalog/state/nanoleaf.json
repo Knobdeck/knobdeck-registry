@@ -2,6 +2,273 @@
   "id": "nanoleaf",
   "versions": [
     {
+      "version": "1.1.0",
+      "tag": "nanoleaf-v1.1.0",
+      "released": "2026-11-29T10:56:45Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "nanoleaf",
+        "version": "1.1.0",
+        "name": "Nanoleaf",
+        "summary": "Nanoleaf panels and lightstrips: power, brightness, color temperature, color, effects.",
+        "tags": [
+          "Lighting",
+          "Smart home"
+        ],
+        "sort": 29
+      },
+      "platforms": {
+        "linux": {
+          "id": "nanoleaf-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_linux_1.1.0.knobdeck",
+          "sha256": "0376e096fd6673623b77593bc3dc44661bcae4496adb717bdb815d2fccf9a3e5",
+          "size": 2882288,
+          "file": "nanoleaf_linux_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_linux_readme.md",
+          "readmeFile": "nanoleaf_linux_readme.md",
+          "name": "Nanoleaf",
+          "description": "Nanoleaf Shapes, Elements, Canvas, Lines and lightstrips: power, brightness, color temperature, color and effects.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "nanoleaf-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_macos_1.1.0.knobdeck",
+          "sha256": "bbd446570089c70f5a4554c9631db94b0661085d9b8445e205a59460bcaf1746",
+          "size": 3515281,
+          "file": "nanoleaf_macos_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_macos_readme.md",
+          "readmeFile": "nanoleaf_macos_readme.md",
+          "name": "Nanoleaf",
+          "description": "Nanoleaf Shapes, Elements, Canvas, Lines and lightstrips: power, brightness, color temperature, color and effects.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "nanoleaf-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_windows_1.1.0.knobdeck",
+          "sha256": "3251f1a3fac7119eee297c93f7f24c20e482586100647fa044138668f351a98d",
+          "size": 1667146,
+          "file": "nanoleaf_windows_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_windows_readme.md",
+          "readmeFile": "nanoleaf_windows_readme.md",
+          "name": "Nanoleaf",
+          "description": "Nanoleaf Shapes, Elements, Canvas, Lines and lightstrips: power, brightness, color temperature, color and effects.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "power": {
+          "type": "toggle",
+          "label": "Power",
+          "icon": "lightbulb",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "lightbulb-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "lightbulb"
+            }
+          ]
+        },
+        "brightness": {
+          "type": "slider",
+          "label": "Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "brightness-dial": {
+          "type": "dial",
+          "label": "Brightness (dial)",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "temperature": {
+          "type": "slider",
+          "label": "Color Temperature",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (K)",
+              "default": "100"
+            }
+          ],
+          "min": 1200,
+          "max": 6500,
+          "step": 100,
+          "unit": "K"
+        },
+        "temperature-dial": {
+          "type": "dial",
+          "label": "Color Temperature (dial)",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (K)",
+              "default": "100"
+            }
+          ]
+        },
+        "set-color": {
+          "type": "button",
+          "label": "Set Color",
+          "icon": "palette",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "color",
+              "type": "text",
+              "label": "Color (#RRGGBB)",
+              "default": "#FF8800"
+            }
+          ]
+        },
+        "effect": {
+          "type": "button",
+          "label": "Play Effect",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "effect",
+              "type": "select",
+              "label": "Effect"
+            }
+          ]
+        },
+        "effects-wheel": {
+          "type": "wheel",
+          "label": "Effects Wheel",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.0.1",
       "tag": "nanoleaf-v1.0.1",
       "released": "2026-11-19T13:31:54Z",

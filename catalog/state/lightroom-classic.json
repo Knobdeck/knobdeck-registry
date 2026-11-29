@@ -2,6 +2,1713 @@
   "id": "lightroom-classic",
   "versions": [
     {
+      "version": "1.2.0",
+      "tag": "lightroom-classic-v1.2.0",
+      "released": "2026-11-29T10:56:30Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). Rating (dial) is now Rating Stars (id `rating-stars`); place it again on tiles that used the old one. A dial turn on a Develop slider resets it on a press, as the slider does.",
+      "meta": {
+        "dir": "lightroom-classic",
+        "version": "1.2.0",
+        "name": "Lightroom Classic",
+        "summary": "Every Develop slider on a dial with its live value, plus modules, photos, flags, ratings, labels and undo, through the KnobDeck plug-in.",
+        "tags": [
+          "Photo",
+          "Creative"
+        ],
+        "featured": false,
+        "sort": 111
+      },
+      "platforms": {
+        "macos": {
+          "id": "lightroom-classic-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lightroom-classic-v1.2.0/lightroom-classic_macos_1.2.0.knobdeck",
+          "sha256": "0e377d8d77390bd3215d0fb330a3dfbfb09758fcc28651ae8423e714cdfb97df",
+          "size": 2312337,
+          "file": "lightroom-classic_macos_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lightroom-classic-v1.2.0/lightroom-classic_macos_readme.md",
+          "readmeFile": "lightroom-classic_macos_readme.md",
+          "name": "Lightroom Classic",
+          "description": "Lightroom Classic on the dial: every Develop slider with its live value (press to reset), modules, next / previous photo, flags, ratings, colour labels, rotate, copy / paste settings, auto tone, undo and before / after, through the KnobDeck plug-in for Lightroom.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "lightroom-classic-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lightroom-classic-v1.2.0/lightroom-classic_windows_1.2.0.knobdeck",
+          "sha256": "991c8719eeff3919b1b55bbd5f7f0425720111c82dbd26d0f4d50646a6eb6062",
+          "size": 1056681,
+          "file": "lightroom-classic_windows_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lightroom-classic-v1.2.0/lightroom-classic_windows_readme.md",
+          "readmeFile": "lightroom-classic_windows_readme.md",
+          "name": "Lightroom Classic",
+          "description": "Lightroom Classic on the dial: every Develop slider with its live value (press to reset), modules, next / previous photo, flags, ratings, colour labels, rotate, copy / paste settings, auto tone, undo and before / after, through the KnobDeck plug-in for Lightroom.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "temperature": {
+          "type": "slider",
+          "label": "Temp",
+          "icon": "thermometer",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": 2000,
+          "max": 50000,
+          "step": 1,
+          "unit": "K"
+        },
+        "temperature-dial": {
+          "type": "dial",
+          "label": "Temp (dial)",
+          "icon": "thermometer",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "tint": {
+          "type": "slider",
+          "label": "Tint",
+          "icon": "droplet",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -150,
+          "max": 150,
+          "step": 1,
+          "unit": null
+        },
+        "tint-dial": {
+          "type": "dial",
+          "label": "Tint (dial)",
+          "icon": "droplet",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "exposure": {
+          "type": "slider",
+          "label": "Exposure",
+          "icon": "sun",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -5,
+          "max": 5,
+          "step": 0.05,
+          "unit": "EV"
+        },
+        "exposure-dial": {
+          "type": "dial",
+          "label": "Exposure (dial)",
+          "icon": "sun",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "contrast": {
+          "type": "slider",
+          "label": "Contrast",
+          "icon": "contrast",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "contrast-dial": {
+          "type": "dial",
+          "label": "Contrast (dial)",
+          "icon": "contrast",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "highlights": {
+          "type": "slider",
+          "label": "Highlights",
+          "icon": "sun-medium",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "highlights-dial": {
+          "type": "dial",
+          "label": "Highlights (dial)",
+          "icon": "sun-medium",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "shadows": {
+          "type": "slider",
+          "label": "Shadows",
+          "icon": "moon",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "shadows-dial": {
+          "type": "dial",
+          "label": "Shadows (dial)",
+          "icon": "moon",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "whites": {
+          "type": "slider",
+          "label": "Whites",
+          "icon": "circle",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "whites-dial": {
+          "type": "dial",
+          "label": "Whites (dial)",
+          "icon": "circle",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "blacks": {
+          "type": "slider",
+          "label": "Blacks",
+          "icon": "circle-dot",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "blacks-dial": {
+          "type": "dial",
+          "label": "Blacks (dial)",
+          "icon": "circle-dot",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "texture": {
+          "type": "slider",
+          "label": "Texture",
+          "icon": "grip",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "texture-dial": {
+          "type": "dial",
+          "label": "Texture (dial)",
+          "icon": "grip",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "clarity": {
+          "type": "slider",
+          "label": "Clarity",
+          "icon": "focus",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "clarity-dial": {
+          "type": "dial",
+          "label": "Clarity (dial)",
+          "icon": "focus",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "dehaze": {
+          "type": "slider",
+          "label": "Dehaze",
+          "icon": "cloud-fog",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "dehaze-dial": {
+          "type": "dial",
+          "label": "Dehaze (dial)",
+          "icon": "cloud-fog",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "vibrance": {
+          "type": "slider",
+          "label": "Vibrance",
+          "icon": "palette",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "vibrance-dial": {
+          "type": "dial",
+          "label": "Vibrance (dial)",
+          "icon": "palette",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "saturation": {
+          "type": "slider",
+          "label": "Saturation",
+          "icon": "paintbrush",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "saturation-dial": {
+          "type": "dial",
+          "label": "Saturation (dial)",
+          "icon": "paintbrush",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "develop-slider": {
+          "type": "slider",
+          "label": "Develop Slider",
+          "icon": "sliders-horizontal",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "param",
+              "type": "select",
+              "label": "Setting",
+              "default": "Exposure",
+              "options": [
+                "Temperature",
+                "Tint",
+                "Exposure",
+                "Contrast",
+                "Highlights",
+                "Shadows",
+                "Whites",
+                "Blacks",
+                "Texture",
+                "Clarity",
+                "Dehaze",
+                "Vibrance",
+                "Saturation",
+                "ParametricHighlights",
+                "ParametricLights",
+                "ParametricDarks",
+                "ParametricShadows",
+                "ParametricShadowSplit",
+                "ParametricMidtoneSplit",
+                "ParametricHighlightSplit",
+                "HueAdjustmentRed",
+                "HueAdjustmentOrange",
+                "HueAdjustmentYellow",
+                "HueAdjustmentGreen",
+                "HueAdjustmentAqua",
+                "HueAdjustmentBlue",
+                "HueAdjustmentPurple",
+                "HueAdjustmentMagenta",
+                "SaturationAdjustmentRed",
+                "SaturationAdjustmentOrange",
+                "SaturationAdjustmentYellow",
+                "SaturationAdjustmentGreen",
+                "SaturationAdjustmentAqua",
+                "SaturationAdjustmentBlue",
+                "SaturationAdjustmentPurple",
+                "SaturationAdjustmentMagenta",
+                "LuminanceAdjustmentRed",
+                "LuminanceAdjustmentOrange",
+                "LuminanceAdjustmentYellow",
+                "LuminanceAdjustmentGreen",
+                "LuminanceAdjustmentAqua",
+                "LuminanceAdjustmentBlue",
+                "LuminanceAdjustmentPurple",
+                "LuminanceAdjustmentMagenta",
+                "SplitToningShadowHue",
+                "SplitToningShadowSaturation",
+                "ColorGradeShadowLum",
+                "ColorGradeMidtoneHue",
+                "ColorGradeMidtoneSat",
+                "ColorGradeMidtoneLum",
+                "SplitToningHighlightHue",
+                "SplitToningHighlightSaturation",
+                "ColorGradeHighlightLum",
+                "ColorGradeGlobalHue",
+                "ColorGradeGlobalSat",
+                "ColorGradeGlobalLum",
+                "ColorGradeBlending",
+                "SplitToningBalance",
+                "Sharpness",
+                "SharpenRadius",
+                "SharpenDetail",
+                "SharpenEdgeMasking",
+                "LuminanceSmoothing",
+                "LuminanceNoiseReductionDetail",
+                "LuminanceNoiseReductionContrast",
+                "ColorNoiseReduction",
+                "ColorNoiseReductionDetail",
+                "ColorNoiseReductionSmoothness",
+                "LensProfileDistortionScale",
+                "LensProfileVignettingScale",
+                "LensManualDistortionAmount",
+                "VignetteAmount",
+                "VignetteMidpoint",
+                "DefringePurpleAmount",
+                "DefringePurpleHueLo",
+                "DefringePurpleHueHi",
+                "DefringeGreenAmount",
+                "DefringeGreenHueLo",
+                "DefringeGreenHueHi",
+                "PerspectiveVertical",
+                "PerspectiveHorizontal",
+                "PerspectiveRotate",
+                "PerspectiveAspect",
+                "PerspectiveScale",
+                "PerspectiveX",
+                "PerspectiveY",
+                "PostCropVignetteAmount",
+                "PostCropVignetteMidpoint",
+                "PostCropVignetteRoundness",
+                "PostCropVignetteFeather",
+                "PostCropVignetteHighlightContrast",
+                "GrainAmount",
+                "GrainSize",
+                "GrainFrequency",
+                "ShadowTint",
+                "RedHue",
+                "RedSaturation",
+                "GreenHue",
+                "GreenSaturation",
+                "BlueHue",
+                "BlueSaturation"
+              ]
+            },
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "develop-slider-dial": {
+          "type": "dial",
+          "label": "Develop Slider (dial)",
+          "icon": "sliders-horizontal",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "param",
+              "type": "select",
+              "label": "Setting",
+              "default": "Exposure",
+              "options": [
+                "Temperature",
+                "Tint",
+                "Exposure",
+                "Contrast",
+                "Highlights",
+                "Shadows",
+                "Whites",
+                "Blacks",
+                "Texture",
+                "Clarity",
+                "Dehaze",
+                "Vibrance",
+                "Saturation",
+                "ParametricHighlights",
+                "ParametricLights",
+                "ParametricDarks",
+                "ParametricShadows",
+                "ParametricShadowSplit",
+                "ParametricMidtoneSplit",
+                "ParametricHighlightSplit",
+                "HueAdjustmentRed",
+                "HueAdjustmentOrange",
+                "HueAdjustmentYellow",
+                "HueAdjustmentGreen",
+                "HueAdjustmentAqua",
+                "HueAdjustmentBlue",
+                "HueAdjustmentPurple",
+                "HueAdjustmentMagenta",
+                "SaturationAdjustmentRed",
+                "SaturationAdjustmentOrange",
+                "SaturationAdjustmentYellow",
+                "SaturationAdjustmentGreen",
+                "SaturationAdjustmentAqua",
+                "SaturationAdjustmentBlue",
+                "SaturationAdjustmentPurple",
+                "SaturationAdjustmentMagenta",
+                "LuminanceAdjustmentRed",
+                "LuminanceAdjustmentOrange",
+                "LuminanceAdjustmentYellow",
+                "LuminanceAdjustmentGreen",
+                "LuminanceAdjustmentAqua",
+                "LuminanceAdjustmentBlue",
+                "LuminanceAdjustmentPurple",
+                "LuminanceAdjustmentMagenta",
+                "SplitToningShadowHue",
+                "SplitToningShadowSaturation",
+                "ColorGradeShadowLum",
+                "ColorGradeMidtoneHue",
+                "ColorGradeMidtoneSat",
+                "ColorGradeMidtoneLum",
+                "SplitToningHighlightHue",
+                "SplitToningHighlightSaturation",
+                "ColorGradeHighlightLum",
+                "ColorGradeGlobalHue",
+                "ColorGradeGlobalSat",
+                "ColorGradeGlobalLum",
+                "ColorGradeBlending",
+                "SplitToningBalance",
+                "Sharpness",
+                "SharpenRadius",
+                "SharpenDetail",
+                "SharpenEdgeMasking",
+                "LuminanceSmoothing",
+                "LuminanceNoiseReductionDetail",
+                "LuminanceNoiseReductionContrast",
+                "ColorNoiseReduction",
+                "ColorNoiseReductionDetail",
+                "ColorNoiseReductionSmoothness",
+                "LensProfileDistortionScale",
+                "LensProfileVignettingScale",
+                "LensManualDistortionAmount",
+                "VignetteAmount",
+                "VignetteMidpoint",
+                "DefringePurpleAmount",
+                "DefringePurpleHueLo",
+                "DefringePurpleHueHi",
+                "DefringeGreenAmount",
+                "DefringeGreenHueLo",
+                "DefringeGreenHueHi",
+                "PerspectiveVertical",
+                "PerspectiveHorizontal",
+                "PerspectiveRotate",
+                "PerspectiveAspect",
+                "PerspectiveScale",
+                "PerspectiveX",
+                "PerspectiveY",
+                "PostCropVignetteAmount",
+                "PostCropVignetteMidpoint",
+                "PostCropVignetteRoundness",
+                "PostCropVignetteFeather",
+                "PostCropVignetteHighlightContrast",
+                "GrainAmount",
+                "GrainSize",
+                "GrainFrequency",
+                "ShadowTint",
+                "RedHue",
+                "RedSaturation",
+                "GreenHue",
+                "GreenSaturation",
+                "BlueHue",
+                "BlueSaturation"
+              ]
+            },
+            {
+              "key": "steps",
+              "type": "select",
+              "label": "Steps",
+              "default": "fine",
+              "options": [
+                "fine",
+                "lightroom"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step per tick",
+              "showIf": {
+                "key": "steps",
+                "equals": "fine"
+              }
+            },
+            {
+              "key": "reveal",
+              "type": "checkbox",
+              "label": "Show the setting's panel in Lightroom",
+              "default": true
+            }
+          ]
+        },
+        "status": {
+          "type": "button",
+          "label": "Lightroom Status",
+          "icon": "aperture",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "module": {
+          "type": "toggle",
+          "label": "Module",
+          "icon": "layout-grid",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "module",
+              "type": "select",
+              "label": "Module",
+              "default": "develop",
+              "options": [
+                "library",
+                "develop",
+                "map",
+                "book",
+                "slideshow",
+                "print",
+                "web"
+              ]
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Module",
+              "icon": "layout-grid"
+            },
+            {
+              "value": "on",
+              "label": "Current module",
+              "icon": "layout-dashboard"
+            }
+          ]
+        },
+        "module-wheel": {
+          "type": "wheel",
+          "label": "Modules",
+          "icon": "layout-grid",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "next-photo": {
+          "type": "button",
+          "label": "Next Photo",
+          "icon": "chevron-right",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "previous-photo": {
+          "type": "button",
+          "label": "Previous Photo",
+          "icon": "chevron-left",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "flag": {
+          "type": "toggle",
+          "label": "Flag",
+          "icon": "flag",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "flag",
+              "type": "select",
+              "label": "Flag",
+              "default": "pick",
+              "options": [
+                "pick",
+                "reject",
+                "none"
+              ]
+            }
+          ],
+          "states": [
+            {
+              "value": "none",
+              "label": "Unflagged",
+              "icon": "flag"
+            },
+            {
+              "value": "pick",
+              "label": "Picked",
+              "icon": "circle-check"
+            },
+            {
+              "value": "reject",
+              "label": "Rejected",
+              "icon": "circle-x"
+            }
+          ]
+        },
+        "rating": {
+          "type": "button",
+          "label": "Rating",
+          "icon": "star",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "rating",
+              "type": "select",
+              "label": "Rating",
+              "default": "5",
+              "options": [
+                "0",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "up",
+                "down"
+              ]
+            }
+          ]
+        },
+        "rating-stars": {
+          "type": "slider",
+          "label": "Rating Stars",
+          "icon": "star",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "unit": null
+        },
+        "rating-stars-dial": {
+          "type": "dial",
+          "label": "Rating Stars (dial)",
+          "icon": "star",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "color-label": {
+          "type": "toggle",
+          "label": "Color Label",
+          "icon": "tag",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "label",
+              "type": "select",
+              "label": "Label",
+              "default": "red",
+              "options": [
+                "red",
+                "yellow",
+                "green",
+                "blue",
+                "purple",
+                "none"
+              ]
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Label off",
+              "icon": "tag"
+            },
+            {
+              "value": "on",
+              "label": "Label on",
+              "icon": "tags"
+            }
+          ]
+        },
+        "rotate-left": {
+          "type": "button",
+          "label": "Rotate Left",
+          "icon": "rotate-ccw",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "rotate-right": {
+          "type": "button",
+          "label": "Rotate Right",
+          "icon": "rotate-cw",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "copy-settings": {
+          "type": "button",
+          "label": "Copy Settings",
+          "icon": "copy",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "paste-settings": {
+          "type": "button",
+          "label": "Paste Settings",
+          "icon": "clipboard-paste",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "reset-all": {
+          "type": "button",
+          "label": "Reset All Settings",
+          "icon": "rotate-ccw-square",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "auto-tone": {
+          "type": "button",
+          "label": "Auto Tone",
+          "icon": "wand-sparkles",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "auto-white-balance": {
+          "type": "button",
+          "label": "Auto White Balance",
+          "icon": "pipette",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "develop-view": {
+          "type": "button",
+          "label": "Before / After",
+          "icon": "columns-2",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "view",
+              "type": "select",
+              "label": "View",
+              "default": "toggle",
+              "options": [
+                "toggle",
+                "before_after_horiz",
+                "before_after_vert",
+                "before",
+                "loupe"
+              ]
+            }
+          ]
+        },
+        "develop-tool": {
+          "type": "button",
+          "label": "Develop Tool",
+          "icon": "crop",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "tool",
+              "type": "select",
+              "label": "Tool",
+              "default": "crop",
+              "options": [
+                "crop",
+                "healing",
+                "redeye",
+                "masking",
+                "loupe"
+              ]
+            }
+          ]
+        },
+        "show-panel": {
+          "type": "button",
+          "label": "Show Develop Panel",
+          "icon": "panel-right",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "panel",
+              "type": "select",
+              "label": "Panel",
+              "default": "adjustPanel",
+              "options": [
+                "adjustPanel",
+                "tonePanel",
+                "mixerPanel",
+                "colorGradingPanel",
+                "detailPanel",
+                "lensCorrectionsPanel",
+                "transformPanel",
+                "effectsPanel",
+                "calibratePanel"
+              ]
+            }
+          ]
+        },
+        "undo": {
+          "type": "button",
+          "label": "Undo",
+          "icon": "undo-2",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "redo": {
+          "type": "button",
+          "label": "Redo",
+          "icon": "redo-2",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.1.0",
       "tag": "lightroom-classic-v1.1.0",
       "released": "2026-11-23T16:25:59Z",

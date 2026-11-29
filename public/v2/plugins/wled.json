@@ -4,35 +4,42 @@
   "name": "WLED",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:34:11Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:57:28Z",
     "platforms": {
       "linux": {
         "id": "wled-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.0.1/wled_linux_1.0.1.knobdeck",
-        "sha256": "7ac372c185bfe67c688c8bbb7a796a802bd23fc453b227434cb2009fa57594b7",
-        "size": 1908512,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_linux_1.1.0.knobdeck",
+        "sha256": "c1f028a9c1aaa1ad50e814749cc771b0cb024cdf54dfcb49a5ebe11e0e587d00",
+        "size": 1911776,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/wled-linux/readme.md"
       },
       "macos": {
         "id": "wled-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.0.1/wled_macos_1.0.1.knobdeck",
-        "sha256": "9a24e638cce95ad5e4677a44456c970b498871d2ead53213ff5c9824dd10b33d",
-        "size": 3487966,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_macos_1.1.0.knobdeck",
+        "sha256": "95aa8916234eabd85916857f9bdc0026ed45beaa880bdb901cff81e4f78905c9",
+        "size": 3497126,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/wled-macos/readme.md"
       },
       "windows": {
         "id": "wled-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.0.1/wled_windows_1.0.1.knobdeck",
-        "sha256": "2a9d42c92778a82b5ebc825d3ab8318d3047bfb8e39d5b79eb00c6c13e852e83",
-        "size": 1655072,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_windows_1.1.0.knobdeck",
+        "sha256": "a644f5399e4c8c55217777882010114c43a61e59e0398fa64cb7d89a3616255f",
+        "size": 1659494,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/wled-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). The Effect slider is now Effect Index (`effect-index`; was `effect-dial`, \"Effect (dial)\"); re-pick it on a tile that used it.",
   "setup": true,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "wled-v1.1.0",
+      "released": "2026-11-29T10:57:28Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "wled-v1.0.1",
@@ -106,6 +113,30 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Brightness (dial)",
+      "icon": "sun",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "device",
+          "type": "select",
+          "label": "Device",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "set-brightness": {
       "type": "button",
@@ -201,9 +232,9 @@
         }
       ]
     },
-    "effect-dial": {
+    "effect-index": {
       "type": "slider",
-      "label": "Effect (dial)",
+      "label": "Effect Index",
       "icon": "sparkles",
       "platforms": [
         "linux",
@@ -228,6 +259,30 @@
       "max": 255,
       "step": 1,
       "unit": null
+    },
+    "effect-index-dial": {
+      "type": "dial",
+      "label": "Effect Index (dial)",
+      "icon": "sparkles",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "device",
+          "type": "select",
+          "label": "Device",
+          "default": "__all__"
+        },
+        {
+          "key": "segment",
+          "type": "select",
+          "label": "Segment",
+          "default": "selected"
+        }
+      ]
     },
     "effects-wheel": {
       "type": "wheel",
@@ -292,6 +347,36 @@
       "step": 1,
       "unit": "%"
     },
+    "speed-dial": {
+      "type": "dial",
+      "label": "Effect Speed (dial)",
+      "icon": "gauge",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "device",
+          "type": "select",
+          "label": "Device",
+          "default": "__all__"
+        },
+        {
+          "key": "segment",
+          "type": "select",
+          "label": "Segment",
+          "default": "selected"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
+    },
     "intensity": {
       "type": "slider",
       "label": "Effect Intensity",
@@ -325,6 +410,36 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "intensity-dial": {
+      "type": "dial",
+      "label": "Effect Intensity (dial)",
+      "icon": "flame",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "device",
+          "type": "select",
+          "label": "Device",
+          "default": "__all__"
+        },
+        {
+          "key": "segment",
+          "type": "select",
+          "label": "Segment",
+          "default": "selected"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "palette": {
       "type": "button",

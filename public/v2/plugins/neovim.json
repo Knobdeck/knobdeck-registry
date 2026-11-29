@@ -4,35 +4,42 @@
   "name": "Neovim",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:31:57Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:56:48Z",
     "platforms": {
       "linux": {
         "id": "neovim-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.0.1/neovim_linux_1.0.1.knobdeck",
-        "sha256": "33a8b348fd00a2c897241a09864f33c831ed4c87f77f96d43de97f301acc78d1",
-        "size": 987831,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.1.0/neovim_linux_1.1.0.knobdeck",
+        "sha256": "453330a383101703ddb4dcca5fed187f805a5cdd4edc21aa3cf2340fa139ec43",
+        "size": 995833,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/neovim-linux/readme.md"
       },
       "macos": {
         "id": "neovim-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.0.1/neovim_macos_1.0.1.knobdeck",
-        "sha256": "c4a4dc0e8052e27a57a549c8ead3a62a5f4a52544e7a917a55feefb43dbed5af",
-        "size": 742205,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.1.0/neovim_macos_1.1.0.knobdeck",
+        "sha256": "99d61ae3cf094804ce412803d6f391d5d0f451f82c4e51317d3c9c19c9102284",
+        "size": 752127,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/neovim-macos/readme.md"
       },
       "windows": {
         "id": "neovim-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.0.1/neovim_windows_1.0.1.knobdeck",
-        "sha256": "9149491960218b727ea4e898fe1208055878e2f4749a7bd292cdce6806998c29",
-        "size": 320238,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.1.0/neovim_windows_1.1.0.knobdeck",
+        "sha256": "a02e43de7aac8d0384b708109b9b88c5a8340626ae2100fa10b39946230e64d0",
+        "size": 324963,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/neovim-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "neovim-v1.1.0",
+      "released": "2026-11-29T10:56:48Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "neovim-v1.0.1",
@@ -140,6 +147,24 @@
       "max": 100,
       "step": 1,
       "unit": null
+    },
+    "buffers-dial": {
+      "type": "dial",
+      "label": "Switch Buffer (dial)",
+      "icon": "files",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "server",
+          "type": "combobox",
+          "label": "Neovim",
+          "default": "__auto__"
+        }
+      ]
     },
     "toggle-option": {
       "type": "toggle",

@@ -4,35 +4,42 @@
   "name": "Toolbox",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:32:41Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:57:15Z",
     "platforms": {
       "linux": {
         "id": "toolbox-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.0.1/toolbox_linux_1.0.1.knobdeck",
-        "sha256": "0e5bb23aeef2aefc48f84b1a0ac509f8875d4fda812ed6aa63dc480a46f98893",
-        "size": 415258,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.1.0/toolbox_linux_1.1.0.knobdeck",
+        "sha256": "2498d8b269f7679c2937201130cd93b97dc8cb3842c9e3c27b3e806db61a2c56",
+        "size": 421566,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/toolbox-linux/readme.md"
       },
       "macos": {
         "id": "toolbox-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.0.1/toolbox_macos_1.0.1.knobdeck",
-        "sha256": "4b66a512f78c922a09e12c824a9f5c6671d0408c10eb914954821f57934d11cc",
-        "size": 757870,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.1.0/toolbox_macos_1.1.0.knobdeck",
+        "sha256": "d65a6900224524302890f0de9dc8d8364e18998eed1b0490ba1fe6c7c6147462",
+        "size": 769120,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/toolbox-macos/readme.md"
       },
       "windows": {
         "id": "toolbox-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.0.1/toolbox_windows_1.0.1.knobdeck",
-        "sha256": "4b405eeb3ecaa6abeae9f7c7711a262a71680b52934238c8a08a13ff3c74eb26",
-        "size": 382101,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.1.0/toolbox_windows_1.1.0.knobdeck",
+        "sha256": "f90bce66ec0c163d40a6d26bff5674017b16e5e6e8accd13ed0e261e6587fa86",
+        "size": 387066,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/toolbox-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). Counter Dial is now Counter Value (id `counter-value`); place it again on tiles that used the old one.",
   "setup": false,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "toolbox-v1.1.0",
+      "released": "2026-11-29T10:57:15Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "toolbox-v1.0.1",
@@ -101,9 +108,9 @@
         }
       ]
     },
-    "counter-dial": {
+    "counter-value": {
       "type": "slider",
-      "label": "Counter Dial",
+      "label": "Counter Value",
       "icon": "hash",
       "platforms": [
         "linux",
@@ -128,6 +135,30 @@
       "max": 999999,
       "step": 1,
       "unit": null
+    },
+    "counter-value-dial": {
+      "type": "dial",
+      "label": "Counter Value (dial)",
+      "icon": "hash",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Counter name",
+          "default": "Counter"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Per tick",
+          "default": "1"
+        }
+      ]
     },
     "dice": {
       "type": "button",

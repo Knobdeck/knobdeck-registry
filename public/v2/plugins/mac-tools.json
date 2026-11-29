@@ -4,21 +4,28 @@
   "name": "macOS Tools",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.8.1",
-    "released": "2026-11-19T13:31:45Z",
+    "version": "1.9.0",
+    "released": "2026-11-29T10:56:36Z",
     "platforms": {
       "macos": {
         "id": "mac-tools",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mac-tools-v1.8.1/mac-tools_macos_1.8.1.knobdeck",
-        "sha256": "063378a446b88750537a4e082de5b463e4095f1059e0cbc05276a08e9fa5dbfa",
-        "size": 964989,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mac-tools-v1.9.0/mac-tools_macos_1.9.0.knobdeck",
+        "sha256": "d5b2fa1700992a9f9e88e95ff8fe87676be36ffb67b3598fd2e3e119e62f344a",
+        "size": 976949,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/mac-tools/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterparts for Microphone Level, Device Volume and Display Brightness (for hardware dials: turn left / right changes the value by the step, a press mutes where there is a mute).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.9.0",
+      "tag": "mac-tools-v1.9.0",
+      "released": "2026-11-29T10:56:36Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.8.1",
       "tag": "mac-tools-v1.8.1",
@@ -1138,6 +1145,22 @@
       "step": 1,
       "unit": "%"
     },
+    "mic-level-dial": {
+      "type": "dial",
+      "label": "Microphone Level (dial)",
+      "icon": "mic",
+      "platforms": [
+        "macos"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
+    },
     "output-device-wheel": {
       "type": "wheel",
       "label": "Output Device",
@@ -1326,6 +1349,38 @@
       "step": 1,
       "unit": "%"
     },
+    "device-volume-dial": {
+      "type": "dial",
+      "label": "Device Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "macos"
+      ],
+      "inputs": [
+        {
+          "key": "flow",
+          "type": "select",
+          "label": "Type",
+          "default": "output",
+          "options": [
+            "output",
+            "input"
+          ]
+        },
+        {
+          "key": "device",
+          "type": "select",
+          "label": "Device",
+          "default": "__default__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
+    },
     "brightness": {
       "type": "slider",
       "label": "Display Brightness",
@@ -1351,6 +1406,28 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Display Brightness (dial)",
+      "icon": "sun",
+      "platforms": [
+        "macos"
+      ],
+      "inputs": [
+        {
+          "key": "display",
+          "type": "select",
+          "label": "Display",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "set-brightness": {
       "type": "button",

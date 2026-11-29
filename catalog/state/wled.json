@@ -2,6 +2,551 @@
   "id": "wled",
   "versions": [
     {
+      "version": "1.1.0",
+      "tag": "wled-v1.1.0",
+      "released": "2026-11-29T10:57:28Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). The Effect slider is now Effect Index (`effect-index`; was `effect-dial`, \"Effect (dial)\"); re-pick it on a tile that used it.",
+      "meta": {
+        "dir": "wled",
+        "version": "1.1.0",
+        "name": "WLED",
+        "summary": "WLED LED strips: power, brightness, presets, effects with speed and intensity, palettes, color, segments.",
+        "tags": [
+          "Lighting",
+          "Smart home"
+        ],
+        "sort": 96
+      },
+      "platforms": {
+        "linux": {
+          "id": "wled-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_linux_1.1.0.knobdeck",
+          "sha256": "c1f028a9c1aaa1ad50e814749cc771b0cb024cdf54dfcb49a5ebe11e0e587d00",
+          "size": 1911776,
+          "file": "wled_linux_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_linux_readme.md",
+          "readmeFile": "wled_linux_readme.md",
+          "name": "WLED",
+          "description": "LED strips and matrices running WLED: power, brightness, presets, effects with speed and intensity, palettes, color and segments.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "wled-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_macos_1.1.0.knobdeck",
+          "sha256": "95aa8916234eabd85916857f9bdc0026ed45beaa880bdb901cff81e4f78905c9",
+          "size": 3497126,
+          "file": "wled_macos_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_macos_readme.md",
+          "readmeFile": "wled_macos_readme.md",
+          "name": "WLED",
+          "description": "LED strips and matrices running WLED: power, brightness, presets, effects with speed and intensity, palettes, color and segments.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "wled-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_windows_1.1.0.knobdeck",
+          "sha256": "a644f5399e4c8c55217777882010114c43a61e59e0398fa64cb7d89a3616255f",
+          "size": 1659494,
+          "file": "wled_windows_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_windows_readme.md",
+          "readmeFile": "wled_windows_readme.md",
+          "name": "WLED",
+          "description": "LED strips and matrices running WLED: power, brightness, presets, effects with speed and intensity, palettes, color and segments.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "power": {
+          "type": "toggle",
+          "label": "Power",
+          "icon": "lightbulb",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "lightbulb-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "lightbulb"
+            }
+          ]
+        },
+        "brightness": {
+          "type": "slider",
+          "label": "Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "brightness-dial": {
+          "type": "dial",
+          "label": "Brightness (dial)",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "set-brightness": {
+          "type": "button",
+          "label": "Set Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Brightness (%)",
+              "default": "50"
+            }
+          ]
+        },
+        "preset": {
+          "type": "button",
+          "label": "Preset",
+          "icon": "bookmark",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "preset",
+              "type": "select",
+              "label": "Preset"
+            }
+          ]
+        },
+        "presets-wheel": {
+          "type": "wheel",
+          "label": "Presets Wheel",
+          "icon": "bookmark",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            }
+          ]
+        },
+        "effect": {
+          "type": "button",
+          "label": "Effect",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            },
+            {
+              "key": "effect",
+              "type": "select",
+              "label": "Effect"
+            }
+          ]
+        },
+        "effect-index": {
+          "type": "slider",
+          "label": "Effect Index",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            }
+          ],
+          "min": 0,
+          "max": 255,
+          "step": 1,
+          "unit": null
+        },
+        "effect-index-dial": {
+          "type": "dial",
+          "label": "Effect Index (dial)",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            }
+          ]
+        },
+        "effects-wheel": {
+          "type": "wheel",
+          "label": "Effects Wheel",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            },
+            {
+              "key": "names",
+              "type": "text",
+              "label": "Effects (comma separated, optional)"
+            }
+          ]
+        },
+        "speed": {
+          "type": "slider",
+          "label": "Effect Speed",
+          "icon": "gauge",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "speed-dial": {
+          "type": "dial",
+          "label": "Effect Speed (dial)",
+          "icon": "gauge",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "intensity": {
+          "type": "slider",
+          "label": "Effect Intensity",
+          "icon": "flame",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "intensity-dial": {
+          "type": "dial",
+          "label": "Effect Intensity (dial)",
+          "icon": "flame",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "palette": {
+          "type": "button",
+          "label": "Palette",
+          "icon": "palette",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            },
+            {
+              "key": "palette",
+              "type": "select",
+              "label": "Palette"
+            }
+          ]
+        },
+        "set-color": {
+          "type": "button",
+          "label": "Set Color",
+          "icon": "paintbrush",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment",
+              "default": "selected"
+            },
+            {
+              "key": "color",
+              "type": "text",
+              "label": "Color (#RRGGBB)",
+              "default": "#FF8800"
+            },
+            {
+              "key": "slot",
+              "type": "select",
+              "label": "Color slot",
+              "default": "0",
+              "options": [
+                "0",
+                "1",
+                "2"
+              ]
+            }
+          ]
+        },
+        "select-segment": {
+          "type": "button",
+          "label": "Select Segment",
+          "icon": "layers",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device"
+            },
+            {
+              "key": "segment",
+              "type": "select",
+              "label": "Segment"
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.0.1",
       "tag": "wled-v1.0.1",
       "released": "2026-11-19T13:34:11Z",

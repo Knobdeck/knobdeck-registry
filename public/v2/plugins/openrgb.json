@@ -4,35 +4,42 @@
   "name": "OpenRGB",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:32:06Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:56:57Z",
     "platforms": {
       "linux": {
         "id": "openrgb-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.0.1/openrgb_linux_1.0.1.knobdeck",
-        "sha256": "69336810a4061c8cdc5c9eb8704275a4e07d9758d269e9137d0d3bf8b584ae1c",
-        "size": 487236,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_linux_1.1.0.knobdeck",
+        "sha256": "55f857c5d5879c19883e48478320bf87251ddf4face052880fe207eb2d4f521c",
+        "size": 493208,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/openrgb-linux/readme.md"
       },
       "macos": {
         "id": "openrgb-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.0.1/openrgb_macos_1.0.1.knobdeck",
-        "sha256": "c992c95ee858554787b5457764cab1da6b8ed5e66e528e2d320d3ff9640ec708",
-        "size": 888814,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_macos_1.1.0.knobdeck",
+        "sha256": "07077aa4f40df3ee897465186dc13f132142820adeb1a1ed1784bf3605d8f847",
+        "size": 898689,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/openrgb-macos/readme.md"
       },
       "windows": {
         "id": "openrgb-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.0.1/openrgb_windows_1.0.1.knobdeck",
-        "sha256": "4c1c133ced2a9737a16906bbeff7edcdbfa7d784d88ec9c1e1ee7e6ec48cc180",
-        "size": 311011,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_windows_1.1.0.knobdeck",
+        "sha256": "c1e3aae57cd97f3bc91c886a5a3617e3c658591968745c5a8fe2f0c5ad754ca6",
+        "size": 316526,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/openrgb-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": true,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "openrgb-v1.1.0",
+      "released": "2026-11-29T10:56:57Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "openrgb-v1.0.1",
@@ -128,6 +135,30 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Brightness (dial)",
+      "icon": "sun",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "device",
+          "type": "select",
+          "label": "Device",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     }
   },
   "companions": []

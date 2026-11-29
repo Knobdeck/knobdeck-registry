@@ -4,35 +4,42 @@
   "name": "Elgato Lights",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.1.2",
-    "released": "2026-11-19T13:31:12Z",
+    "version": "1.2.0",
+    "released": "2026-11-29T10:56:08Z",
     "platforms": {
       "linux": {
         "id": "elgato-lights-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.1.2/elgato-lights_linux_1.1.2.knobdeck",
-        "sha256": "3f7631371ca241126c189343d2570d1e9d83e7d73ef54eb307235a1631d78193",
-        "size": 1888720,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_linux_1.2.0.knobdeck",
+        "sha256": "88467ba03888f22acd1586a785e180b99306a64391d8a55aba92d6c710da64e3",
+        "size": 1891953,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/elgato-lights-linux/readme.md"
       },
       "macos": {
         "id": "elgato-lights-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.1.2/elgato-lights_macos_1.1.2.knobdeck",
-        "sha256": "de25ea5ecfa4c5e7775b16262fe5c118ad321e93387f899569202a300a1d5806",
-        "size": 3454246,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_macos_1.2.0.knobdeck",
+        "sha256": "b54f23fc212676f9572b6f1483b454f582369d06a474a8e45b6881801fadddc6",
+        "size": 3461836,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/elgato-lights-macos/readme.md"
       },
       "windows": {
         "id": "elgato-lights-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.1.2/elgato-lights_windows_1.1.2.knobdeck",
-        "sha256": "8e7d44978d9b740f04ebea50a5a09a60c898b9c9bd800515e346c9f6db21ab5b",
-        "size": 1637082,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_windows_1.2.0.knobdeck",
+        "sha256": "c389ad948e903bc8d962532b5311f1bde0db076092411167a669ffdacf8f529e",
+        "size": 1640830,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/elgato-lights-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": true,
   "versions": [
+    {
+      "version": "1.2.0",
+      "tag": "elgato-lights-v1.2.0",
+      "released": "2026-11-29T10:56:08Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.1.2",
       "tag": "elgato-lights-v1.1.2",
@@ -107,6 +114,30 @@
       "step": 1,
       "unit": "%"
     },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Brightness (dial)",
+      "icon": "sun",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "light",
+          "type": "select",
+          "label": "Light",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
+    },
     "set-brightness": {
       "type": "button",
       "label": "Set Brightness",
@@ -158,6 +189,30 @@
       "max": 7000,
       "step": 50,
       "unit": "K"
+    },
+    "temperature-dial": {
+      "type": "dial",
+      "label": "Temperature (dial)",
+      "icon": "thermometer",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "light",
+          "type": "select",
+          "label": "Light",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (K)",
+          "default": "100"
+        }
+      ]
     },
     "set-temperature": {
       "type": "button",

@@ -2,6 +2,291 @@
   "id": "hue",
   "versions": [
     {
+      "version": "1.2.0",
+      "tag": "hue-v1.2.0",
+      "released": "2026-11-29T10:56:24Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "hue",
+        "version": "1.2.0",
+        "name": "Philips Hue",
+        "summary": "Hue lights, rooms and scenes: power, brightness, color.",
+        "tags": [
+          "Lighting",
+          "Smart home"
+        ],
+        "sort": 28
+      },
+      "platforms": {
+        "linux": {
+          "id": "hue-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_linux_1.2.0.knobdeck",
+          "sha256": "93f1e9baaecebc0511de291b35a694d0d7ca0194d787f0e96952eef0c1f132c8",
+          "size": 2901092,
+          "file": "hue_linux_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_linux_readme.md",
+          "readmeFile": "hue_linux_readme.md",
+          "name": "Philips Hue",
+          "description": "Hue lights, rooms and zones: power, brightness, color temperature, color and scenes.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "hue-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_macos_1.2.0.knobdeck",
+          "sha256": "b71ac340903daedc87451dc69dbffec97b593e3f4f7c392c32c4309647353083",
+          "size": 3541316,
+          "file": "hue_macos_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_macos_readme.md",
+          "readmeFile": "hue_macos_readme.md",
+          "name": "Philips Hue",
+          "description": "Hue lights, rooms and zones: power, brightness, color temperature, color and scenes.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "hue-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_windows_1.2.0.knobdeck",
+          "sha256": "949ca5038b55aa3e42a55f0c1edaf5f1e9641b8be4e42ca2e9a565930913c786",
+          "size": 1683980,
+          "file": "hue_windows_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_windows_readme.md",
+          "readmeFile": "hue_windows_readme.md",
+          "name": "Philips Hue",
+          "description": "Hue lights, rooms and zones: power, brightness, color temperature, color and scenes.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "power": {
+          "type": "toggle",
+          "label": "Power",
+          "icon": "lightbulb",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "target",
+              "type": "select",
+              "label": "Light, room or zone",
+              "default": "group:0"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "lightbulb-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "lightbulb"
+            }
+          ]
+        },
+        "brightness": {
+          "type": "slider",
+          "label": "Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "target",
+              "type": "select",
+              "label": "Light, room or zone",
+              "default": "group:0"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "brightness-dial": {
+          "type": "dial",
+          "label": "Brightness (dial)",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "target",
+              "type": "select",
+              "label": "Light, room or zone",
+              "default": "group:0"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "set-brightness": {
+          "type": "button",
+          "label": "Set Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "target",
+              "type": "select",
+              "label": "Light, room or zone",
+              "default": "group:0"
+            },
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Brightness (%)",
+              "default": "50"
+            }
+          ]
+        },
+        "temperature": {
+          "type": "slider",
+          "label": "Color Temperature",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "target",
+              "type": "select",
+              "label": "Light, room or zone",
+              "default": "group:0"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (K)",
+              "default": "100"
+            }
+          ],
+          "min": 2000,
+          "max": 6500,
+          "step": 100,
+          "unit": "K"
+        },
+        "temperature-dial": {
+          "type": "dial",
+          "label": "Color Temperature (dial)",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "target",
+              "type": "select",
+              "label": "Light, room or zone",
+              "default": "group:0"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (K)",
+              "default": "100"
+            }
+          ]
+        },
+        "set-color": {
+          "type": "button",
+          "label": "Set Color",
+          "icon": "palette",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "target",
+              "type": "select",
+              "label": "Light, room or zone",
+              "default": "group:0"
+            },
+            {
+              "key": "color",
+              "type": "text",
+              "label": "Color (#RRGGBB)",
+              "default": "#FF8800"
+            }
+          ]
+        },
+        "scene": {
+          "type": "button",
+          "label": "Scene",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "scene",
+              "type": "select",
+              "label": "Scene"
+            }
+          ]
+        },
+        "scenes-wheel": {
+          "type": "wheel",
+          "label": "Scenes Wheel",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "room",
+              "type": "select",
+              "label": "Room or zone",
+              "default": "0"
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.1.1",
       "tag": "hue-v1.1.1",
       "released": "2026-11-19T13:31:36Z",

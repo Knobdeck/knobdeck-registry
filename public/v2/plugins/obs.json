@@ -4,35 +4,42 @@
   "name": "OBS Studio",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.4.0",
-    "released": "2026-11-19T11:04:12Z",
+    "version": "1.5.0",
+    "released": "2026-11-29T10:56:54Z",
     "platforms": {
       "linux": {
         "id": "obs-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.4.0/obs_linux_1.4.0.knobdeck",
-        "sha256": "7ef61b536a3b1cbed6d214882bf3f91ca2a999bbc874ab59fbfdc03f11a4b78f",
-        "size": 2196690,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.5.0/obs_linux_1.5.0.knobdeck",
+        "sha256": "aa5781abff27731367097fde739673c8e83f8f7e5747ed7c035e82b5978a8121",
+        "size": 2203262,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/obs-linux/readme.md"
       },
       "macos": {
         "id": "obs-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.4.0/obs_macos_1.4.0.knobdeck",
-        "sha256": "0fe91994eeb3190d73d10b9c576994c1bb08602f416894481057682eab7aec2f",
-        "size": 1243112,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.5.0/obs_macos_1.5.0.knobdeck",
+        "sha256": "437eaed16b4f6fd30758b01d184f237f8334ff54ba602a8b9c432c5fdf2147ac",
+        "size": 1253128,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/obs-macos/readme.md"
       },
       "windows": {
         "id": "obs-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.4.0/obs_windows_1.4.0.knobdeck",
-        "sha256": "e3a7e4332eebd14c6287987bb5133f6e732da69cd5bb92646d1568ac38eb557f",
-        "size": 503743,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.5.0/obs_windows_1.5.0.knobdeck",
+        "sha256": "e4931bceff3c26d1550aa4300ce05d7b86b5bc69636bd85f10f81ff8a9c93fdb",
+        "size": 509971,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/obs-windows/readme.md"
       }
     }
   },
-  "changelog": "- Split Recording: splits the running recording into a new file (`SplitRecordFile`; OBS 30.2 or\n  newer with Automatic File Splitting on, otherwise a clear error).\n- Set Text: sets a text source's text (`SetInputSettings`), placeholders expanded; the source\n  picker lists GDI+ and FreeType 2 text sources.\n- Stream / Record Time: a key showing the stream or recording timecode, updated every second.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": true,
   "versions": [
+    {
+      "version": "1.5.0",
+      "tag": "obs-v1.5.0",
+      "released": "2026-11-29T10:56:54Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.4.0",
       "tag": "obs-v1.4.0",
@@ -530,6 +537,29 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "source-volume-dial": {
+      "type": "dial",
+      "label": "Source Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "source",
+          "type": "select",
+          "label": "Audio Source"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "stats": {
       "type": "button",

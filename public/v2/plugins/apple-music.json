@@ -4,21 +4,28 @@
   "name": "Apple Music",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.2",
-    "released": "2026-11-25T05:29:59Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:55:53Z",
     "platforms": {
       "macos": {
         "id": "apple-music-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/apple-music-v1.0.2/apple-music_macos_1.0.2.knobdeck",
-        "sha256": "4d2d905a138b4dae708cf6409f7d76e7aedbbb9da7d3e3ee7b10b7ca0cf7caa6",
-        "size": 893334,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/apple-music-v1.1.0/apple-music_macos_1.1.0.knobdeck",
+        "sha256": "1db0abf32ac3d8dd999e7e0f0f62ced390dfe9d01082979edd9082c219c695fc",
+        "size": 902821,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/apple-music-macos/readme.md"
       }
     }
   },
-  "changelog": "- The Now Playing tile shows the artwork when there is one and otherwise your own icon, not a built-in music or pause icon.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "apple-music-v1.1.0",
+      "released": "2026-11-29T10:55:53Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.2",
       "tag": "apple-music-v1.0.2",
@@ -190,6 +197,22 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "volume-dial": {
+      "type": "dial",
+      "label": "Music Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "macos"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Percent per dial step",
+          "default": "5"
+        }
+      ]
     },
     "play-playlist": {
       "type": "button",

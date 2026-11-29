@@ -4,21 +4,28 @@
   "name": "Voicemeeter",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:32:50Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:57:20Z",
     "platforms": {
       "windows": {
         "id": "voicemeeter-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/voicemeeter-v1.0.1/voicemeeter_windows_1.0.1.knobdeck",
-        "sha256": "7f8975c2bdd9d506ded3595727148d7987e8401f66b7b7cca666a7dd12d24f49",
-        "size": 207172,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/voicemeeter-v1.1.0/voicemeeter_windows_1.1.0.knobdeck",
+        "sha256": "fc4b865169de9283d80b4b4bb92a02ddecd5cd22077cd019d2b84287c867f53e",
+        "size": 212780,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/voicemeeter-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step, a press flips the mute).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "voicemeeter-v1.1.0",
+      "released": "2026-11-29T10:57:20Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "voicemeeter-v1.0.1",
@@ -87,6 +94,27 @@
       "step": 1,
       "unit": "dB"
     },
+    "strip-gain-dial": {
+      "type": "dial",
+      "label": "Strip Gain (dial)",
+      "icon": "sliders-vertical",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "strip",
+          "type": "select",
+          "label": "Input strip"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (dB)",
+          "default": "1"
+        }
+      ]
+    },
     "bus-mute": {
       "type": "toggle",
       "label": "Bus Mute",
@@ -138,6 +166,27 @@
       "max": 12,
       "step": 1,
       "unit": "dB"
+    },
+    "bus-gain-dial": {
+      "type": "dial",
+      "label": "Bus Gain (dial)",
+      "icon": "sliders-vertical",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "bus",
+          "type": "select",
+          "label": "Output bus"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (dB)",
+          "default": "1"
+        }
+      ]
     },
     "route": {
       "type": "toggle",

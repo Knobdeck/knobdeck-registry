@@ -4,21 +4,28 @@
   "name": "Flight Simulator",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.0",
-    "released": "2026-11-21T12:57:26Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:56:14Z",
     "platforms": {
       "windows": {
         "id": "flight-sim-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/flight-sim-v1.0.0/flight-sim_windows_1.0.0.knobdeck",
-        "sha256": "2d071a84d01290ce356c640048f015e5d2e4c53595ae7eb4fc5aaa8ce54fac2b",
-        "size": 246154,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/flight-sim-v1.1.0/flight-sim_windows_1.1.0.knobdeck",
+        "sha256": "dd07491cd3642644c6acf370cebc5f751b68937d1e5a1a109d4f3bb00b378db0",
+        "size": 251910,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/flight-sim-windows/readme.md"
       }
     }
   },
-  "changelog": "- First release: Microsoft Flight Simulator 2020 and 2024 over SimConnect. Autopilot master and\n  modes, heading / altitude / vertical speed / speed / course dials, COM and NAV standby\n  frequency dials and swap, transponder, gear, flaps, spoilers, parking brake, lights,\n  battery / alternator / avionics, trim, altimeter, pause, sim rate, flight readouts, and any\n  K-event or SimVar for power users. Every key and dial shows the sim's live state.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "flight-sim-v1.1.0",
+      "released": "2026-11-29T10:56:14Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.0",
       "tag": "flight-sim-v1.0.0",
@@ -102,6 +109,15 @@
       "step": 1,
       "unit": "°"
     },
+    "heading-bug-dial": {
+      "type": "dial",
+      "label": "Heading Bug (dial)",
+      "icon": "compass",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": []
+    },
     "altitude": {
       "type": "slider",
       "label": "Autopilot Altitude",
@@ -114,6 +130,15 @@
       "max": 45000,
       "step": 100,
       "unit": "ft"
+    },
+    "altitude-dial": {
+      "type": "dial",
+      "label": "Autopilot Altitude (dial)",
+      "icon": "mountain",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": []
     },
     "vertical-speed": {
       "type": "slider",
@@ -128,6 +153,15 @@
       "step": 100,
       "unit": "fpm"
     },
+    "vertical-speed-dial": {
+      "type": "dial",
+      "label": "Vertical Speed (dial)",
+      "icon": "move-vertical",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": []
+    },
     "speed-bug": {
       "type": "slider",
       "label": "Speed Bug",
@@ -140,6 +174,15 @@
       "max": 450,
       "step": 1,
       "unit": "kt"
+    },
+    "speed-bug-dial": {
+      "type": "dial",
+      "label": "Speed Bug (dial)",
+      "icon": "gauge",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": []
     },
     "course": {
       "type": "slider",
@@ -165,6 +208,27 @@
       "max": 360,
       "step": 1,
       "unit": null
+    },
+    "course-dial": {
+      "type": "dial",
+      "label": "Course (OBS) (dial)",
+      "icon": "locate-fixed",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "course",
+          "type": "select",
+          "label": "Course",
+          "default": "nav1",
+          "options": [
+            "nav1",
+            "nav2",
+            "gps"
+          ]
+        }
+      ]
     },
     "com-mhz": {
       "type": "slider",
@@ -200,6 +264,36 @@
       "step": 1,
       "unit": "MHz"
     },
+    "com-mhz-dial": {
+      "type": "dial",
+      "label": "COM Standby MHz (dial)",
+      "icon": "radio",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "radio",
+          "type": "select",
+          "label": "Radio",
+          "default": "com1",
+          "options": [
+            "com1",
+            "com2"
+          ]
+        },
+        {
+          "key": "spacing",
+          "type": "select",
+          "label": "Channel spacing",
+          "default": "25",
+          "options": [
+            "25",
+            "8.33"
+          ]
+        }
+      ]
+    },
     "com-khz": {
       "type": "slider",
       "label": "COM Standby kHz",
@@ -234,6 +328,36 @@
       "step": 5,
       "unit": "kHz"
     },
+    "com-khz-dial": {
+      "type": "dial",
+      "label": "COM Standby kHz (dial)",
+      "icon": "radio",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "radio",
+          "type": "select",
+          "label": "Radio",
+          "default": "com1",
+          "options": [
+            "com1",
+            "com2"
+          ]
+        },
+        {
+          "key": "spacing",
+          "type": "select",
+          "label": "Channel spacing",
+          "default": "25",
+          "options": [
+            "25",
+            "8.33"
+          ]
+        }
+      ]
+    },
     "nav-mhz": {
       "type": "slider",
       "label": "NAV Standby MHz",
@@ -258,6 +382,26 @@
       "step": 1,
       "unit": "MHz"
     },
+    "nav-mhz-dial": {
+      "type": "dial",
+      "label": "NAV Standby MHz (dial)",
+      "icon": "radio-tower",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "radio",
+          "type": "select",
+          "label": "Radio",
+          "default": "nav1",
+          "options": [
+            "nav1",
+            "nav2"
+          ]
+        }
+      ]
+    },
     "nav-khz": {
       "type": "slider",
       "label": "NAV Standby kHz",
@@ -281,6 +425,26 @@
       "max": 950,
       "step": 50,
       "unit": "kHz"
+    },
+    "nav-khz-dial": {
+      "type": "dial",
+      "label": "NAV Standby kHz (dial)",
+      "icon": "radio-tower",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "radio",
+          "type": "select",
+          "label": "Radio",
+          "default": "nav1",
+          "options": [
+            "nav1",
+            "nav2"
+          ]
+        }
+      ]
     },
     "radio-swap": {
       "type": "button",
@@ -346,6 +510,28 @@
       "step": 1,
       "unit": null
     },
+    "transponder-digit-dial": {
+      "type": "dial",
+      "label": "Transponder Digit (dial)",
+      "icon": "binary",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "place",
+          "type": "select",
+          "label": "Digit",
+          "default": "0",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      ]
+    },
     "gear": {
       "type": "toggle",
       "label": "Landing Gear",
@@ -379,6 +565,15 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "flaps-dial": {
+      "type": "dial",
+      "label": "Flaps (dial)",
+      "icon": "chevrons-down",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": []
     },
     "flaps-step": {
       "type": "button",
@@ -414,6 +609,15 @@
       "max": 100,
       "step": 10,
       "unit": "%"
+    },
+    "spoilers-dial": {
+      "type": "dial",
+      "label": "Spoilers (dial)",
+      "icon": "fold-vertical",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": []
     },
     "spoilers-arm": {
       "type": "toggle",
@@ -555,6 +759,27 @@
       "step": 0.5,
       "unit": "%"
     },
+    "trim-dial": {
+      "type": "dial",
+      "label": "Trim (dial)",
+      "icon": "sliders-horizontal",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "axis",
+          "type": "select",
+          "label": "Trim",
+          "default": "elevator",
+          "options": [
+            "elevator",
+            "aileron",
+            "rudder"
+          ]
+        }
+      ]
+    },
     "altimeter-inhg": {
       "type": "slider",
       "label": "Altimeter (inHg)",
@@ -568,6 +793,15 @@
       "step": 0.01,
       "unit": "inHg"
     },
+    "altimeter-inhg-dial": {
+      "type": "dial",
+      "label": "Altimeter (inHg) (dial)",
+      "icon": "gauge",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": []
+    },
     "altimeter-hpa": {
       "type": "slider",
       "label": "Altimeter (hPa)",
@@ -580,6 +814,15 @@
       "max": 1050,
       "step": 1,
       "unit": "hPa"
+    },
+    "altimeter-hpa-dial": {
+      "type": "dial",
+      "label": "Altimeter (hPa) (dial)",
+      "icon": "gauge",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": []
     },
     "altimeter-preset": {
       "type": "button",

@@ -1,19 +1,19 @@
 {
-  "tag": "catalog-2026-11-28T17:36:29Z",
+  "tag": "catalog-2026-11-29T10:57:45Z",
   "plugins": [
     {
       "id": "discord-linux",
       "name": "Discord",
       "summary": "Mute, deafen, push-to-talk, channels and soundboard.",
       "description": "Control Discord — mute, deafen, PTT, channels, volume, soundboard & more.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.3.0/discord_linux_1.3.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/discord-v1.3.0/discord/icons/discord-logo.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_linux_1.4.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/discord-v1.4.0/discord/icons/discord-logo.svg",
       "icon": "discord-logo.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/discord-linux/readme.md",
-      "sha256": "204ab62191dc0f4d9b5d6288d605f87699bb8833c1d33dde0efc49c24f217778",
+      "sha256": "0af18aec3224ac778b0625a55a20307e4b2646040f6b0f4910563f5dd0ee8286",
       "tags": [
         "Communication",
         "Voice"
@@ -23,7 +23,7 @@
       ],
       "uses": [],
       "featured": true,
-      "file": "discord_linux_1.3.0.knobdeck",
+      "file": "discord_linux_1.4.0.knobdeck",
       "readmeFile": "discord_linux_readme.md"
     },
     {
@@ -31,14 +31,14 @@
       "name": "Discord",
       "summary": "Mute, deafen, push-to-talk, channels and soundboard.",
       "description": "Control Discord — mute, deafen, PTT, channels, volume, soundboard & more.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.3.0/discord_macos_1.3.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/discord-v1.3.0/discord/icons/discord-logo.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_macos_1.4.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/discord-v1.4.0/discord/icons/discord-logo.svg",
       "icon": "discord-logo.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/discord-macos/readme.md",
-      "sha256": "7e6e833b8a40463053cb35c1bed4bf6fd3aa49956e824b2ca6d0378c9df04578",
+      "sha256": "dbb25fe0562530ed0c63eef52186a1162b7b9688b041f9b2f325a664ce1846fe",
       "tags": [
         "Communication",
         "Voice"
@@ -48,7 +48,7 @@
       ],
       "uses": [],
       "featured": true,
-      "file": "discord_macos_1.3.0.knobdeck",
+      "file": "discord_macos_1.4.0.knobdeck",
       "readmeFile": "discord_macos_readme.md"
     },
     {
@@ -56,14 +56,14 @@
       "name": "Discord",
       "summary": "Mute, deafen, push-to-talk, channels and soundboard.",
       "description": "Control Discord — mute, deafen, PTT, channels, volume, soundboard & more.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.3.0/discord_windows_1.3.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/discord-v1.3.0/discord/icons/discord-logo.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_windows_1.4.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/discord-v1.4.0/discord/icons/discord-logo.svg",
       "icon": "discord-logo.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/discord-windows/readme.md",
-      "sha256": "de195be5f3674b096ea76f3c3176974bfd285a6493c38cbf38d55e7bbfa07898",
+      "sha256": "f74a61ffac09319c980cda873fc7394b15789e79e28fcff589282ae6135af2c0",
       "tags": [
         "Communication",
         "Voice"
@@ -73,7 +73,7 @@
       ],
       "uses": [],
       "featured": true,
-      "file": "discord_windows_1.3.0.knobdeck",
+      "file": "discord_windows_1.4.0.knobdeck",
       "readmeFile": "discord_windows_readme.md"
     },
     {
@@ -81,14 +81,14 @@
       "name": "Spotify",
       "summary": "Play, pause, skip and now playing; likes, shuffle, volume, devices, playlists and the queue with your own Spotify app.",
       "description": "Play, pause, skip and now playing for the Spotify desktop app; likes, shuffle, repeat, volume, devices, playlists and the queue with your own Spotify app.",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.3.2/spotify_linux_1.3.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/spotify-v1.3.2/spotify/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_linux_1.4.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/spotify-v1.4.0/spotify/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/spotify-linux/readme.md",
-      "sha256": "54dcf35a3bdb6f8f3be9f41f8a90d908916650066eec13ac6f0949a241bf15bc",
+      "sha256": "401153bd3d1befe8a07eae5475755a5f435504ef9b6e27868c9dfd7d0bc9b592",
       "tags": [
         "Music",
         "Media"
@@ -106,7 +106,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "spotify_linux_1.3.2.knobdeck",
+      "file": "spotify_linux_1.4.0.knobdeck",
       "readmeFile": "spotify_linux_readme.md"
     },
     {
@@ -114,14 +114,14 @@
       "name": "Spotify",
       "summary": "Play, pause, skip and now playing; likes, shuffle, volume, devices, playlists and the queue with your own Spotify app.",
       "description": "Play, pause, skip and now playing for the Spotify desktop app; likes, shuffle, repeat, volume, devices, playlists and the queue with your own Spotify app.",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.3.2/spotify_macos_1.3.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/spotify-v1.3.2/spotify/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_macos_1.4.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/spotify-v1.4.0/spotify/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/spotify-macos/readme.md",
-      "sha256": "ff8c1d9c4d60f43dbb0f4b5e3baf012693e2c0f2c51451180c967610c70ddfcb",
+      "sha256": "9be0ab5d07371ee4ca377383f972cbd6015f8e16cdda6d02b9fe524a81e5dd90",
       "tags": [
         "Music",
         "Media"
@@ -139,7 +139,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "spotify_macos_1.3.2.knobdeck",
+      "file": "spotify_macos_1.4.0.knobdeck",
       "readmeFile": "spotify_macos_readme.md"
     },
     {
@@ -147,14 +147,14 @@
       "name": "Spotify",
       "summary": "Play, pause, skip and now playing; likes, shuffle, volume, devices, playlists and the queue with your own Spotify app.",
       "description": "Play, pause, skip and now playing for the Spotify desktop app; likes, shuffle, repeat, volume, devices, playlists and the queue with your own Spotify app.",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.3.2/spotify_windows_1.3.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/spotify-v1.3.2/spotify/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_windows_1.4.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/spotify-v1.4.0/spotify/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/spotify-windows/readme.md",
-      "sha256": "a31a0fb7da1d7a8b808a32c315ee3eff5fcd3aa76c11e06bbe4f9128cb3fa749",
+      "sha256": "6a8dea1d31b1cf5c2a2fd5d90e2ac272526fbbfe4d4b676223381bd1780a70e3",
       "tags": [
         "Music",
         "Media"
@@ -172,7 +172,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "spotify_windows_1.3.2.knobdeck",
+      "file": "spotify_windows_1.4.0.knobdeck",
       "readmeFile": "spotify_windows_readme.md"
     },
     {
@@ -180,14 +180,14 @@
       "name": "OBS Studio",
       "summary": "Scenes, sources, recording and streaming.",
       "description": "Control OBS Studio — record, stream, scenes, sources & more.",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.4.0/obs_linux_1.4.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/obs-v1.4.0/obs/icons/obs-logo.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.5.0/obs_linux_1.5.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/obs-v1.5.0/obs/icons/obs-logo.svg",
       "icon": "obs-logo.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/obs-linux/readme.md",
-      "sha256": "7ef61b536a3b1cbed6d214882bf3f91ca2a999bbc874ab59fbfdc03f11a4b78f",
+      "sha256": "aa5781abff27731367097fde739673c8e83f8f7e5747ed7c035e82b5978a8121",
       "tags": [
         "Streaming",
         "Broadcast"
@@ -205,7 +205,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "obs_linux_1.4.0.knobdeck",
+      "file": "obs_linux_1.5.0.knobdeck",
       "readmeFile": "obs_linux_readme.md"
     },
     {
@@ -213,14 +213,14 @@
       "name": "OBS Studio",
       "summary": "Scenes, sources, recording and streaming.",
       "description": "Control OBS Studio — record, stream, scenes, sources & more.",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.4.0/obs_macos_1.4.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/obs-v1.4.0/obs/icons/obs-logo.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.5.0/obs_macos_1.5.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/obs-v1.5.0/obs/icons/obs-logo.svg",
       "icon": "obs-logo.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/obs-macos/readme.md",
-      "sha256": "0fe91994eeb3190d73d10b9c576994c1bb08602f416894481057682eab7aec2f",
+      "sha256": "437eaed16b4f6fd30758b01d184f237f8334ff54ba602a8b9c432c5fdf2147ac",
       "tags": [
         "Streaming",
         "Broadcast"
@@ -238,7 +238,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "obs_macos_1.4.0.knobdeck",
+      "file": "obs_macos_1.5.0.knobdeck",
       "readmeFile": "obs_macos_readme.md"
     },
     {
@@ -246,14 +246,14 @@
       "name": "OBS Studio",
       "summary": "Scenes, sources, recording and streaming.",
       "description": "Control OBS Studio — record, stream, scenes, sources & more.",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.4.0/obs_windows_1.4.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/obs-v1.4.0/obs/icons/obs-logo.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/obs-v1.5.0/obs_windows_1.5.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/obs-v1.5.0/obs/icons/obs-logo.svg",
       "icon": "obs-logo.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/obs-windows/readme.md",
-      "sha256": "e3a7e4332eebd14c6287987bb5133f6e732da69cd5bb92646d1568ac38eb557f",
+      "sha256": "e4931bceff3c26d1550aa4300ce05d7b86b5bc69636bd85f10f81ff8a9c93fdb",
       "tags": [
         "Streaming",
         "Broadcast"
@@ -271,7 +271,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "obs_windows_1.4.0.knobdeck",
+      "file": "obs_windows_1.5.0.knobdeck",
       "readmeFile": "obs_windows_readme.md"
     },
     {
@@ -429,14 +429,14 @@
       "name": "Windows Tools",
       "summary": "Window management, audio devices, per-app volume, mic, system actions.",
       "description": "Advanced window management: snap, resize, always-on-top, per-app volume, audio devices, and more.",
-      "version": "1.10.2",
+      "version": "1.11.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/win-tools-v1.10.2/win-tools_windows_1.10.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/win-tools-v1.10.2/win-tools/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/win-tools-v1.11.0/win-tools_windows_1.11.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/win-tools-v1.11.0/win-tools/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/win-tools/readme.md",
-      "sha256": "4f5103eeab0d53356bb25f1ba544451247b650b3cf0024912fa1b99a6db2b67c",
+      "sha256": "685845689f0e6997fa56971caf96d9fc0d5e04a141b111f4ec9e611acd5d0e2b",
       "tags": [
         "Windows",
         "Automation"
@@ -455,7 +455,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "win-tools_windows_1.10.2.knobdeck",
+      "file": "win-tools_windows_1.11.0.knobdeck",
       "readmeFile": "win-tools_windows_readme.md"
     },
     {
@@ -463,14 +463,14 @@
       "name": "macOS Tools",
       "summary": "Window management, Spaces, audio devices, mic, app menu commands.",
       "description": "macOS window management (snap, fill, full screen, displays), window switcher, Spaces and system actions, live stats, audio devices, mic mute and level, app menu commands, and Shortcuts, AppleScript and Keyboard Maestro actions.",
-      "version": "1.8.1",
+      "version": "1.9.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mac-tools-v1.8.1/mac-tools_macos_1.8.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/mac-tools-v1.8.1/mac-tools/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mac-tools-v1.9.0/mac-tools_macos_1.9.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/mac-tools-v1.9.0/mac-tools/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/mac-tools/readme.md",
-      "sha256": "063378a446b88750537a4e082de5b463e4095f1059e0cbc05276a08e9fa5dbfa",
+      "sha256": "d5b2fa1700992a9f9e88e95ff8fe87676be36ffb67b3598fd2e3e119e62f344a",
       "tags": [
         "macOS",
         "Automation"
@@ -489,7 +489,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "mac-tools_macos_1.8.1.knobdeck",
+      "file": "mac-tools_macos_1.9.0.knobdeck",
       "readmeFile": "mac-tools_macos_readme.md"
     },
     {
@@ -497,14 +497,14 @@
       "name": "Linux Tools",
       "summary": "Windows, workspaces, per-app volume, audio devices on GNOME and KDE.",
       "description": "Window management, workspaces, per-app volume, audio devices and system actions for GNOME and KDE Plasma.",
-      "version": "1.5.3",
+      "version": "1.6.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/linux-tools-v1.5.3/linux-tools_linux_1.5.3.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/linux-tools-v1.5.3/linux-tools/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/linux-tools-v1.6.0/linux-tools_linux_1.6.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/linux-tools-v1.6.0/linux-tools/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/linux-tools/readme.md",
-      "sha256": "0fe40fd732ecddefdf87738a039f1eecdf80e8c8cadb46e904713b05a6b1ba77",
+      "sha256": "f50a78104d08f4b9eda355c2ee84e3a54e6a7a24fa68ae7b0fa33c4f4709f7bc",
       "tags": [
         "Linux",
         "Automation"
@@ -523,7 +523,7 @@
         "browser"
       ],
       "featured": true,
-      "file": "linux-tools_linux_1.5.3.knobdeck",
+      "file": "linux-tools_linux_1.6.0.knobdeck",
       "readmeFile": "linux-tools_linux_readme.md"
     },
     {
@@ -531,14 +531,14 @@
       "name": "YouTube Music Desktop",
       "summary": "Playback, likes, volume, queue and playlists in YTMDesktop.",
       "description": "Control the YouTube Music Desktop App: playback, likes, volume, queue and playlists.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.1.2/ytmusic_linux_1.1.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ytmusic-v1.1.2/ytmusic/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.2.0/ytmusic_linux_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ytmusic-v1.2.0/ytmusic/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ytmusic-linux/readme.md",
-      "sha256": "89aae479ad0428e0c8e8cb9daccbe5c08111229d021bbfb2568fd4b2c73d5c28",
+      "sha256": "eb5b61c6e4e7ff899fcdd9a8fa03b49bdeccdcb510c79f0bea5e9d685262da62",
       "tags": [
         "Music",
         "Media"
@@ -548,7 +548,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "ytmusic_linux_1.1.2.knobdeck",
+      "file": "ytmusic_linux_1.2.0.knobdeck",
       "readmeFile": "ytmusic_linux_readme.md"
     },
     {
@@ -556,14 +556,14 @@
       "name": "YouTube Music Desktop",
       "summary": "Playback, likes, volume, queue and playlists in YTMDesktop.",
       "description": "Control the YouTube Music Desktop App: playback, likes, volume, queue and playlists.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.1.2/ytmusic_macos_1.1.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ytmusic-v1.1.2/ytmusic/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.2.0/ytmusic_macos_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ytmusic-v1.2.0/ytmusic/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ytmusic-macos/readme.md",
-      "sha256": "287aab08ddf5845b627196071bc895af11912a129e67fc994bb44b469c5d061f",
+      "sha256": "608e345c55a08d5f8fc8db2e3a5985e228bfac671781471cc82b19b5908ef752",
       "tags": [
         "Music",
         "Media"
@@ -573,7 +573,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "ytmusic_macos_1.1.2.knobdeck",
+      "file": "ytmusic_macos_1.2.0.knobdeck",
       "readmeFile": "ytmusic_macos_readme.md"
     },
     {
@@ -581,14 +581,14 @@
       "name": "YouTube Music Desktop",
       "summary": "Playback, likes, volume, queue and playlists in YTMDesktop.",
       "description": "Control the YouTube Music Desktop App: playback, likes, volume, queue and playlists.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.1.2/ytmusic_windows_1.1.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ytmusic-v1.1.2/ytmusic/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.2.0/ytmusic_windows_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ytmusic-v1.2.0/ytmusic/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ytmusic-windows/readme.md",
-      "sha256": "4356a0c6bd4ee60e3d3501577a838dca372b7ef76af765a5ccaeb74bb004048b",
+      "sha256": "50b7f1e88c137fc53d206881210fac5ae722a732e33f03ba26acaf3d94bbb2d6",
       "tags": [
         "Music",
         "Media"
@@ -598,7 +598,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "ytmusic_windows_1.1.2.knobdeck",
+      "file": "ytmusic_windows_1.2.0.knobdeck",
       "readmeFile": "ytmusic_windows_readme.md"
     },
     {
@@ -606,14 +606,14 @@
       "name": "Now Playing",
       "summary": "What any player is playing, with its cover: play/pause, next, previous, position.",
       "description": "What any media player is playing, with its cover, and play/pause, next, previous and seeking: browsers, Spotify, VLC and every app with media controls.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.1.1/now-playing_linux_1.1.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/now-playing-v1.1.1/now-playing/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.2.0/now-playing_linux_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/now-playing-v1.2.0/now-playing/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/now-playing-linux/readme.md",
-      "sha256": "e7ee2975122c48b4845be22f3ffb92b27f19265697def56c173e796cd01f8bd4",
+      "sha256": "aafe458c0ba8ed823dae902b77718b766c6cbad06fb4ff1b3d94e288f8ad8159",
       "tags": [
         "Music",
         "Media"
@@ -625,7 +625,7 @@
         "window"
       ],
       "featured": false,
-      "file": "now-playing_linux_1.1.1.knobdeck",
+      "file": "now-playing_linux_1.2.0.knobdeck",
       "readmeFile": "now-playing_linux_readme.md"
     },
     {
@@ -633,14 +633,14 @@
       "name": "Now Playing",
       "summary": "What any player is playing, with its cover: play/pause, next, previous, position.",
       "description": "What Music or Spotify is playing, with its cover, and play/pause, next, previous and seeking.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.1.1/now-playing_macos_1.1.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/now-playing-v1.1.1/now-playing/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.2.0/now-playing_macos_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/now-playing-v1.2.0/now-playing/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/now-playing-macos/readme.md",
-      "sha256": "9869d6dcb9e70f92afe6efb58f4cf46376ab8a8a9f32abf58e5cd310e4338cf8",
+      "sha256": "c62a485cdef27c051874f1d34697a2635e6f9c1da6b2e2ac4010663394405e16",
       "tags": [
         "Music",
         "Media"
@@ -650,7 +650,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "now-playing_macos_1.1.1.knobdeck",
+      "file": "now-playing_macos_1.2.0.knobdeck",
       "readmeFile": "now-playing_macos_readme.md"
     },
     {
@@ -658,14 +658,14 @@
       "name": "Now Playing",
       "summary": "What any player is playing, with its cover: play/pause, next, previous, position.",
       "description": "What any media player is playing, with its cover, and play/pause, next, previous and seeking: browsers, Spotify, VLC and every app with media controls.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.1.1/now-playing_windows_1.1.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/now-playing-v1.1.1/now-playing/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.2.0/now-playing_windows_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/now-playing-v1.2.0/now-playing/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/now-playing-windows/readme.md",
-      "sha256": "e6b1ce827c7679d1e94b54e07030c3a088c9e38531011512d2014c98d46d4f93",
+      "sha256": "e68f3665d2d0539682eedac4cc8e42e587e88728503b2d414a07f55da51e7060",
       "tags": [
         "Music",
         "Media"
@@ -675,7 +675,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "now-playing_windows_1.1.1.knobdeck",
+      "file": "now-playing_windows_1.2.0.knobdeck",
       "readmeFile": "now-playing_windows_readme.md"
     },
     {
@@ -683,14 +683,14 @@
       "name": "Streamlabs Desktop",
       "summary": "Go live, record, replay buffer, scenes, sources and audio.",
       "description": "Go live, record, replay buffer, scenes, sources and audio in Streamlabs Desktop.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.1.1/streamlabs_macos_1.1.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/streamlabs-v1.1.1/streamlabs/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.2.0/streamlabs_macos_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/streamlabs-v1.2.0/streamlabs/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/streamlabs-macos/readme.md",
-      "sha256": "9be6173ded38bf1ea24ab9c7ebabe2875fc24dd91f4a6fe9de22adc4a387378c",
+      "sha256": "eb6c9fa245826fa9bc12d1ad52e61b644e1425f9380d4424f77469c8e3db2cad",
       "tags": [
         "Streaming",
         "Broadcast"
@@ -700,7 +700,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "streamlabs_macos_1.1.1.knobdeck",
+      "file": "streamlabs_macos_1.2.0.knobdeck",
       "readmeFile": "streamlabs_macos_readme.md"
     },
     {
@@ -708,14 +708,14 @@
       "name": "Streamlabs Desktop",
       "summary": "Go live, record, replay buffer, scenes, sources and audio.",
       "description": "Go live, record, replay buffer, scenes, sources and audio in Streamlabs Desktop.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.1.1/streamlabs_windows_1.1.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/streamlabs-v1.1.1/streamlabs/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.2.0/streamlabs_windows_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/streamlabs-v1.2.0/streamlabs/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/streamlabs-windows/readme.md",
-      "sha256": "76c562d4084cbcb50e3f25efeafe5dca26c5a9e42f98e6b25bd80367494852dc",
+      "sha256": "357c90fb0a1dda3a46165168fd56658bdad65a42abc22e1ffda252668f8a2794",
       "tags": [
         "Streaming",
         "Broadcast"
@@ -725,7 +725,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "streamlabs_windows_1.1.1.knobdeck",
+      "file": "streamlabs_windows_1.2.0.knobdeck",
       "readmeFile": "streamlabs_windows_readme.md"
     },
     {
@@ -841,14 +841,14 @@
       "name": "Voicemeeter",
       "summary": "Strip and bus gain on a dial, mute, A1–B3 routing, Macro Buttons and configurations.",
       "description": "Voicemeeter, Banana and Potato: strip and bus mute and gain on a dial, A1–A5 / B1–B3 routing, Macro Buttons and configurations.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/voicemeeter-v1.0.1/voicemeeter_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/voicemeeter-v1.0.1/voicemeeter/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/voicemeeter-v1.1.0/voicemeeter_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/voicemeeter-v1.1.0/voicemeeter/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/voicemeeter-windows/readme.md",
-      "sha256": "7f8975c2bdd9d506ded3595727148d7987e8401f66b7b7cca666a7dd12d24f49",
+      "sha256": "fc4b865169de9283d80b4b4bb92a02ddecd5cd22077cd019d2b84287c867f53e",
       "tags": [
         "Audio",
         "Streaming"
@@ -858,7 +858,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "voicemeeter_windows_1.0.1.knobdeck",
+      "file": "voicemeeter_windows_1.1.0.knobdeck",
       "readmeFile": "voicemeeter_windows_readme.md"
     },
     {
@@ -866,14 +866,14 @@
       "name": "Elgato Lights",
       "summary": "Key Light, Ring Light and Light Strip: power, brightness, temperature, color.",
       "description": "Key Light, Ring Light and Light Strip: power, brightness, temperature and color.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.1.2/elgato-lights_linux_1.1.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/elgato-lights-v1.1.2/elgato-lights/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_linux_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/elgato-lights-v1.2.0/elgato-lights/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/elgato-lights-linux/readme.md",
-      "sha256": "3f7631371ca241126c189343d2570d1e9d83e7d73ef54eb307235a1631d78193",
+      "sha256": "88467ba03888f22acd1586a785e180b99306a64391d8a55aba92d6c710da64e3",
       "tags": [
         "Lighting",
         "Streaming"
@@ -883,7 +883,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "elgato-lights_linux_1.1.2.knobdeck",
+      "file": "elgato-lights_linux_1.2.0.knobdeck",
       "readmeFile": "elgato-lights_linux_readme.md"
     },
     {
@@ -891,14 +891,14 @@
       "name": "Elgato Lights",
       "summary": "Key Light, Ring Light and Light Strip: power, brightness, temperature, color.",
       "description": "Key Light, Ring Light and Light Strip: power, brightness, temperature and color.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.1.2/elgato-lights_macos_1.1.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/elgato-lights-v1.1.2/elgato-lights/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_macos_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/elgato-lights-v1.2.0/elgato-lights/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/elgato-lights-macos/readme.md",
-      "sha256": "de25ea5ecfa4c5e7775b16262fe5c118ad321e93387f899569202a300a1d5806",
+      "sha256": "b54f23fc212676f9572b6f1483b454f582369d06a474a8e45b6881801fadddc6",
       "tags": [
         "Lighting",
         "Streaming"
@@ -908,7 +908,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "elgato-lights_macos_1.1.2.knobdeck",
+      "file": "elgato-lights_macos_1.2.0.knobdeck",
       "readmeFile": "elgato-lights_macos_readme.md"
     },
     {
@@ -916,14 +916,14 @@
       "name": "Elgato Lights",
       "summary": "Key Light, Ring Light and Light Strip: power, brightness, temperature, color.",
       "description": "Key Light, Ring Light and Light Strip: power, brightness, temperature and color.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.1.2/elgato-lights_windows_1.1.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/elgato-lights-v1.1.2/elgato-lights/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_windows_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/elgato-lights-v1.2.0/elgato-lights/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/elgato-lights-windows/readme.md",
-      "sha256": "8e7d44978d9b740f04ebea50a5a09a60c898b9c9bd800515e346c9f6db21ab5b",
+      "sha256": "c389ad948e903bc8d962532b5311f1bde0db076092411167a669ffdacf8f529e",
       "tags": [
         "Lighting",
         "Streaming"
@@ -933,7 +933,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "elgato-lights_windows_1.1.2.knobdeck",
+      "file": "elgato-lights_windows_1.2.0.knobdeck",
       "readmeFile": "elgato-lights_windows_readme.md"
     },
     {
@@ -991,14 +991,14 @@
       "name": "Home Assistant",
       "summary": "Toggle entities, run scenes, show sensors and set levels.",
       "description": "Toggle lights and switches, run scenes and scripts, show sensors and set levels in Home Assistant.",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.2.1/home-assistant_linux_1.2.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/home-assistant-v1.2.1/home-assistant/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.3.0/home-assistant_linux_1.3.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/home-assistant-v1.3.0/home-assistant/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/home-assistant-linux/readme.md",
-      "sha256": "a622086055114ab0ada3e8a46d8ecbde7bf5a5a89226b9bbd4505cd29f4c819f",
+      "sha256": "9f478d5db5a2010d7d79ccaa7cb4c7d5e9ba77c2a11a2e93960e68575a90042c",
       "tags": [
         "Smart home",
         "Automation"
@@ -1008,7 +1008,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "home-assistant_linux_1.2.1.knobdeck",
+      "file": "home-assistant_linux_1.3.0.knobdeck",
       "readmeFile": "home-assistant_linux_readme.md"
     },
     {
@@ -1016,14 +1016,14 @@
       "name": "Home Assistant",
       "summary": "Toggle entities, run scenes, show sensors and set levels.",
       "description": "Toggle lights and switches, run scenes and scripts, show sensors and set levels in Home Assistant.",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.2.1/home-assistant_macos_1.2.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/home-assistant-v1.2.1/home-assistant/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.3.0/home-assistant_macos_1.3.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/home-assistant-v1.3.0/home-assistant/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/home-assistant-macos/readme.md",
-      "sha256": "f8943700a891e23dbe6c4edf254c596df26de2f924c0a4184a244a423f8967d4",
+      "sha256": "9fb2614e76672b484926411b133a7161f77e3d8ec751c5704a926b91c8f35a92",
       "tags": [
         "Smart home",
         "Automation"
@@ -1033,7 +1033,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "home-assistant_macos_1.2.1.knobdeck",
+      "file": "home-assistant_macos_1.3.0.knobdeck",
       "readmeFile": "home-assistant_macos_readme.md"
     },
     {
@@ -1041,14 +1041,14 @@
       "name": "Home Assistant",
       "summary": "Toggle entities, run scenes, show sensors and set levels.",
       "description": "Toggle lights and switches, run scenes and scripts, show sensors and set levels in Home Assistant.",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.2.1/home-assistant_windows_1.2.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/home-assistant-v1.2.1/home-assistant/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.3.0/home-assistant_windows_1.3.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/home-assistant-v1.3.0/home-assistant/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/home-assistant-windows/readme.md",
-      "sha256": "20d15acd4d608aa37eae562e0c267851f43bcf0b5fbec5a2f100b70e05cc09cf",
+      "sha256": "9a5aac0ef6491ab5e75a731e6c0a494ef81580002d213123c3ef2ba05d281197",
       "tags": [
         "Smart home",
         "Automation"
@@ -1058,7 +1058,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "home-assistant_windows_1.2.1.knobdeck",
+      "file": "home-assistant_windows_1.3.0.knobdeck",
       "readmeFile": "home-assistant_windows_readme.md"
     },
     {
@@ -1066,14 +1066,14 @@
       "name": "Philips Hue",
       "summary": "Hue lights, rooms and scenes: power, brightness, color.",
       "description": "Hue lights, rooms and zones: power, brightness, color temperature, color and scenes.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.1.1/hue_linux_1.1.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/hue-v1.1.1/hue/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_linux_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/hue-v1.2.0/hue/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/hue-linux/readme.md",
-      "sha256": "1154545468526f4f338ec75749f24012a4931ebb8b68d9d62de345ae89787f8e",
+      "sha256": "93f1e9baaecebc0511de291b35a694d0d7ca0194d787f0e96952eef0c1f132c8",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1083,7 +1083,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "hue_linux_1.1.1.knobdeck",
+      "file": "hue_linux_1.2.0.knobdeck",
       "readmeFile": "hue_linux_readme.md"
     },
     {
@@ -1091,14 +1091,14 @@
       "name": "Philips Hue",
       "summary": "Hue lights, rooms and scenes: power, brightness, color.",
       "description": "Hue lights, rooms and zones: power, brightness, color temperature, color and scenes.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.1.1/hue_macos_1.1.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/hue-v1.1.1/hue/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_macos_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/hue-v1.2.0/hue/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/hue-macos/readme.md",
-      "sha256": "86e0f6dbc4707e1adadc4b976aa5150658c4641c6bab2df1a8708b384ec50c09",
+      "sha256": "b71ac340903daedc87451dc69dbffec97b593e3f4f7c392c32c4309647353083",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1108,7 +1108,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "hue_macos_1.1.1.knobdeck",
+      "file": "hue_macos_1.2.0.knobdeck",
       "readmeFile": "hue_macos_readme.md"
     },
     {
@@ -1116,14 +1116,14 @@
       "name": "Philips Hue",
       "summary": "Hue lights, rooms and scenes: power, brightness, color.",
       "description": "Hue lights, rooms and zones: power, brightness, color temperature, color and scenes.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.1.1/hue_windows_1.1.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/hue-v1.1.1/hue/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/hue-v1.2.0/hue_windows_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/hue-v1.2.0/hue/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/hue-windows/readme.md",
-      "sha256": "bff186105d2776134918e2ddc7d07b7573214be24c6d07059d29640eb9d34047",
+      "sha256": "949ca5038b55aa3e42a55f0c1edaf5f1e9641b8be4e42ca2e9a565930913c786",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1133,7 +1133,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "hue_windows_1.1.1.knobdeck",
+      "file": "hue_windows_1.2.0.knobdeck",
       "readmeFile": "hue_windows_readme.md"
     },
     {
@@ -1141,14 +1141,14 @@
       "name": "Govee",
       "summary": "Govee lights: power, brightness, color, color temperature, scenes. LAN or API key.",
       "description": "Govee lights and light strips: power, brightness, color, color temperature and scenes. Local LAN control, or your Govee API key for other models.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.0.1/govee_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/govee-v1.0.1/govee/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/govee-v1.1.0/govee/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/govee-linux/readme.md",
-      "sha256": "fbdea75854e74c2cd906603a3c4648f27c99e91375bc5b9deda6408e437a1a33",
+      "sha256": "a5d3804e44d84a633a93d71bd9a87ed04171cad29938b526beeed62f36a6f740",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1158,7 +1158,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "govee_linux_1.0.1.knobdeck",
+      "file": "govee_linux_1.1.0.knobdeck",
       "readmeFile": "govee_linux_readme.md"
     },
     {
@@ -1166,14 +1166,14 @@
       "name": "Govee",
       "summary": "Govee lights: power, brightness, color, color temperature, scenes. LAN or API key.",
       "description": "Govee lights and light strips: power, brightness, color, color temperature and scenes. Local LAN control, or your Govee API key for other models.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.0.1/govee_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/govee-v1.0.1/govee/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/govee-v1.1.0/govee/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/govee-macos/readme.md",
-      "sha256": "bcefce19ddf5ab72ed612866ae330a3ad22bb2c756c97c9212282c83accc6151",
+      "sha256": "986babc3c0c402a1d414eb8a4d4b9bda6b7e18e01255bf1304ca8a433153fb02",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1183,7 +1183,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "govee_macos_1.0.1.knobdeck",
+      "file": "govee_macos_1.1.0.knobdeck",
       "readmeFile": "govee_macos_readme.md"
     },
     {
@@ -1191,14 +1191,14 @@
       "name": "Govee",
       "summary": "Govee lights: power, brightness, color, color temperature, scenes. LAN or API key.",
       "description": "Govee lights and light strips: power, brightness, color, color temperature and scenes. Local LAN control, or your Govee API key for other models.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.0.1/govee_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/govee-v1.0.1/govee/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/govee-v1.1.0/govee/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/govee-windows/readme.md",
-      "sha256": "594d9df22c79ae0e4830c3f4f4748b2a5bec38ab20b539e3c590142097c86361",
+      "sha256": "95205cc67875f5d8d2784cb46d7e1630c1a63f2d78fff167eb97c7abac52ed3d",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1208,7 +1208,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "govee_windows_1.0.1.knobdeck",
+      "file": "govee_windows_1.1.0.knobdeck",
       "readmeFile": "govee_windows_readme.md"
     },
     {
@@ -1216,14 +1216,14 @@
       "name": "Nanoleaf",
       "summary": "Nanoleaf panels and lightstrips: power, brightness, color temperature, color, effects.",
       "description": "Nanoleaf Shapes, Elements, Canvas, Lines and lightstrips: power, brightness, color temperature, color and effects.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.0.1/nanoleaf_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/nanoleaf-v1.0.1/nanoleaf/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/nanoleaf-v1.1.0/nanoleaf/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/nanoleaf-linux/readme.md",
-      "sha256": "08daca85307f38f1748c55c33852d20eb5db0ac024aa17224be7d5409f6c800a",
+      "sha256": "0376e096fd6673623b77593bc3dc44661bcae4496adb717bdb815d2fccf9a3e5",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1233,7 +1233,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "nanoleaf_linux_1.0.1.knobdeck",
+      "file": "nanoleaf_linux_1.1.0.knobdeck",
       "readmeFile": "nanoleaf_linux_readme.md"
     },
     {
@@ -1241,14 +1241,14 @@
       "name": "Nanoleaf",
       "summary": "Nanoleaf panels and lightstrips: power, brightness, color temperature, color, effects.",
       "description": "Nanoleaf Shapes, Elements, Canvas, Lines and lightstrips: power, brightness, color temperature, color and effects.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.0.1/nanoleaf_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/nanoleaf-v1.0.1/nanoleaf/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/nanoleaf-v1.1.0/nanoleaf/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/nanoleaf-macos/readme.md",
-      "sha256": "fd394ab028a57b6b4264261d5d1bcca009f6a9c0d39aed38f1ff7fdc8c534fa6",
+      "sha256": "bbd446570089c70f5a4554c9631db94b0661085d9b8445e205a59460bcaf1746",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1258,7 +1258,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "nanoleaf_macos_1.0.1.knobdeck",
+      "file": "nanoleaf_macos_1.1.0.knobdeck",
       "readmeFile": "nanoleaf_macos_readme.md"
     },
     {
@@ -1266,14 +1266,14 @@
       "name": "Nanoleaf",
       "summary": "Nanoleaf panels and lightstrips: power, brightness, color temperature, color, effects.",
       "description": "Nanoleaf Shapes, Elements, Canvas, Lines and lightstrips: power, brightness, color temperature, color and effects.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.0.1/nanoleaf_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/nanoleaf-v1.0.1/nanoleaf/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/nanoleaf-v1.1.0/nanoleaf_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/nanoleaf-v1.1.0/nanoleaf/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/nanoleaf-windows/readme.md",
-      "sha256": "299ff03a612eb99adf6943f865d9e1ee1dc61a1b474ba68e4654652e447ba2f5",
+      "sha256": "3251f1a3fac7119eee297c93f7f24c20e482586100647fa044138668f351a98d",
       "tags": [
         "Lighting",
         "Smart home"
@@ -1283,7 +1283,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "nanoleaf_windows_1.0.1.knobdeck",
+      "file": "nanoleaf_windows_1.1.0.knobdeck",
       "readmeFile": "nanoleaf_windows_readme.md"
     },
     {
@@ -1813,14 +1813,14 @@
       "name": "Browser Controls",
       "summary": "Tabs, zoom, bookmarks and history for your browser.",
       "description": "Shared Chrome, Edge, Brave, Firefox and Zen controls, wheels, and zoom actions on Windows, macOS and Linux, through the KnobDeck browser extension.",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.5.0/browser-plugin_linux_1.5.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/browser-plugin-v1.5.0/browser-plugin/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.6.0/browser-plugin_linux_1.6.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/browser-plugin-v1.6.0/browser-plugin/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/browser-plugin-linux/readme.md",
-      "sha256": "97e9d8aaf8cfe1b9e10eeabed16fd18f199e6a5f668fc10b3849587c5b8a3a69",
+      "sha256": "db3dead33edd87954d5e0dbbfd87687fd24856dd087db7a82b4a26aa3c0bb87a",
       "tags": [
         "Browser",
         "Automation"
@@ -1832,7 +1832,7 @@
         "window"
       ],
       "featured": false,
-      "file": "browser-plugin_linux_1.5.0.knobdeck",
+      "file": "browser-plugin_linux_1.6.0.knobdeck",
       "readmeFile": "browser-plugin_linux_readme.md"
     },
     {
@@ -1840,14 +1840,14 @@
       "name": "Browser Controls",
       "summary": "Tabs, zoom, bookmarks and history for your browser.",
       "description": "Shared Chrome, Edge, Brave, Firefox and Zen controls, wheels, and zoom actions on Windows, macOS and Linux, through the KnobDeck browser extension.",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.5.0/browser-plugin_macos_1.5.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/browser-plugin-v1.5.0/browser-plugin/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.6.0/browser-plugin_macos_1.6.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/browser-plugin-v1.6.0/browser-plugin/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/browser-plugin-macos/readme.md",
-      "sha256": "75550ff77b220c7bf5e0f2a5763c1dd9fdf38e773e0e87ad6190ebb456a37a97",
+      "sha256": "06f443509cedd5813cd711c04b6a4652903a8a68be706ec2a4871bb5b20d85f7",
       "tags": [
         "Browser",
         "Automation"
@@ -1859,7 +1859,7 @@
         "window"
       ],
       "featured": false,
-      "file": "browser-plugin_macos_1.5.0.knobdeck",
+      "file": "browser-plugin_macos_1.6.0.knobdeck",
       "readmeFile": "browser-plugin_macos_readme.md"
     },
     {
@@ -1867,14 +1867,14 @@
       "name": "Browser Controls",
       "summary": "Tabs, zoom, bookmarks and history for your browser.",
       "description": "Shared Chrome, Edge, Brave, Firefox and Zen controls, wheels, and zoom actions on Windows, macOS and Linux, through the KnobDeck browser extension.",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.5.0/browser-plugin_windows_1.5.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/browser-plugin-v1.5.0/browser-plugin/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.6.0/browser-plugin_windows_1.6.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/browser-plugin-v1.6.0/browser-plugin/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/browser-plugin-windows/readme.md",
-      "sha256": "29cfcaba30918d35c8ee79ca8c0ff7045f9f407b65beea287aa434175ba0f08e",
+      "sha256": "7f852a7a0a24673689b5b10e4c049215c1d10a1a9520a3c6946664909f2b0b35",
       "tags": [
         "Browser",
         "Automation"
@@ -1886,7 +1886,7 @@
         "window"
       ],
       "featured": false,
-      "file": "browser-plugin_windows_1.5.0.knobdeck",
+      "file": "browser-plugin_windows_1.6.0.knobdeck",
       "readmeFile": "browser-plugin_windows_readme.md"
     },
     {
@@ -2419,14 +2419,14 @@
       "name": "Soundboard",
       "summary": "Play sound files from a key to any output, or to a virtual mic and your headphones at once.",
       "description": "Play sound files from a key to any output device, or two at once (your headphones and a virtual cable into your mic). Master volume dial; Soundpad on Windows.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.0.1/soundboard_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/soundboard-v1.0.1/soundboard/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/soundboard-v1.1.0/soundboard/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/soundboard-linux/readme.md",
-      "sha256": "2db692f80496ac6a0b163254005f80697729f12c75d349edfc3e51dfcbc97c14",
+      "sha256": "4dadf2ad4c5ee303ff10c28610082bba7e781c84fafc13ed16b97072e40dd918",
       "tags": [
         "Audio",
         "Streaming"
@@ -2436,7 +2436,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "soundboard_linux_1.0.1.knobdeck",
+      "file": "soundboard_linux_1.1.0.knobdeck",
       "readmeFile": "soundboard_linux_readme.md"
     },
     {
@@ -2444,14 +2444,14 @@
       "name": "Soundboard",
       "summary": "Play sound files from a key to any output, or to a virtual mic and your headphones at once.",
       "description": "Play sound files from a key to any output device, or two at once (your headphones and a virtual cable into your mic). Master volume dial; Soundpad on Windows.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.0.1/soundboard_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/soundboard-v1.0.1/soundboard/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/soundboard-v1.1.0/soundboard/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/soundboard-macos/readme.md",
-      "sha256": "353a68e50270f53860f1e282abad6ebe573779184cc8462459f557a20e68b211",
+      "sha256": "8d17f24d9931df1cd622e6f3626425564710e3ddb96de16ae4a45e95e3a3a9df",
       "tags": [
         "Audio",
         "Streaming"
@@ -2461,7 +2461,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "soundboard_macos_1.0.1.knobdeck",
+      "file": "soundboard_macos_1.1.0.knobdeck",
       "readmeFile": "soundboard_macos_readme.md"
     },
     {
@@ -2469,14 +2469,14 @@
       "name": "Soundboard",
       "summary": "Play sound files from a key to any output, or to a virtual mic and your headphones at once.",
       "description": "Play sound files from a key to any output device, or two at once (your headphones and a virtual cable into your mic). Master volume dial; Soundpad on Windows.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.0.1/soundboard_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/soundboard-v1.0.1/soundboard/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/soundboard-v1.1.0/soundboard/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/soundboard-windows/readme.md",
-      "sha256": "a0036bbe409812ab17326fcd1cc19cd6f99c746d0e869dea81717c966422ded8",
+      "sha256": "1e0d55dba405bae8dcbcc4cb3ef419d13efb86a70a1df2fb732a56af0108ba18",
       "tags": [
         "Audio",
         "Streaming"
@@ -2486,7 +2486,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "soundboard_windows_1.0.1.knobdeck",
+      "file": "soundboard_windows_1.1.0.knobdeck",
       "readmeFile": "soundboard_windows_readme.md"
     },
     {
@@ -2593,14 +2593,14 @@
       "name": "Apple Music",
       "summary": "Music app playback, shuffle, repeat, favorites, volume dial, playlists and what is playing.",
       "description": "Music app playback, shuffle, repeat, favorites, volume and playlists, with what is playing and its artwork.",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/apple-music-v1.0.2/apple-music_macos_1.0.2.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/apple-music-v1.0.2/apple-music/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/apple-music-v1.1.0/apple-music_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/apple-music-v1.1.0/apple-music/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/apple-music-macos/readme.md",
-      "sha256": "4d2d905a138b4dae708cf6409f7d76e7aedbbb9da7d3e3ee7b10b7ca0cf7caa6",
+      "sha256": "1db0abf32ac3d8dd999e7e0f0f62ced390dfe9d01082979edd9082c219c695fc",
       "tags": [
         "Music",
         "Media"
@@ -2610,7 +2610,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "apple-music_macos_1.0.2.knobdeck",
+      "file": "apple-music_macos_1.1.0.knobdeck",
       "readmeFile": "apple-music_macos_readme.md"
     },
     {
@@ -2618,14 +2618,14 @@
       "name": "Neovim",
       "summary": "Run Ex commands and Lua, save all, switch buffers on a dial, toggle options, see the mode and file.",
       "description": "Run Ex commands and Lua in Neovim, save all, switch buffers on a dial, toggle options and see the mode and file, over Neovim's own RPC API.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.0.1/neovim_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/neovim-v1.0.1/neovim/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.1.0/neovim_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/neovim-v1.1.0/neovim/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/neovim-linux/readme.md",
-      "sha256": "33a8b348fd00a2c897241a09864f33c831ed4c87f77f96d43de97f301acc78d1",
+      "sha256": "453330a383101703ddb4dcca5fed187f805a5cdd4edc21aa3cf2340fa139ec43",
       "tags": [
         "Developer tools",
         "Editor"
@@ -2643,7 +2643,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "neovim_linux_1.0.1.knobdeck",
+      "file": "neovim_linux_1.1.0.knobdeck",
       "readmeFile": "neovim_linux_readme.md"
     },
     {
@@ -2651,14 +2651,14 @@
       "name": "Neovim",
       "summary": "Run Ex commands and Lua, save all, switch buffers on a dial, toggle options, see the mode and file.",
       "description": "Run Ex commands and Lua in Neovim, save all, switch buffers on a dial, toggle options and see the mode and file, over Neovim's own RPC API.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.0.1/neovim_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/neovim-v1.0.1/neovim/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.1.0/neovim_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/neovim-v1.1.0/neovim/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/neovim-macos/readme.md",
-      "sha256": "c4a4dc0e8052e27a57a549c8ead3a62a5f4a52544e7a917a55feefb43dbed5af",
+      "sha256": "99d61ae3cf094804ce412803d6f391d5d0f451f82c4e51317d3c9c19c9102284",
       "tags": [
         "Developer tools",
         "Editor"
@@ -2676,7 +2676,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "neovim_macos_1.0.1.knobdeck",
+      "file": "neovim_macos_1.1.0.knobdeck",
       "readmeFile": "neovim_macos_readme.md"
     },
     {
@@ -2684,14 +2684,14 @@
       "name": "Neovim",
       "summary": "Run Ex commands and Lua, save all, switch buffers on a dial, toggle options, see the mode and file.",
       "description": "Run Ex commands and Lua in Neovim, save all, switch buffers on a dial, toggle options and see the mode and file, over Neovim's own RPC API.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.0.1/neovim_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/neovim-v1.0.1/neovim/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/neovim-v1.1.0/neovim_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/neovim-v1.1.0/neovim/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/neovim-windows/readme.md",
-      "sha256": "9149491960218b727ea4e898fe1208055878e2f4749a7bd292cdce6806998c29",
+      "sha256": "a02e43de7aac8d0384b708109b9b88c5a8340626ae2100fa10b39946230e64d0",
       "tags": [
         "Developer tools",
         "Editor"
@@ -2709,7 +2709,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "neovim_windows_1.0.1.knobdeck",
+      "file": "neovim_windows_1.1.0.knobdeck",
       "readmeFile": "neovim_windows_readme.md"
     },
     {
@@ -2717,14 +2717,14 @@
       "name": "WLED",
       "summary": "WLED LED strips: power, brightness, presets, effects with speed and intensity, palettes, color, segments.",
       "description": "LED strips and matrices running WLED: power, brightness, presets, effects with speed and intensity, palettes, color and segments.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.0.1/wled_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/wled-v1.0.1/wled/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/wled-v1.1.0/wled/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/wled-linux/readme.md",
-      "sha256": "7ac372c185bfe67c688c8bbb7a796a802bd23fc453b227434cb2009fa57594b7",
+      "sha256": "c1f028a9c1aaa1ad50e814749cc771b0cb024cdf54dfcb49a5ebe11e0e587d00",
       "tags": [
         "Lighting",
         "Smart home"
@@ -2734,7 +2734,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "wled_linux_1.0.1.knobdeck",
+      "file": "wled_linux_1.1.0.knobdeck",
       "readmeFile": "wled_linux_readme.md"
     },
     {
@@ -2742,14 +2742,14 @@
       "name": "WLED",
       "summary": "WLED LED strips: power, brightness, presets, effects with speed and intensity, palettes, color, segments.",
       "description": "LED strips and matrices running WLED: power, brightness, presets, effects with speed and intensity, palettes, color and segments.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.0.1/wled_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/wled-v1.0.1/wled/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/wled-v1.1.0/wled/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/wled-macos/readme.md",
-      "sha256": "9a24e638cce95ad5e4677a44456c970b498871d2ead53213ff5c9824dd10b33d",
+      "sha256": "95aa8916234eabd85916857f9bdc0026ed45beaa880bdb901cff81e4f78905c9",
       "tags": [
         "Lighting",
         "Smart home"
@@ -2759,7 +2759,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "wled_macos_1.0.1.knobdeck",
+      "file": "wled_macos_1.1.0.knobdeck",
       "readmeFile": "wled_macos_readme.md"
     },
     {
@@ -2767,14 +2767,14 @@
       "name": "WLED",
       "summary": "WLED LED strips: power, brightness, presets, effects with speed and intensity, palettes, color, segments.",
       "description": "LED strips and matrices running WLED: power, brightness, presets, effects with speed and intensity, palettes, color and segments.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.0.1/wled_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/wled-v1.0.1/wled/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/wled-v1.1.0/wled_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/wled-v1.1.0/wled/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/wled-windows/readme.md",
-      "sha256": "2a9d42c92778a82b5ebc825d3ab8318d3047bfb8e39d5b79eb00c6c13e852e83",
+      "sha256": "a644f5399e4c8c55217777882010114c43a61e59e0398fa64cb7d89a3616255f",
       "tags": [
         "Lighting",
         "Smart home"
@@ -2784,7 +2784,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "wled_windows_1.0.1.knobdeck",
+      "file": "wled_windows_1.1.0.knobdeck",
       "readmeFile": "wled_windows_readme.md"
     },
     {
@@ -2792,14 +2792,14 @@
       "name": "LIFX",
       "summary": "LIFX lights on your network: power, brightness, white temperature, hue, saturation, color. No account.",
       "description": "LIFX bulbs, strips and panels on your network: power, brightness, white temperature, hue, saturation and color. No account needed.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.0.1/lifx_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lifx-v1.0.1/lifx/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.1.0/lifx_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lifx-v1.1.0/lifx/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/lifx-linux/readme.md",
-      "sha256": "0b9a70de20c1fd4d457e91c6a6fb76dcd74cedc6ce4da919aaeff9ce40ad224f",
+      "sha256": "722d715a5adccce4917f28169ab5a1ae8191d18b75d5662562651f009aa18126",
       "tags": [
         "Lighting",
         "Smart home"
@@ -2809,7 +2809,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "lifx_linux_1.0.1.knobdeck",
+      "file": "lifx_linux_1.1.0.knobdeck",
       "readmeFile": "lifx_linux_readme.md"
     },
     {
@@ -2817,14 +2817,14 @@
       "name": "LIFX",
       "summary": "LIFX lights on your network: power, brightness, white temperature, hue, saturation, color. No account.",
       "description": "LIFX bulbs, strips and panels on your network: power, brightness, white temperature, hue, saturation and color. No account needed.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.0.1/lifx_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lifx-v1.0.1/lifx/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.1.0/lifx_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lifx-v1.1.0/lifx/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/lifx-macos/readme.md",
-      "sha256": "6014fb1ad8002b2b82c8743920f1dfc09c1ad93512066230a23f31758217929c",
+      "sha256": "7f71d20f84a0f34331fd9c0d26a7d9c82f22ff98bc8ab839228104f7b99d7ead",
       "tags": [
         "Lighting",
         "Smart home"
@@ -2834,7 +2834,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "lifx_macos_1.0.1.knobdeck",
+      "file": "lifx_macos_1.1.0.knobdeck",
       "readmeFile": "lifx_macos_readme.md"
     },
     {
@@ -2842,14 +2842,14 @@
       "name": "LIFX",
       "summary": "LIFX lights on your network: power, brightness, white temperature, hue, saturation, color. No account.",
       "description": "LIFX bulbs, strips and panels on your network: power, brightness, white temperature, hue, saturation and color. No account needed.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.0.1/lifx_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lifx-v1.0.1/lifx/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.1.0/lifx_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lifx-v1.1.0/lifx/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/lifx-windows/readme.md",
-      "sha256": "44b986a06a74054ea264232b5609c65e4c40b11165cd984996d122a878b3fc3e",
+      "sha256": "f621738eaada3cc04976051f21d6fbc2ac2af50fbfb1fe14235830a41330d059",
       "tags": [
         "Lighting",
         "Smart home"
@@ -2859,7 +2859,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "lifx_windows_1.0.1.knobdeck",
+      "file": "lifx_windows_1.1.0.knobdeck",
       "readmeFile": "lifx_windows_readme.md"
     },
     {
@@ -2942,14 +2942,14 @@
       "name": "VTube Studio",
       "summary": "Hotkeys, models and expressions on keys; move, resize or drive a parameter on a dial.",
       "description": "VTube Studio hotkeys, models and expressions on keys; move, resize and rotate the model or drive a tracking parameter on a dial; the current model on a key.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/vtube-studio-v1.0.1/vtube-studio_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/vtube-studio-v1.0.1/vtube-studio/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/vtube-studio-v1.1.0/vtube-studio_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/vtube-studio-v1.1.0/vtube-studio/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/vtube-studio-macos/readme.md",
-      "sha256": "dc0a11029d29c7c96df92117354a2b23c818b7e042d7b25f19a738f409727c17",
+      "sha256": "7f9fec2de20a2e2a263a90efbe06b73d6b6a2c6f3441b32aed3167f6284772c9",
       "tags": [
         "Streaming",
         "VTubing"
@@ -2959,7 +2959,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "vtube-studio_macos_1.0.1.knobdeck",
+      "file": "vtube-studio_macos_1.1.0.knobdeck",
       "readmeFile": "vtube-studio_macos_readme.md"
     },
     {
@@ -2967,14 +2967,14 @@
       "name": "VTube Studio",
       "summary": "Hotkeys, models and expressions on keys; move, resize or drive a parameter on a dial.",
       "description": "VTube Studio hotkeys, models and expressions on keys; move, resize and rotate the model or drive a tracking parameter on a dial; the current model on a key.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/vtube-studio-v1.0.1/vtube-studio_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/vtube-studio-v1.0.1/vtube-studio/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/vtube-studio-v1.1.0/vtube-studio_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/vtube-studio-v1.1.0/vtube-studio/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/vtube-studio-windows/readme.md",
-      "sha256": "0bba91aad7ab1381f830e2c463869fea178ba5a914bd96b1ba177c0b4ada6517",
+      "sha256": "a3e1c19c145d82b2c02b4fc768a261e9deb08ecd7908df5dea1e1d8572360e20",
       "tags": [
         "Streaming",
         "VTubing"
@@ -2984,7 +2984,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "vtube-studio_windows_1.0.1.knobdeck",
+      "file": "vtube-studio_windows_1.1.0.knobdeck",
       "readmeFile": "vtube-studio_windows_readme.md"
     },
     {
@@ -2992,14 +2992,14 @@
       "name": "Blender",
       "summary": "Playback, frames, workspaces, shading, render, brush and transform dials through the KnobDeck add-on.",
       "description": "Control Blender through the KnobDeck add-on: playback and frames, workspaces, viewport shading, overlays and X-ray, render, save, undo, brush size and strength, and the selected objects' transform on a dial.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.1.0/blender_linux_1.1.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/blender-v1.1.0/blender/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.2.0/blender_linux_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/blender-v1.2.0/blender/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/blender-linux/readme.md",
-      "sha256": "a19f4dc6af0d0606e42ff45661dc6e0695e56b50ea588985f60798cb734c451a",
+      "sha256": "2123ed8ca7a695be5d5b999ef2b9e11b0fc6d8f4fdb96811a72260a3769489f4",
       "tags": [
         "3D",
         "Creative"
@@ -3009,7 +3009,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "blender_linux_1.1.0.knobdeck",
+      "file": "blender_linux_1.2.0.knobdeck",
       "readmeFile": "blender_linux_readme.md"
     },
     {
@@ -3017,14 +3017,14 @@
       "name": "Blender",
       "summary": "Playback, frames, workspaces, shading, render, brush and transform dials through the KnobDeck add-on.",
       "description": "Control Blender through the KnobDeck add-on: playback and frames, workspaces, viewport shading, overlays and X-ray, render, save, undo, brush size and strength, and the selected objects' transform on a dial.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.1.0/blender_macos_1.1.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/blender-v1.1.0/blender/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.2.0/blender_macos_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/blender-v1.2.0/blender/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/blender-macos/readme.md",
-      "sha256": "9d4f0896d2165839c595f46acce64d7c691c71257b8047b697004fc6fe86afc2",
+      "sha256": "e0d2e6987bde22af19e8dfee3ed98f8d44e0642a7b928aca2c9c1abb52159dbc",
       "tags": [
         "3D",
         "Creative"
@@ -3034,7 +3034,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "blender_macos_1.1.0.knobdeck",
+      "file": "blender_macos_1.2.0.knobdeck",
       "readmeFile": "blender_macos_readme.md"
     },
     {
@@ -3042,14 +3042,14 @@
       "name": "Blender",
       "summary": "Playback, frames, workspaces, shading, render, brush and transform dials through the KnobDeck add-on.",
       "description": "Control Blender through the KnobDeck add-on: playback and frames, workspaces, viewport shading, overlays and X-ray, render, save, undo, brush size and strength, and the selected objects' transform on a dial.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.1.0/blender_windows_1.1.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/blender-v1.1.0/blender/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/blender-v1.2.0/blender_windows_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/blender-v1.2.0/blender/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/blender-windows/readme.md",
-      "sha256": "f55fe9d3ef8e73d60d791b4bad015ee889b92d313e969246291ab7a2501ef7b1",
+      "sha256": "85f44d7d40c791888596fa2f98d5098ff1e3301445367c885f28d5df4fd10d6b",
       "tags": [
         "3D",
         "Creative"
@@ -3059,7 +3059,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "blender_windows_1.1.0.knobdeck",
+      "file": "blender_windows_1.2.0.knobdeck",
       "readmeFile": "blender_windows_readme.md"
     },
     {
@@ -3067,14 +3067,14 @@
       "name": "Toolbox",
       "summary": "Counters on a key or dial, dice, coin flip, random pick and a tally file.",
       "description": "Counters on a key or a dial (kept across restarts), dice, a coin flip, a random pick from your own list and a tally that writes each press to a file.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.0.1/toolbox_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/toolbox-v1.0.1/toolbox/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.1.0/toolbox_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/toolbox-v1.1.0/toolbox/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/toolbox-linux/readme.md",
-      "sha256": "0e5bb23aeef2aefc48f84b1a0ac509f8875d4fda812ed6aa63dc480a46f98893",
+      "sha256": "2498d8b269f7679c2937201130cd93b97dc8cb3842c9e3c27b3e806db61a2c56",
       "tags": [
         "Productivity",
         "Utilities"
@@ -3084,7 +3084,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "toolbox_linux_1.0.1.knobdeck",
+      "file": "toolbox_linux_1.1.0.knobdeck",
       "readmeFile": "toolbox_linux_readme.md"
     },
     {
@@ -3092,14 +3092,14 @@
       "name": "Toolbox",
       "summary": "Counters on a key or dial, dice, coin flip, random pick and a tally file.",
       "description": "Counters on a key or a dial (kept across restarts), dice, a coin flip, a random pick from your own list and a tally that writes each press to a file.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.0.1/toolbox_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/toolbox-v1.0.1/toolbox/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.1.0/toolbox_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/toolbox-v1.1.0/toolbox/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/toolbox-macos/readme.md",
-      "sha256": "4b66a512f78c922a09e12c824a9f5c6671d0408c10eb914954821f57934d11cc",
+      "sha256": "d65a6900224524302890f0de9dc8d8364e18998eed1b0490ba1fe6c7c6147462",
       "tags": [
         "Productivity",
         "Utilities"
@@ -3109,7 +3109,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "toolbox_macos_1.0.1.knobdeck",
+      "file": "toolbox_macos_1.1.0.knobdeck",
       "readmeFile": "toolbox_macos_readme.md"
     },
     {
@@ -3117,14 +3117,14 @@
       "name": "Toolbox",
       "summary": "Counters on a key or dial, dice, coin flip, random pick and a tally file.",
       "description": "Counters on a key or a dial (kept across restarts), dice, a coin flip, a random pick from your own list and a tally that writes each press to a file.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.0.1/toolbox_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/toolbox-v1.0.1/toolbox/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/toolbox-v1.1.0/toolbox_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/toolbox-v1.1.0/toolbox/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/toolbox-windows/readme.md",
-      "sha256": "4b405eeb3ecaa6abeae9f7c7711a262a71680b52934238c8a08a13ff3c74eb26",
+      "sha256": "f90bce66ec0c163d40a6d26bff5674017b16e5e6e8accd13ed0e261e6587fa86",
       "tags": [
         "Productivity",
         "Utilities"
@@ -3134,7 +3134,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "toolbox_windows_1.0.1.knobdeck",
+      "file": "toolbox_windows_1.1.0.knobdeck",
       "readmeFile": "toolbox_windows_readme.md"
     },
     {
@@ -3232,14 +3232,14 @@
       "name": "Text to Speech",
       "summary": "Read the selection, the clipboard or your own text aloud; voice, rate and volume dials.",
       "description": "Read the selected text, the clipboard or your own text aloud with your computer's voices. Stop it, pick the voice, and set rate and volume on dials.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.0.1/text-to-speech_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/text-to-speech-v1.0.1/text-to-speech/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.1.0/text-to-speech_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/text-to-speech-v1.1.0/text-to-speech/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/text-to-speech-linux/readme.md",
-      "sha256": "ec9e5d32f53464b638042601b303c405f39f34a8d6adf27d6631cfae911234d0",
+      "sha256": "e75b18656bbf40274314d4bd13fa31cf91d75a833fa23b08850e8f7f2ffeb003",
       "tags": [
         "Accessibility",
         "Productivity"
@@ -3257,7 +3257,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "text-to-speech_linux_1.0.1.knobdeck",
+      "file": "text-to-speech_linux_1.1.0.knobdeck",
       "readmeFile": "text-to-speech_linux_readme.md"
     },
     {
@@ -3265,14 +3265,14 @@
       "name": "Text to Speech",
       "summary": "Read the selection, the clipboard or your own text aloud; voice, rate and volume dials.",
       "description": "Read the selected text, the clipboard or your own text aloud with your computer's voices. Stop it, pick the voice, and set rate and volume on dials.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.0.1/text-to-speech_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/text-to-speech-v1.0.1/text-to-speech/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.1.0/text-to-speech_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/text-to-speech-v1.1.0/text-to-speech/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/text-to-speech-macos/readme.md",
-      "sha256": "ccf6bc250e57946f20f020638b0544a71eb8abbc4cd47094402abe31b384ca3d",
+      "sha256": "337c4aa091faee6300ba50eef5e58f0c0496db4087b7e1eccccdf5e23c8970f1",
       "tags": [
         "Accessibility",
         "Productivity"
@@ -3290,7 +3290,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "text-to-speech_macos_1.0.1.knobdeck",
+      "file": "text-to-speech_macos_1.1.0.knobdeck",
       "readmeFile": "text-to-speech_macos_readme.md"
     },
     {
@@ -3298,14 +3298,14 @@
       "name": "Text to Speech",
       "summary": "Read the selection, the clipboard or your own text aloud; voice, rate and volume dials.",
       "description": "Read the selected text, the clipboard or your own text aloud with your computer's voices. Stop it, pick the voice, and set rate and volume on dials.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.0.1/text-to-speech_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/text-to-speech-v1.0.1/text-to-speech/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.1.0/text-to-speech_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/text-to-speech-v1.1.0/text-to-speech/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/text-to-speech-windows/readme.md",
-      "sha256": "6d92e4831b89c025fc07ab62e07d113bb17cb57306a9210a5bf0ac9b94e5d368",
+      "sha256": "19d91901dcbffdedf41e7941862f058a6711090585e68739367617564f8d08cc",
       "tags": [
         "Accessibility",
         "Productivity"
@@ -3323,7 +3323,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "text-to-speech_windows_1.0.1.knobdeck",
+      "file": "text-to-speech_windows_1.1.0.knobdeck",
       "readmeFile": "text-to-speech_windows_readme.md"
     },
     {
@@ -3331,14 +3331,14 @@
       "name": "Finance",
       "summary": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and dial. No account.",
       "description": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and a watchlist dial. No account needed.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.0.1/finance_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/finance-v1.0.1/finance/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/finance-v1.1.0/finance/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/finance-linux/readme.md",
-      "sha256": "3e078afaf83473233a1bbf70ac1a62207ae92a18228ff039eab5ec843069176d",
+      "sha256": "0f55f62f921a83f07c4c0ce161bce501cddb437ccc1d3297619c038a24d4805e",
       "tags": [
         "Finance",
         "Information"
@@ -3348,7 +3348,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "finance_linux_1.0.1.knobdeck",
+      "file": "finance_linux_1.1.0.knobdeck",
       "readmeFile": "finance_linux_readme.md"
     },
     {
@@ -3356,14 +3356,14 @@
       "name": "Finance",
       "summary": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and dial. No account.",
       "description": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and a watchlist dial. No account needed.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.0.1/finance_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/finance-v1.0.1/finance/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/finance-v1.1.0/finance/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/finance-macos/readme.md",
-      "sha256": "18f2ec1b2b7c30963c3130e9f8095ad19a6d281bdab1f543b472228b55f0e708",
+      "sha256": "863752d3fda3daee8571e4282fd6d566fbd223bf6d6b4e2ff93b82cd2ef37ae4",
       "tags": [
         "Finance",
         "Information"
@@ -3373,7 +3373,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "finance_macos_1.0.1.knobdeck",
+      "file": "finance_macos_1.1.0.knobdeck",
       "readmeFile": "finance_macos_readme.md"
     },
     {
@@ -3381,14 +3381,14 @@
       "name": "Finance",
       "summary": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and dial. No account.",
       "description": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and a watchlist dial. No account needed.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.0.1/finance_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/finance-v1.0.1/finance/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/finance-v1.1.0/finance/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/finance-windows/readme.md",
-      "sha256": "0e56c111339dad32239a5c4992fc652147a4480433e7f49209806c95faf4adaf",
+      "sha256": "bef3723d5b5d29b79154a458162941260801ee417fe8059554d5d7642e24303a",
       "tags": [
         "Finance",
         "Information"
@@ -3398,7 +3398,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "finance_windows_1.0.1.knobdeck",
+      "file": "finance_windows_1.1.0.knobdeck",
       "readmeFile": "finance_windows_readme.md"
     },
     {
@@ -3483,14 +3483,14 @@
       "name": "MIDI",
       "summary": "Send notes, CCs and program changes to any MIDI port, turn a CC on a dial, and see incoming values on a key.",
       "description": "Send MIDI notes, control changes, program changes and raw messages to any MIDI port, turn a CC on a dial, and show incoming CCs and notes on a key.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.0.1/midi_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/midi-v1.0.1/midi/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.1.0/midi_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/midi-v1.1.0/midi/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/midi-linux/readme.md",
-      "sha256": "5249cbff91c7bfc9831db2961b4d5b3ac0b15bbf1bf8c042521c157da25a17a0",
+      "sha256": "ec55371887f8ce29a08e121dd0e39403cb8052d177b41bd2d3f78944b8338ed5",
       "tags": [
         "Music",
         "Audio"
@@ -3500,7 +3500,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "midi_linux_1.0.1.knobdeck",
+      "file": "midi_linux_1.1.0.knobdeck",
       "readmeFile": "midi_linux_readme.md"
     },
     {
@@ -3508,14 +3508,14 @@
       "name": "MIDI",
       "summary": "Send notes, CCs and program changes to any MIDI port, turn a CC on a dial, and see incoming values on a key.",
       "description": "Send MIDI notes, control changes, program changes and raw messages to any MIDI port, turn a CC on a dial, and show incoming CCs and notes on a key.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.0.1/midi_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/midi-v1.0.1/midi/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.1.0/midi_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/midi-v1.1.0/midi/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/midi-macos/readme.md",
-      "sha256": "b34a9fa4d58e3c2fdb8f6272033ae6d4c53199e5a7c7aed584d01e92d609516a",
+      "sha256": "51474637a47fd2cf36a89223e80f7ee50b973e6e74acfddf1dd012bc38349806",
       "tags": [
         "Music",
         "Audio"
@@ -3525,7 +3525,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "midi_macos_1.0.1.knobdeck",
+      "file": "midi_macos_1.1.0.knobdeck",
       "readmeFile": "midi_macos_readme.md"
     },
     {
@@ -3533,14 +3533,14 @@
       "name": "MIDI",
       "summary": "Send notes, CCs and program changes to any MIDI port, turn a CC on a dial, and see incoming values on a key.",
       "description": "Send MIDI notes, control changes, program changes and raw messages to any MIDI port, turn a CC on a dial, and show incoming CCs and notes on a key.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.0.1/midi_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/midi-v1.0.1/midi/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/midi-v1.1.0/midi_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/midi-v1.1.0/midi/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/midi-windows/readme.md",
-      "sha256": "5f784d9884c2ea58f96a16b34effe15c4cbcd7a0f51d4eff7f46a4d08fbc0a7c",
+      "sha256": "f69e41d5a81e18625ee3919cec71c3a49e84a0a7a2fcc27532bd3443da8fa5e3",
       "tags": [
         "Music",
         "Audio"
@@ -3550,7 +3550,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "midi_windows_1.0.1.knobdeck",
+      "file": "midi_windows_1.1.0.knobdeck",
       "readmeFile": "midi_windows_readme.md"
     },
     {
@@ -3558,14 +3558,14 @@
       "name": "DAW Control (Mackie)",
       "summary": "Control your DAW as a Mackie Control surface: transport, jog, faders, banks, mute / solo / arm, with its LEDs and track names.",
       "description": "Control your DAW as a Mackie Control surface: transport, jog wheel, faders, V-Pots, banks, mute / solo / record arm / select, with the DAW's LEDs, fader positions, track names and time display.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.0.1/daw-mackie_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/daw-mackie-v1.0.1/daw-mackie/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.1.0/daw-mackie_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/daw-mackie-v1.1.0/daw-mackie/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/daw-mackie-linux/readme.md",
-      "sha256": "aefe62e3e314349a9c8259faac4bbaebf8d656ee8d9bee8169ac83b6d770bf13",
+      "sha256": "25aa68c5748ba6e9e9566732bb16b81dc47e91bd41c419f80940b7f05b2498ff",
       "tags": [
         "Music",
         "Audio"
@@ -3575,7 +3575,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "daw-mackie_linux_1.0.1.knobdeck",
+      "file": "daw-mackie_linux_1.1.0.knobdeck",
       "readmeFile": "daw-mackie_linux_readme.md"
     },
     {
@@ -3583,14 +3583,14 @@
       "name": "DAW Control (Mackie)",
       "summary": "Control your DAW as a Mackie Control surface: transport, jog, faders, banks, mute / solo / arm, with its LEDs and track names.",
       "description": "Control your DAW as a Mackie Control surface: transport, jog wheel, faders, V-Pots, banks, mute / solo / record arm / select, with the DAW's LEDs, fader positions, track names and time display.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.0.1/daw-mackie_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/daw-mackie-v1.0.1/daw-mackie/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.1.0/daw-mackie_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/daw-mackie-v1.1.0/daw-mackie/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/daw-mackie-macos/readme.md",
-      "sha256": "460b134edbc4ce4c52da92853a1c8e1f3f366c5a1157a2b02b27554ea09a87a9",
+      "sha256": "20c874acc7e7bafeb46a69ffc130ff8a0674df379fc6b5417166fc9297627bef",
       "tags": [
         "Music",
         "Audio"
@@ -3600,7 +3600,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "daw-mackie_macos_1.0.1.knobdeck",
+      "file": "daw-mackie_macos_1.1.0.knobdeck",
       "readmeFile": "daw-mackie_macos_readme.md"
     },
     {
@@ -3608,14 +3608,14 @@
       "name": "DAW Control (Mackie)",
       "summary": "Control your DAW as a Mackie Control surface: transport, jog, faders, banks, mute / solo / arm, with its LEDs and track names.",
       "description": "Control your DAW as a Mackie Control surface: transport, jog wheel, faders, V-Pots, banks, mute / solo / record arm / select, with the DAW's LEDs, fader positions, track names and time display.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.0.1/daw-mackie_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/daw-mackie-v1.0.1/daw-mackie/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.1.0/daw-mackie_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/daw-mackie-v1.1.0/daw-mackie/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/daw-mackie-windows/readme.md",
-      "sha256": "25edcbc3166634a6d0ab034adb9b34aa4b3eec5f29db11ee9b524c46506a48c8",
+      "sha256": "abd400b1f58cda50af6efc348739f4173b864d3ec441af4c135437af313b5b56",
       "tags": [
         "Music",
         "Audio"
@@ -3625,7 +3625,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "daw-mackie_windows_1.0.1.knobdeck",
+      "file": "daw-mackie_windows_1.1.0.knobdeck",
       "readmeFile": "daw-mackie_windows_readme.md"
     },
     {
@@ -3633,14 +3633,14 @@
       "name": "REAPER",
       "summary": "Transport with live state, markers, any action by command id, track volume / pan dials, mute, solo, arm.",
       "description": "REAPER transport with live state, markers, any action by command id, and track volume, pan, mute, solo and record arm on keys and dials, over REAPER's web browser interface.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.0.1/reaper_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/reaper-v1.0.1/reaper/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.1.0/reaper_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/reaper-v1.1.0/reaper/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/reaper-linux/readme.md",
-      "sha256": "259a5f9a3a100165420096f1adf6ee56e2dad6a8ce91872a421d8522f2760fe9",
+      "sha256": "a6b82a76917ece3fdb41d413c90d57bc394462f518145099f16de749b58f4850",
       "tags": [
         "Audio",
         "Music",
@@ -3651,7 +3651,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "reaper_linux_1.0.1.knobdeck",
+      "file": "reaper_linux_1.1.0.knobdeck",
       "readmeFile": "reaper_linux_readme.md"
     },
     {
@@ -3659,14 +3659,14 @@
       "name": "REAPER",
       "summary": "Transport with live state, markers, any action by command id, track volume / pan dials, mute, solo, arm.",
       "description": "REAPER transport with live state, markers, any action by command id, and track volume, pan, mute, solo and record arm on keys and dials, over REAPER's web browser interface.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.0.1/reaper_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/reaper-v1.0.1/reaper/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.1.0/reaper_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/reaper-v1.1.0/reaper/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/reaper-macos/readme.md",
-      "sha256": "66c0cee0d0e272876f9fa552f1bb34a54c5300b01e6bffbb9c66ee664fdc7599",
+      "sha256": "492122c7b147fccbc9d29f0ab829b37d88467dd394973e2822231b47383fd18c",
       "tags": [
         "Audio",
         "Music",
@@ -3677,7 +3677,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "reaper_macos_1.0.1.knobdeck",
+      "file": "reaper_macos_1.1.0.knobdeck",
       "readmeFile": "reaper_macos_readme.md"
     },
     {
@@ -3685,14 +3685,14 @@
       "name": "REAPER",
       "summary": "Transport with live state, markers, any action by command id, track volume / pan dials, mute, solo, arm.",
       "description": "REAPER transport with live state, markers, any action by command id, and track volume, pan, mute, solo and record arm on keys and dials, over REAPER's web browser interface.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.0.1/reaper_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/reaper-v1.0.1/reaper/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.1.0/reaper_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/reaper-v1.1.0/reaper/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/reaper-windows/readme.md",
-      "sha256": "5a21606b386f4c4eb21d24ba7ecba51f557ebc6bca001d9908d7bc6c40c1f7cc",
+      "sha256": "a03609f550bba716e6c7c36b92807665c9f05d54b973115e8151ae339b094bf6",
       "tags": [
         "Audio",
         "Music",
@@ -3703,7 +3703,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "reaper_windows_1.0.1.knobdeck",
+      "file": "reaper_windows_1.1.0.knobdeck",
       "readmeFile": "reaper_windows_readme.md"
     },
     {
@@ -3711,14 +3711,14 @@
       "name": "MQTT",
       "summary": "Publish to your MQTT broker, toggle and dim devices, show a topic's value. Zigbee2MQTT, Tasmota, Shelly.",
       "description": "Publish messages, toggle and dim devices, and show a topic's value on a key through your MQTT broker. Works with Zigbee2MQTT, Tasmota and Shelly.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mqtt-v1.0.1/mqtt_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/mqtt-v1.0.1/mqtt/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mqtt-v1.1.0/mqtt_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/mqtt-v1.1.0/mqtt/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/mqtt-linux/readme.md",
-      "sha256": "7d68c2028e55647ec866655da127db4bd55bca141ad8d4d369eb39befc5d9c43",
+      "sha256": "1beab443cebec9c328e7f563be3959f5bc04e7b39f9a97075d78bcc3e79a2b53",
       "tags": [
         "Smart home",
         "Automation"
@@ -3736,7 +3736,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "mqtt_linux_1.0.1.knobdeck",
+      "file": "mqtt_linux_1.1.0.knobdeck",
       "readmeFile": "mqtt_linux_readme.md"
     },
     {
@@ -3744,14 +3744,14 @@
       "name": "MQTT",
       "summary": "Publish to your MQTT broker, toggle and dim devices, show a topic's value. Zigbee2MQTT, Tasmota, Shelly.",
       "description": "Publish messages, toggle and dim devices, and show a topic's value on a key through your MQTT broker. Works with Zigbee2MQTT, Tasmota and Shelly.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mqtt-v1.0.1/mqtt_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/mqtt-v1.0.1/mqtt/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mqtt-v1.1.0/mqtt_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/mqtt-v1.1.0/mqtt/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/mqtt-macos/readme.md",
-      "sha256": "5c448946428b62aa674ad532814f2203d34ad40523f15128566ad249c35c0aea",
+      "sha256": "5d7f7206408a84849c261272bc1561525606834fd7b8e3b5314caf05b3619572",
       "tags": [
         "Smart home",
         "Automation"
@@ -3769,7 +3769,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "mqtt_macos_1.0.1.knobdeck",
+      "file": "mqtt_macos_1.1.0.knobdeck",
       "readmeFile": "mqtt_macos_readme.md"
     },
     {
@@ -3777,14 +3777,14 @@
       "name": "MQTT",
       "summary": "Publish to your MQTT broker, toggle and dim devices, show a topic's value. Zigbee2MQTT, Tasmota, Shelly.",
       "description": "Publish messages, toggle and dim devices, and show a topic's value on a key through your MQTT broker. Works with Zigbee2MQTT, Tasmota and Shelly.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mqtt-v1.0.1/mqtt_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/mqtt-v1.0.1/mqtt/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/mqtt-v1.1.0/mqtt_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/mqtt-v1.1.0/mqtt/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/mqtt-windows/readme.md",
-      "sha256": "1c97afc17bdea99b176f0725ca26e673e4d56a77945983df068847910ed6f7dd",
+      "sha256": "ca94cb318ea8a968911fb35529b0e893056a3569df0dc7fdacde5e7178db02bb",
       "tags": [
         "Smart home",
         "Automation"
@@ -3802,7 +3802,7 @@
         "browser"
       ],
       "featured": false,
-      "file": "mqtt_windows_1.0.1.knobdeck",
+      "file": "mqtt_windows_1.1.0.knobdeck",
       "readmeFile": "mqtt_windows_readme.md"
     },
     {
@@ -3810,14 +3810,14 @@
       "name": "OpenRGB",
       "summary": "RGB lighting through OpenRGB: load profiles, set a colour on all devices or one, brightness dial.",
       "description": "RGB lighting through OpenRGB: load profiles, set a colour on every device or one, and a brightness dial.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.0.1/openrgb_linux_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/openrgb-v1.0.1/openrgb/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/openrgb-v1.1.0/openrgb/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/openrgb-linux/readme.md",
-      "sha256": "69336810a4061c8cdc5c9eb8704275a4e07d9758d269e9137d0d3bf8b584ae1c",
+      "sha256": "55f857c5d5879c19883e48478320bf87251ddf4face052880fe207eb2d4f521c",
       "tags": [
         "Lighting",
         "RGB"
@@ -3827,7 +3827,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "openrgb_linux_1.0.1.knobdeck",
+      "file": "openrgb_linux_1.1.0.knobdeck",
       "readmeFile": "openrgb_linux_readme.md"
     },
     {
@@ -3835,14 +3835,14 @@
       "name": "OpenRGB",
       "summary": "RGB lighting through OpenRGB: load profiles, set a colour on all devices or one, brightness dial.",
       "description": "RGB lighting through OpenRGB: load profiles, set a colour on every device or one, and a brightness dial.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.0.1/openrgb_macos_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/openrgb-v1.0.1/openrgb/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_macos_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/openrgb-v1.1.0/openrgb/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/openrgb-macos/readme.md",
-      "sha256": "c992c95ee858554787b5457764cab1da6b8ed5e66e528e2d320d3ff9640ec708",
+      "sha256": "07077aa4f40df3ee897465186dc13f132142820adeb1a1ed1784bf3605d8f847",
       "tags": [
         "Lighting",
         "RGB"
@@ -3852,7 +3852,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "openrgb_macos_1.0.1.knobdeck",
+      "file": "openrgb_macos_1.1.0.knobdeck",
       "readmeFile": "openrgb_macos_readme.md"
     },
     {
@@ -3860,14 +3860,14 @@
       "name": "OpenRGB",
       "summary": "RGB lighting through OpenRGB: load profiles, set a colour on all devices or one, brightness dial.",
       "description": "RGB lighting through OpenRGB: load profiles, set a colour on every device or one, and a brightness dial.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.0.1/openrgb_windows_1.0.1.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/openrgb-v1.0.1/openrgb/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/openrgb-v1.1.0/openrgb/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/openrgb-windows/readme.md",
-      "sha256": "4c1c133ced2a9737a16906bbeff7edcdbfa7d784d88ec9c1e1ee7e6ec48cc180",
+      "sha256": "c1e3aae57cd97f3bc91c886a5a3617e3c658591968745c5a8fe2f0c5ad754ca6",
       "tags": [
         "Lighting",
         "RGB"
@@ -3877,7 +3877,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "openrgb_windows_1.0.1.knobdeck",
+      "file": "openrgb_windows_1.1.0.knobdeck",
       "readmeFile": "openrgb_windows_readme.md"
     },
     {
@@ -3885,14 +3885,14 @@
       "name": "Ableton Live",
       "summary": "Transport, record, tempo, mixer, scenes, locators and device parameter dials with live state, through the KnobDeck Remote Script.",
       "description": "Control Ableton Live through the KnobDeck Remote Script: transport, record, metronome, loop, tempo and tap tempo, the mixer (master and track volume, pan, mute, solo, arm), scenes, track and scene selection, locators, undo, Capture MIDI and the selected device's parameters on dials, with live state on every key.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ableton-v1.1.0/ableton_macos_1.1.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ableton-v1.1.0/ableton/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ableton-v1.2.0/ableton_macos_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ableton-v1.2.0/ableton/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ableton-macos/readme.md",
-      "sha256": "ab1952f7c9f3d70b6de519c9bf7ab2ce0236932be0725c0e24df8fe1716a2732",
+      "sha256": "3f130f6edd7a252bd867b18985748e538c0db1927b049e8d03854ec69a6d3732",
       "tags": [
         "Audio",
         "Music",
@@ -3903,7 +3903,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "ableton_macos_1.1.0.knobdeck",
+      "file": "ableton_macos_1.2.0.knobdeck",
       "readmeFile": "ableton_macos_readme.md"
     },
     {
@@ -3911,14 +3911,14 @@
       "name": "Ableton Live",
       "summary": "Transport, record, tempo, mixer, scenes, locators and device parameter dials with live state, through the KnobDeck Remote Script.",
       "description": "Control Ableton Live through the KnobDeck Remote Script: transport, record, metronome, loop, tempo and tap tempo, the mixer (master and track volume, pan, mute, solo, arm), scenes, track and scene selection, locators, undo, Capture MIDI and the selected device's parameters on dials, with live state on every key.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ableton-v1.1.0/ableton_windows_1.1.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ableton-v1.1.0/ableton/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ableton-v1.2.0/ableton_windows_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/ableton-v1.2.0/ableton/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ableton-windows/readme.md",
-      "sha256": "4707f75050c81dec376f9a8fb25531334ccaaaf24311ef3318a1353316c15589",
+      "sha256": "5739a33ee4578e04180ac67addbbda3e56cfe0dc5e9550eec019276fe2370b58",
       "tags": [
         "Audio",
         "Music",
@@ -3929,7 +3929,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "ableton_windows_1.1.0.knobdeck",
+      "file": "ableton_windows_1.2.0.knobdeck",
       "readmeFile": "ableton_windows_readme.md"
     },
     {
@@ -3937,14 +3937,14 @@
       "name": "Lightroom Classic",
       "summary": "Every Develop slider on a dial with its live value, plus modules, photos, flags, ratings, labels and undo, through the KnobDeck plug-in.",
       "description": "Lightroom Classic on the dial: every Develop slider with its live value (press to reset), modules, next / previous photo, flags, ratings, colour labels, rotate, copy / paste settings, auto tone, undo and before / after, through the KnobDeck plug-in for Lightroom.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lightroom-classic-v1.1.0/lightroom-classic_macos_1.1.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lightroom-classic-v1.1.0/lightroom-classic/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lightroom-classic-v1.2.0/lightroom-classic_macos_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lightroom-classic-v1.2.0/lightroom-classic/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/lightroom-classic-macos/readme.md",
-      "sha256": "462e8ac4606c7907136f29f7b71bd6d6611b9ca7bae2f171bcbb8b647404dbd8",
+      "sha256": "0e377d8d77390bd3215d0fb330a3dfbfb09758fcc28651ae8423e714cdfb97df",
       "tags": [
         "Photo",
         "Creative"
@@ -3954,7 +3954,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "lightroom-classic_macos_1.1.0.knobdeck",
+      "file": "lightroom-classic_macos_1.2.0.knobdeck",
       "readmeFile": "lightroom-classic_macos_readme.md"
     },
     {
@@ -3962,14 +3962,14 @@
       "name": "Lightroom Classic",
       "summary": "Every Develop slider on a dial with its live value, plus modules, photos, flags, ratings, labels and undo, through the KnobDeck plug-in.",
       "description": "Lightroom Classic on the dial: every Develop slider with its live value (press to reset), modules, next / previous photo, flags, ratings, colour labels, rotate, copy / paste settings, auto tone, undo and before / after, through the KnobDeck plug-in for Lightroom.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lightroom-classic-v1.1.0/lightroom-classic_windows_1.1.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lightroom-classic-v1.1.0/lightroom-classic/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lightroom-classic-v1.2.0/lightroom-classic_windows_1.2.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/lightroom-classic-v1.2.0/lightroom-classic/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/lightroom-classic-windows/readme.md",
-      "sha256": "53b4d5e8481be3c055d834834cdbe6a005b9076cbec9a3a69223bd3c0aa1ef42",
+      "sha256": "991c8719eeff3919b1b55bbd5f7f0425720111c82dbd26d0f4d50646a6eb6062",
       "tags": [
         "Photo",
         "Creative"
@@ -3979,7 +3979,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "lightroom-classic_windows_1.1.0.knobdeck",
+      "file": "lightroom-classic_windows_1.2.0.knobdeck",
       "readmeFile": "lightroom-classic_windows_readme.md"
     },
     {
@@ -3987,14 +3987,14 @@
       "name": "Flight Simulator",
       "summary": "MSFS 2020 and 2024 over SimConnect: autopilot modes and bug dials, radios, transponder, gear, flaps, lights and readouts, with live state.",
       "description": "Microsoft Flight Simulator 2020 and 2024 over SimConnect: autopilot, heading / altitude / VS / speed / course dials, radios, transponder, gear, flaps, lights, trim, altimeter and readouts, with live state.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/flight-sim-v1.0.0/flight-sim_windows_1.0.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/flight-sim-v1.0.0/flight-sim/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/flight-sim-v1.1.0/flight-sim_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/flight-sim-v1.1.0/flight-sim/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/flight-sim-windows/readme.md",
-      "sha256": "2d071a84d01290ce356c640048f015e5d2e4c53595ae7eb4fc5aaa8ce54fac2b",
+      "sha256": "dd07491cd3642644c6acf370cebc5f751b68937d1e5a1a109d4f3bb00b378db0",
       "tags": [
         "Gaming",
         "Simulation"
@@ -4004,7 +4004,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "flight-sim_windows_1.0.0.knobdeck",
+      "file": "flight-sim_windows_1.1.0.knobdeck",
       "readmeFile": "flight-sim_windows_readme.md"
     },
     {
@@ -4012,14 +4012,14 @@
       "name": "USB Camera",
       "summary": "Webcam sliders and switches for every control the camera supports: brightness, white balance, exposure, focus, zoom, pan and tilt.",
       "description": "Webcam controls: brightness, contrast, white balance, exposure, focus, zoom, pan and tilt, for every control the camera supports.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/usb-camera-v1.0.0/usb-camera_linux_1.0.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/usb-camera-v1.0.0/usb-camera/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/usb-camera-v1.1.0/usb-camera_linux_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/usb-camera-v1.1.0/usb-camera/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/usb-camera-linux/readme.md",
-      "sha256": "c70e9c91b1306bc40665a562f81fd09118f3d9690b6e9818277fa96ac12e9188",
+      "sha256": "b511d163183f25c278093645db1dde0cb64f132df202a6552f2e4d792c09c7df",
       "tags": [
         "Streaming",
         "Camera"
@@ -4029,7 +4029,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "usb-camera_linux_1.0.0.knobdeck",
+      "file": "usb-camera_linux_1.1.0.knobdeck",
       "readmeFile": "usb-camera_linux_readme.md"
     },
     {
@@ -4037,14 +4037,14 @@
       "name": "USB Camera",
       "summary": "Webcam sliders and switches for every control the camera supports: brightness, white balance, exposure, focus, zoom, pan and tilt.",
       "description": "Webcam controls: brightness, contrast, white balance, exposure, focus, zoom, pan and tilt, for every control the camera supports.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "KnobDeck",
       "repositoryUrl": "https://github.com/Knobdeck/knobdeck-plugins",
-      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/usb-camera-v1.0.0/usb-camera_windows_1.0.0.knobdeck",
-      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/usb-camera-v1.0.0/usb-camera/icons/app-icon.svg",
+      "artifactUrl": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/usb-camera-v1.1.0/usb-camera_windows_1.1.0.knobdeck",
+      "iconUrl": "https://raw.githubusercontent.com/Knobdeck/knobdeck-plugins/usb-camera-v1.1.0/usb-camera/icons/app-icon.svg",
       "icon": "app-icon.svg",
       "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/usb-camera-windows/readme.md",
-      "sha256": "98205790eaeffb3ddf5b817ec2c1344c577ba2a80c0336547fe78344e35a027c",
+      "sha256": "d642808a64e1d5352ddf357ab8abdc838d8112091acc3c7e3c27275f8a5b3a47",
       "tags": [
         "Streaming",
         "Camera"
@@ -4054,7 +4054,7 @@
       ],
       "uses": [],
       "featured": false,
-      "file": "usb-camera_windows_1.0.0.knobdeck",
+      "file": "usb-camera_windows_1.1.0.knobdeck",
       "readmeFile": "usb-camera_windows_readme.md"
     }
   ]

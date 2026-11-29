@@ -2,6 +2,278 @@
   "id": "govee",
   "versions": [
     {
+      "version": "1.1.0",
+      "tag": "govee-v1.1.0",
+      "released": "2026-11-29T10:56:17Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "govee",
+        "version": "1.1.0",
+        "name": "Govee",
+        "summary": "Govee lights: power, brightness, color, color temperature, scenes. LAN or API key.",
+        "tags": [
+          "Lighting",
+          "Smart home"
+        ],
+        "sort": 29
+      },
+      "platforms": {
+        "linux": {
+          "id": "govee-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_linux_1.1.0.knobdeck",
+          "sha256": "a5d3804e44d84a633a93d71bd9a87ed04171cad29938b526beeed62f36a6f740",
+          "size": 2910898,
+          "file": "govee_linux_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_linux_readme.md",
+          "readmeFile": "govee_linux_readme.md",
+          "name": "Govee",
+          "description": "Govee lights and light strips: power, brightness, color, color temperature and scenes. Local LAN control, or your Govee API key for other models.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "govee-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_macos_1.1.0.knobdeck",
+          "sha256": "986babc3c0c402a1d414eb8a4d4b9bda6b7e18e01255bf1304ca8a433153fb02",
+          "size": 3558802,
+          "file": "govee_macos_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_macos_readme.md",
+          "readmeFile": "govee_macos_readme.md",
+          "name": "Govee",
+          "description": "Govee lights and light strips: power, brightness, color, color temperature and scenes. Local LAN control, or your Govee API key for other models.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "govee-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_windows_1.1.0.knobdeck",
+          "sha256": "95205cc67875f5d8d2784cb46d7e1630c1a63f2d78fff167eb97c7abac52ed3d",
+          "size": 1692625,
+          "file": "govee_windows_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/govee-v1.1.0/govee_windows_readme.md",
+          "readmeFile": "govee_windows_readme.md",
+          "name": "Govee",
+          "description": "Govee lights and light strips: power, brightness, color, color temperature and scenes. Local LAN control, or your Govee API key for other models.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "power": {
+          "type": "toggle",
+          "label": "Power",
+          "icon": "lightbulb",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "lightbulb-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "lightbulb"
+            }
+          ]
+        },
+        "brightness": {
+          "type": "slider",
+          "label": "Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "brightness-dial": {
+          "type": "dial",
+          "label": "Brightness (dial)",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "temperature": {
+          "type": "slider",
+          "label": "Color Temperature",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (K)",
+              "default": "200"
+            }
+          ],
+          "min": 2000,
+          "max": 9000,
+          "step": 100,
+          "unit": "K"
+        },
+        "temperature-dial": {
+          "type": "dial",
+          "label": "Color Temperature (dial)",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (K)",
+              "default": "200"
+            }
+          ]
+        },
+        "set-color": {
+          "type": "button",
+          "label": "Set Color",
+          "icon": "palette",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "color",
+              "type": "text",
+              "label": "Color (#RRGGBB)",
+              "default": "#FF8800"
+            }
+          ]
+        },
+        "set-brightness": {
+          "type": "button",
+          "label": "Set Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Brightness (%)",
+              "default": "50"
+            }
+          ]
+        },
+        "scene": {
+          "type": "button",
+          "label": "Scene (API key)",
+          "icon": "sparkles",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device"
+            },
+            {
+              "key": "scene",
+              "type": "select",
+              "label": "Scene"
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.0.1",
       "tag": "govee-v1.0.1",
       "released": "2026-11-19T13:31:28Z",

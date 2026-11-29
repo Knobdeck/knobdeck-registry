@@ -2,6 +2,265 @@
   "id": "soundboard",
   "versions": [
     {
+      "version": "1.1.0",
+      "tag": "soundboard-v1.1.0",
+      "released": "2026-11-29T10:57:03Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "soundboard",
+        "version": "1.1.0",
+        "name": "Soundboard",
+        "summary": "Play sound files from a key to any output, or to a virtual mic and your headphones at once.",
+        "tags": [
+          "Audio",
+          "Streaming"
+        ],
+        "sort": 92
+      },
+      "platforms": {
+        "linux": {
+          "id": "soundboard-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_linux_1.1.0.knobdeck",
+          "sha256": "4dadf2ad4c5ee303ff10c28610082bba7e781c84fafc13ed16b97072e40dd918",
+          "size": 750988,
+          "file": "soundboard_linux_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_linux_readme.md",
+          "readmeFile": "soundboard_linux_readme.md",
+          "name": "Soundboard",
+          "description": "Play sound files from a key to any output device, or two at once (your headphones and a virtual cable into your mic). Master volume dial; Soundpad on Windows.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "soundboard-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_macos_1.1.0.knobdeck",
+          "sha256": "8d17f24d9931df1cd622e6f3626425564710e3ddb96de16ae4a45e95e3a3a9df",
+          "size": 1313620,
+          "file": "soundboard_macos_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_macos_readme.md",
+          "readmeFile": "soundboard_macos_readme.md",
+          "name": "Soundboard",
+          "description": "Play sound files from a key to any output device, or two at once (your headphones and a virtual cable into your mic). Master volume dial; Soundpad on Windows.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "soundboard-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_windows_1.1.0.knobdeck",
+          "sha256": "1e0d55dba405bae8dcbcc4cb3ef419d13efb86a70a1df2fb732a56af0108ba18",
+          "size": 604957,
+          "file": "soundboard_windows_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_windows_readme.md",
+          "readmeFile": "soundboard_windows_readme.md",
+          "name": "Soundboard",
+          "description": "Play sound files from a key to any output device, or two at once (your headphones and a virtual cable into your mic). Master volume dial; Soundpad on Windows.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "play": {
+          "type": "button",
+          "label": "Play Sound",
+          "icon": "play",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "file",
+              "type": "text",
+              "label": "Sound file (mp3, wav, ogg, flac)"
+            },
+            {
+              "key": "output",
+              "type": "select",
+              "label": "Output device",
+              "default": "default"
+            },
+            {
+              "key": "output2",
+              "type": "select",
+              "label": "Also play on",
+              "default": ""
+            },
+            {
+              "key": "volume",
+              "type": "text",
+              "label": "Volume (%)",
+              "default": "100"
+            },
+            {
+              "key": "mode",
+              "type": "select",
+              "label": "When pressed while playing",
+              "default": "restart",
+              "options": [
+                "restart",
+                "stop",
+                "overlap",
+                "loop"
+              ]
+            }
+          ]
+        },
+        "hold": {
+          "type": "hold",
+          "label": "Hold to Play",
+          "icon": "play",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "file",
+              "type": "text",
+              "label": "Sound file (mp3, wav, ogg, flac)"
+            },
+            {
+              "key": "output",
+              "type": "select",
+              "label": "Output device",
+              "default": "default"
+            },
+            {
+              "key": "output2",
+              "type": "select",
+              "label": "Also play on",
+              "default": ""
+            },
+            {
+              "key": "volume",
+              "type": "text",
+              "label": "Volume (%)",
+              "default": "100"
+            },
+            {
+              "key": "loop",
+              "type": "checkbox",
+              "label": "Loop while held",
+              "default": true
+            }
+          ],
+          "released": {
+            "label": "Hold to play",
+            "icon": "play"
+          },
+          "held": {
+            "label": "Playing",
+            "icon": "volume-2"
+          }
+        },
+        "stop-all": {
+          "type": "button",
+          "label": "Stop All Sounds",
+          "icon": "square",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "master-volume": {
+          "type": "slider",
+          "label": "Soundboard Volume",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "master-volume-dial": {
+          "type": "dial",
+          "label": "Soundboard Volume (dial)",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "soundpad-play": {
+          "type": "button",
+          "label": "Soundpad: Play Sound",
+          "icon": "play",
+          "platforms": [
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "sound",
+              "type": "select",
+              "label": "Sound"
+            },
+            {
+              "key": "lines",
+              "type": "select",
+              "label": "Play on",
+              "default": "both",
+              "options": [
+                "both",
+                "speakers",
+                "mic"
+              ]
+            }
+          ]
+        },
+        "soundpad-stop": {
+          "type": "button",
+          "label": "Soundpad: Stop",
+          "icon": "square",
+          "platforms": [
+            "windows"
+          ],
+          "inputs": []
+        },
+        "soundpad-pause": {
+          "type": "button",
+          "label": "Soundpad: Pause / Resume",
+          "icon": "pause",
+          "platforms": [
+            "windows"
+          ],
+          "inputs": []
+        }
+      },
+      "setup": false,
+      "uses": []
+    },
+    {
       "version": "1.0.1",
       "tag": "soundboard-v1.0.1",
       "released": "2026-11-19T13:32:16Z",

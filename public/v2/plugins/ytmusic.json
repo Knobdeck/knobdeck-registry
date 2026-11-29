@@ -4,35 +4,42 @@
   "name": "YouTube Music Desktop",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.1.2",
-    "released": "2026-11-25T05:30:11Z",
+    "version": "1.2.0",
+    "released": "2026-11-29T10:57:31Z",
     "platforms": {
       "linux": {
         "id": "ytmusic-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.1.2/ytmusic_linux_1.1.2.knobdeck",
-        "sha256": "89aae479ad0428e0c8e8cb9daccbe5c08111229d021bbfb2568fd4b2c73d5c28",
-        "size": 2913593,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.2.0/ytmusic_linux_1.2.0.knobdeck",
+        "sha256": "eb5b61c6e4e7ff899fcdd9a8fa03b49bdeccdcb510c79f0bea5e9d685262da62",
+        "size": 2923100,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ytmusic-linux/readme.md"
       },
       "macos": {
         "id": "ytmusic-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.1.2/ytmusic_macos_1.1.2.knobdeck",
-        "sha256": "287aab08ddf5845b627196071bc895af11912a129e67fc994bb44b469c5d061f",
-        "size": 3592086,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.2.0/ytmusic_macos_1.2.0.knobdeck",
+        "sha256": "608e345c55a08d5f8fc8db2e3a5985e228bfac671781471cc82b19b5908ef752",
+        "size": 3598658,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ytmusic-macos/readme.md"
       },
       "windows": {
         "id": "ytmusic-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.1.2/ytmusic_windows_1.1.2.knobdeck",
-        "sha256": "4356a0c6bd4ee60e3d3501577a838dca372b7ef76af765a5ccaeb74bb004048b",
-        "size": 1710598,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/ytmusic-v1.2.0/ytmusic_windows_1.2.0.knobdeck",
+        "sha256": "50b7f1e88c137fc53d206881210fac5ae722a732e33f03ba26acaf3d94bbb2d6",
+        "size": 1713690,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/ytmusic-windows/readme.md"
       }
     }
   },
-  "changelog": "- The Now Playing tile shows the album art when there is one and otherwise your own icon, not a built-in music, play or pause icon.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": true,
   "versions": [
+    {
+      "version": "1.2.0",
+      "tag": "ytmusic-v1.2.0",
+      "released": "2026-11-29T10:57:31Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.1.2",
       "tag": "ytmusic-v1.1.2",
@@ -186,6 +193,24 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "volume-dial": {
+      "type": "dial",
+      "label": "Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "mute": {
       "type": "toggle",

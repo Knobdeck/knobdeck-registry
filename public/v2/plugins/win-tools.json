@@ -4,21 +4,28 @@
   "name": "Windows Tools",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.10.2",
-    "released": "2026-11-25T05:30:08Z",
+    "version": "1.11.0",
+    "released": "2026-11-29T10:57:25Z",
     "platforms": {
       "windows": {
         "id": "win-tools",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/win-tools-v1.10.2/win-tools_windows_1.10.2.knobdeck",
-        "sha256": "4f5103eeab0d53356bb25f1ba544451247b650b3cf0024912fa1b99a6db2b67c",
-        "size": 382042,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/win-tools-v1.11.0/win-tools_windows_1.11.0.knobdeck",
+        "sha256": "685845689f0e6997fa56971caf96d9fc0d5e04a141b111f4ec9e611acd5d0e2b",
+        "size": 387733,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/win-tools/readme.md"
       }
     }
   },
-  "changelog": "- System Stats drops its gauge icon while a reading is unavailable, so your own icon shows.",
+  "changelog": "- Dial counterparts for App Volume, Device Volume and Display Brightness (for hardware dials: turn left / right changes the value by the step, a press mutes where there is a mute).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.11.0",
+      "tag": "win-tools-v1.11.0",
+      "released": "2026-11-29T10:57:25Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.10.2",
       "tag": "win-tools-v1.10.2",
@@ -435,6 +442,28 @@
       "step": 1,
       "unit": "%"
     },
+    "app-volume-dial": {
+      "type": "dial",
+      "label": "App Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "app",
+          "type": "select",
+          "label": "App",
+          "default": "__foreground__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
+    },
     "toggle-mic-mute": {
       "type": "toggle",
       "label": "Mute Microphone",
@@ -665,6 +694,38 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "device-volume-dial": {
+      "type": "dial",
+      "label": "Device Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "flow",
+          "type": "select",
+          "label": "Type",
+          "default": "output",
+          "options": [
+            "output",
+            "input"
+          ]
+        },
+        {
+          "key": "device",
+          "type": "select",
+          "label": "Device",
+          "default": "__default__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "switch-window-wheel": {
       "type": "wheel",
@@ -1693,6 +1754,28 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Display Brightness (dial)",
+      "icon": "sun",
+      "platforms": [
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "display",
+          "type": "select",
+          "label": "Display",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "set-brightness": {
       "type": "button",

@@ -2,6 +2,367 @@
   "id": "spotify",
   "versions": [
     {
+      "version": "1.4.0",
+      "tag": "spotify-v1.4.0",
+      "released": "2026-11-29T10:57:06Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "spotify",
+        "version": "1.4.0",
+        "name": "Spotify",
+        "summary": "Play, pause, skip and now playing; likes, shuffle, volume, devices, playlists and the queue with your own Spotify app.",
+        "tags": [
+          "Music",
+          "Media"
+        ],
+        "featured": true,
+        "sort": 15
+      },
+      "platforms": {
+        "linux": {
+          "id": "spotify-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_linux_1.4.0.knobdeck",
+          "sha256": "401153bd3d1befe8a07eae5475755a5f435504ef9b6e27868c9dfd7d0bc9b592",
+          "size": 3562480,
+          "file": "spotify_linux_1.4.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_linux_readme.md",
+          "readmeFile": "spotify_linux_readme.md",
+          "name": "Spotify",
+          "description": "Play, pause, skip and now playing for the Spotify desktop app; likes, shuffle, repeat, volume, devices, playlists and the queue with your own Spotify app.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": [
+            "window",
+            "focus",
+            "selection",
+            "files",
+            "clipboard",
+            "document",
+            "browser"
+          ]
+        },
+        "macos": {
+          "id": "spotify-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_macos_1.4.0.knobdeck",
+          "sha256": "9be0ab5d07371ee4ca377383f972cbd6015f8e16cdda6d02b9fe524a81e5dd90",
+          "size": 3765150,
+          "file": "spotify_macos_1.4.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_macos_readme.md",
+          "readmeFile": "spotify_macos_readme.md",
+          "name": "Spotify",
+          "description": "Play, pause, skip and now playing for the Spotify desktop app; likes, shuffle, repeat, volume, devices, playlists and the queue with your own Spotify app.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": [
+            "window",
+            "focus",
+            "selection",
+            "files",
+            "clipboard",
+            "document",
+            "browser"
+          ]
+        },
+        "windows": {
+          "id": "spotify-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_windows_1.4.0.knobdeck",
+          "sha256": "6a8dea1d31b1cf5c2a2fd5d90e2ac272526fbbfe4d4b676223381bd1780a70e3",
+          "size": 1820348,
+          "file": "spotify_windows_1.4.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/spotify-v1.4.0/spotify_windows_readme.md",
+          "readmeFile": "spotify_windows_readme.md",
+          "name": "Spotify",
+          "description": "Play, pause, skip and now playing for the Spotify desktop app; likes, shuffle, repeat, volume, devices, playlists and the queue with your own Spotify app.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": [
+            "window",
+            "focus",
+            "selection",
+            "files",
+            "clipboard",
+            "document",
+            "browser"
+          ]
+        }
+      },
+      "actions": {
+        "play-pause": {
+          "type": "toggle",
+          "label": "Play / Pause",
+          "icon": "play",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "paused",
+              "label": "Paused",
+              "icon": "play"
+            },
+            {
+              "value": "playing",
+              "label": "Playing",
+              "icon": "pause"
+            }
+          ]
+        },
+        "next": {
+          "type": "button",
+          "label": "Next Track",
+          "icon": "skip-forward",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "previous": {
+          "type": "button",
+          "label": "Previous Track",
+          "icon": "skip-back",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "now-playing": {
+          "type": "button",
+          "label": "Now Playing",
+          "icon": "music",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "like": {
+          "type": "toggle",
+          "label": "Like Song",
+          "icon": "heart",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "not-liked",
+              "label": "Not Liked",
+              "icon": "heart-plus"
+            },
+            {
+              "value": "liked",
+              "label": "Liked",
+              "icon": "heart"
+            }
+          ]
+        },
+        "shuffle": {
+          "type": "toggle",
+          "label": "Shuffle",
+          "icon": "shuffle",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "off",
+              "label": "Shuffle Off",
+              "icon": "arrow-right"
+            },
+            {
+              "value": "on",
+              "label": "Shuffle On",
+              "icon": "shuffle"
+            }
+          ]
+        },
+        "repeat": {
+          "type": "toggle",
+          "label": "Repeat",
+          "icon": "repeat",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "off",
+              "label": "Repeat Off",
+              "icon": "arrow-right"
+            },
+            {
+              "value": "context",
+              "label": "Repeat All",
+              "icon": "repeat"
+            },
+            {
+              "value": "track",
+              "label": "Repeat One",
+              "icon": "repeat-1"
+            }
+          ]
+        },
+        "volume": {
+          "type": "slider",
+          "label": "Spotify Volume",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "volume-dial": {
+          "type": "dial",
+          "label": "Spotify Volume (dial)",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "device": {
+          "type": "button",
+          "label": "Play On Device",
+          "icon": "monitor-speaker",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "combobox",
+              "label": "Device"
+            }
+          ]
+        },
+        "devices-wheel": {
+          "type": "wheel",
+          "label": "Devices",
+          "icon": "monitor-speaker",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "play-playlist": {
+          "type": "button",
+          "label": "Play Playlist",
+          "icon": "list-music",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "playlist",
+              "type": "combobox",
+              "label": "Playlist"
+            }
+          ]
+        },
+        "add-to-playlist": {
+          "type": "button",
+          "label": "Add Song to Playlist",
+          "icon": "list-plus",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "playlist",
+              "type": "combobox",
+              "label": "Playlist"
+            }
+          ]
+        },
+        "add-to-queue": {
+          "type": "button",
+          "label": "Add to Queue",
+          "icon": "list-end",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "link",
+              "type": "text",
+              "label": "Song or episode link"
+            }
+          ]
+        },
+        "playlists-wheel": {
+          "type": "wheel",
+          "label": "Playlists",
+          "icon": "list-music",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        }
+      },
+      "setup": true,
+      "uses": [
+        "browser",
+        "clipboard",
+        "document",
+        "files",
+        "focus",
+        "selection",
+        "window"
+      ]
+    },
+    {
       "version": "1.3.2",
       "tag": "spotify-v1.3.2",
       "released": "2026-11-25T05:30:05Z",

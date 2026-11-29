@@ -4,35 +4,42 @@
   "name": "Browser Controls",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.5.0",
-    "released": "2026-11-23T16:25:53Z",
+    "version": "1.6.0",
+    "released": "2026-11-29T10:55:59Z",
     "platforms": {
       "linux": {
         "id": "browser-plugin-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.5.0/browser-plugin_linux_1.5.0.knobdeck",
-        "sha256": "97e9d8aaf8cfe1b9e10eeabed16fd18f199e6a5f668fc10b3849587c5b8a3a69",
-        "size": 864246,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.6.0/browser-plugin_linux_1.6.0.knobdeck",
+        "sha256": "db3dead33edd87954d5e0dbbfd87687fd24856dd087db7a82b4a26aa3c0bb87a",
+        "size": 874843,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/browser-plugin-linux/readme.md"
       },
       "macos": {
         "id": "browser-plugin-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.5.0/browser-plugin_macos_1.5.0.knobdeck",
-        "sha256": "75550ff77b220c7bf5e0f2a5763c1dd9fdf38e773e0e87ad6190ebb456a37a97",
-        "size": 703423,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.6.0/browser-plugin_macos_1.6.0.knobdeck",
+        "sha256": "06f443509cedd5813cd711c04b6a4652903a8a68be706ec2a4871bb5b20d85f7",
+        "size": 715340,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/browser-plugin-macos/readme.md"
       },
       "windows": {
         "id": "browser-plugin-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.5.0/browser-plugin_windows_1.5.0.knobdeck",
-        "sha256": "29cfcaba30918d35c8ee79ca8c0ff7045f9f407b65beea287aa434175ba0f08e",
-        "size": 286611,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/browser-plugin-v1.6.0/browser-plugin_windows_1.6.0.knobdeck",
+        "sha256": "7f852a7a0a24673689b5b10e4c049215c1d10a1a9520a3c6946664909f2b0b35",
+        "size": 292870,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/browser-plugin-windows/readme.md"
       }
     }
   },
-  "changelog": "- Tells KnobDeck whether the KnobDeck Browser Companion is connected, so the plugin page and placed actions can say when it isn't and where to get it.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step, a press resets the zoom to 100%).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.6.0",
+      "tag": "browser-plugin-v1.6.0",
+      "released": "2026-11-29T10:55:59Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.5.0",
       "tag": "browser-plugin-v1.5.0",
@@ -593,6 +600,23 @@
       "max": 300,
       "step": 5,
       "unit": "%"
+    },
+    "page-zoom-dial": {
+      "type": "dial",
+      "label": "Page Zoom (dial)",
+      "icon": "zoom-in",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "browser",
+          "type": "combobox",
+          "label": "Browser"
+        }
+      ]
     },
     "bookmarks-wheel": {
       "type": "wheel",

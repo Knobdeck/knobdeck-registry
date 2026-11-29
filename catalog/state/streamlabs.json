@@ -2,6 +2,276 @@
   "id": "streamlabs",
   "versions": [
     {
+      "version": "1.2.0",
+      "tag": "streamlabs-v1.2.0",
+      "released": "2026-11-29T10:57:09Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "streamlabs",
+        "version": "1.2.0",
+        "name": "Streamlabs Desktop",
+        "summary": "Go live, record, replay buffer, scenes, sources and audio.",
+        "tags": [
+          "Streaming",
+          "Broadcast"
+        ],
+        "sort": 22
+      },
+      "platforms": {
+        "macos": {
+          "id": "streamlabs-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.2.0/streamlabs_macos_1.2.0.knobdeck",
+          "sha256": "eb6c9fa245826fa9bc12d1ad52e61b644e1425f9380d4424f77469c8e3db2cad",
+          "size": 1134264,
+          "file": "streamlabs_macos_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.2.0/streamlabs_macos_readme.md",
+          "readmeFile": "streamlabs_macos_readme.md",
+          "name": "Streamlabs Desktop",
+          "description": "Go live, record, replay buffer, scenes, sources and audio in Streamlabs Desktop.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "streamlabs-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.2.0/streamlabs_windows_1.2.0.knobdeck",
+          "sha256": "357c90fb0a1dda3a46165168fd56658bdad65a42abc22e1ffda252668f8a2794",
+          "size": 444317,
+          "file": "streamlabs_windows_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/streamlabs-v1.2.0/streamlabs_windows_readme.md",
+          "readmeFile": "streamlabs_windows_readme.md",
+          "name": "Streamlabs Desktop",
+          "description": "Go live, record, replay buffer, scenes, sources and audio in Streamlabs Desktop.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "stream": {
+          "type": "toggle",
+          "label": "Go Live",
+          "icon": "radio-tower",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "offline",
+              "label": "Offline",
+              "icon": "circle"
+            },
+            {
+              "value": "live",
+              "label": "Live",
+              "icon": "circle-dot"
+            }
+          ]
+        },
+        "record": {
+          "type": "toggle",
+          "label": "Record",
+          "icon": "circle",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "offline",
+              "label": "Not Recording",
+              "icon": "square"
+            },
+            {
+              "value": "recording",
+              "label": "Recording",
+              "icon": "circle-dot"
+            }
+          ]
+        },
+        "replay-buffer": {
+          "type": "toggle",
+          "label": "Replay Buffer",
+          "icon": "history",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "offline",
+              "label": "Buffer Off",
+              "icon": "circle"
+            },
+            {
+              "value": "running",
+              "label": "Buffer On",
+              "icon": "circle-dot"
+            }
+          ]
+        },
+        "save-replay": {
+          "type": "button",
+          "label": "Save Replay",
+          "icon": "save",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "scene": {
+          "type": "toggle",
+          "label": "Scene",
+          "icon": "layout-grid",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "scene",
+              "type": "select",
+              "label": "Scene"
+            }
+          ],
+          "states": [
+            {
+              "value": "inactive",
+              "label": "Not Live",
+              "icon": "layout-grid"
+            },
+            {
+              "value": "active",
+              "label": "Live",
+              "icon": "circle-check"
+            }
+          ]
+        },
+        "source-visibility": {
+          "type": "toggle",
+          "label": "Source Visibility",
+          "icon": "eye",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "scene",
+              "type": "select",
+              "label": "Scene"
+            },
+            {
+              "key": "item",
+              "type": "select",
+              "label": "Source",
+              "showIf": {
+                "key": "scene",
+                "truthy": true
+              }
+            }
+          ],
+          "states": [
+            {
+              "value": "visible",
+              "label": "Visible",
+              "icon": "eye"
+            },
+            {
+              "value": "hidden",
+              "label": "Hidden",
+              "icon": "eye-off"
+            }
+          ]
+        },
+        "audio-mute": {
+          "type": "toggle",
+          "label": "Mute Audio Source",
+          "icon": "volume-x",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "source",
+              "type": "select",
+              "label": "Audio source"
+            }
+          ],
+          "states": [
+            {
+              "value": "unmuted",
+              "label": "On",
+              "icon": "volume-2"
+            },
+            {
+              "value": "muted",
+              "label": "Muted",
+              "icon": "volume-x"
+            }
+          ]
+        },
+        "audio-volume": {
+          "type": "slider",
+          "label": "Audio Source Volume",
+          "icon": "volume-2",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "source",
+              "type": "select",
+              "label": "Audio source"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "audio-volume-dial": {
+          "type": "dial",
+          "label": "Audio Source Volume (dial)",
+          "icon": "volume-2",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "source",
+              "type": "select",
+              "label": "Audio source"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.1.1",
       "tag": "streamlabs-v1.1.1",
       "released": "2026-11-19T13:32:29Z",

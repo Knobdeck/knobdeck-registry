@@ -2,6 +2,178 @@
   "id": "openrgb",
   "versions": [
     {
+      "version": "1.1.0",
+      "tag": "openrgb-v1.1.0",
+      "released": "2026-11-29T10:56:57Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "openrgb",
+        "version": "1.1.0",
+        "name": "OpenRGB",
+        "summary": "RGB lighting through OpenRGB: load profiles, set a colour on all devices or one, brightness dial.",
+        "tags": [
+          "Lighting",
+          "RGB"
+        ],
+        "sort": 109
+      },
+      "platforms": {
+        "linux": {
+          "id": "openrgb-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_linux_1.1.0.knobdeck",
+          "sha256": "55f857c5d5879c19883e48478320bf87251ddf4face052880fe207eb2d4f521c",
+          "size": 493208,
+          "file": "openrgb_linux_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_linux_readme.md",
+          "readmeFile": "openrgb_linux_readme.md",
+          "name": "OpenRGB",
+          "description": "RGB lighting through OpenRGB: load profiles, set a colour on every device or one, and a brightness dial.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "openrgb-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_macos_1.1.0.knobdeck",
+          "sha256": "07077aa4f40df3ee897465186dc13f132142820adeb1a1ed1784bf3605d8f847",
+          "size": 898689,
+          "file": "openrgb_macos_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_macos_readme.md",
+          "readmeFile": "openrgb_macos_readme.md",
+          "name": "OpenRGB",
+          "description": "RGB lighting through OpenRGB: load profiles, set a colour on every device or one, and a brightness dial.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "openrgb-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_windows_1.1.0.knobdeck",
+          "sha256": "c1e3aae57cd97f3bc91c886a5a3617e3c658591968745c5a8fe2f0c5ad754ca6",
+          "size": 316526,
+          "file": "openrgb_windows_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/openrgb-v1.1.0/openrgb_windows_readme.md",
+          "readmeFile": "openrgb_windows_readme.md",
+          "name": "OpenRGB",
+          "description": "RGB lighting through OpenRGB: load profiles, set a colour on every device or one, and a brightness dial.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "profile": {
+          "type": "button",
+          "label": "Load Profile",
+          "icon": "bookmark",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "profile",
+              "type": "select",
+              "label": "Profile"
+            }
+          ]
+        },
+        "profiles-wheel": {
+          "type": "wheel",
+          "label": "Profiles Wheel",
+          "icon": "bookmark",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "set-color": {
+          "type": "button",
+          "label": "Set Color",
+          "icon": "paintbrush",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "color",
+              "type": "text",
+              "label": "Color (#RRGGBB)",
+              "default": "#FF8800"
+            }
+          ]
+        },
+        "brightness": {
+          "type": "slider",
+          "label": "Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "brightness-dial": {
+          "type": "dial",
+          "label": "Brightness (dial)",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.0.1",
       "tag": "openrgb-v1.0.1",
       "released": "2026-11-19T13:32:06Z",

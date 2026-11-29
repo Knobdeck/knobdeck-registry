@@ -2,6 +2,643 @@
   "id": "discord",
   "versions": [
     {
+      "version": "1.4.0",
+      "tag": "discord-v1.4.0",
+      "released": "2026-11-29T10:56:05Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "discord",
+        "version": "1.4.0",
+        "name": "Discord",
+        "summary": "Mute, deafen, push-to-talk, channels and soundboard.",
+        "tags": [
+          "Communication",
+          "Voice"
+        ],
+        "featured": true,
+        "sort": 10
+      },
+      "platforms": {
+        "linux": {
+          "id": "discord-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_linux_1.4.0.knobdeck",
+          "sha256": "0af18aec3224ac778b0625a55a20307e4b2646040f6b0f4910563f5dd0ee8286",
+          "size": 2470986,
+          "file": "discord_linux_1.4.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_linux_readme.md",
+          "readmeFile": "discord_linux_readme.md",
+          "name": "Discord",
+          "description": "Control Discord — mute, deafen, PTT, channels, volume, soundboard & more.",
+          "author": "KnobDeck",
+          "icon": "discord-logo.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "discord-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_macos_1.4.0.knobdeck",
+          "sha256": "dbb25fe0562530ed0c63eef52186a1162b7b9688b041f9b2f325a664ce1846fe",
+          "size": 3640958,
+          "file": "discord_macos_1.4.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_macos_readme.md",
+          "readmeFile": "discord_macos_readme.md",
+          "name": "Discord",
+          "description": "Control Discord — mute, deafen, PTT, channels, volume, soundboard & more.",
+          "author": "KnobDeck",
+          "icon": "discord-logo.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "discord-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_windows_1.4.0.knobdeck",
+          "sha256": "f74a61ffac09319c980cda873fc7394b15789e79e28fcff589282ae6135af2c0",
+          "size": 1731117,
+          "file": "discord_windows_1.4.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_windows_readme.md",
+          "readmeFile": "discord_windows_readme.md",
+          "name": "Discord",
+          "description": "Control Discord — mute, deafen, PTT, channels, volume, soundboard & more.",
+          "author": "KnobDeck",
+          "icon": "discord-logo.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "mute": {
+          "type": "toggle",
+          "label": "Mute",
+          "icon": "mic",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "unmuted",
+              "label": "Unmuted",
+              "icon": "mic"
+            },
+            {
+              "value": "muted",
+              "label": "Muted",
+              "icon": "mic-off"
+            }
+          ]
+        },
+        "deafen": {
+          "type": "toggle",
+          "label": "Deafen",
+          "icon": "headphones",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "undeafened",
+              "label": "Undeafened",
+              "icon": "headphones"
+            },
+            {
+              "value": "deafened",
+              "label": "Deafened",
+              "icon": "headphone-off"
+            }
+          ]
+        },
+        "push-to-talk": {
+          "type": "hold",
+          "label": "Push to Talk",
+          "icon": "mic-off",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "released": {
+            "label": "Idle",
+            "icon": "mic-off"
+          },
+          "held": {
+            "label": "Talking",
+            "icon": "mic"
+          }
+        },
+        "push-to-mute": {
+          "type": "hold",
+          "label": "Push to Mute",
+          "icon": "mic",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "released": {
+            "label": "Active",
+            "icon": "mic"
+          },
+          "held": {
+            "label": "Muted",
+            "icon": "mic-off"
+          }
+        },
+        "voice-mode-toggle": {
+          "type": "toggle",
+          "label": "Voice Input Mode",
+          "icon": "audio-lines",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "VOICE_ACTIVITY",
+              "label": "Voice Activity",
+              "icon": "audio-lines"
+            },
+            {
+              "value": "PUSH_TO_TALK",
+              "label": "Push to Talk",
+              "icon": "keyboard"
+            }
+          ]
+        },
+        "join-voice-channel": {
+          "type": "toggle",
+          "label": "Join Voice Channel",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "guildId",
+              "type": "select",
+              "label": "Server"
+            },
+            {
+              "key": "channelId",
+              "type": "select",
+              "label": "Voice Channel",
+              "showIf": {
+                "key": "guildId",
+                "truthy": true
+              }
+            },
+            {
+              "key": "force",
+              "type": "checkbox",
+              "label": "Force Join (auto-disconnect current channel first)",
+              "default": true
+            }
+          ],
+          "states": [
+            {
+              "value": "idle",
+              "label": "Join",
+              "icon": "volume-2"
+            },
+            {
+              "value": "in",
+              "label": "In Channel",
+              "icon": "audio-lines"
+            }
+          ]
+        },
+        "leave-voice-channel": {
+          "type": "toggle",
+          "label": "Leave Voice Channel",
+          "icon": "phone-off",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "idle",
+              "label": "Not in Call",
+              "icon": "phone-off"
+            },
+            {
+              "value": "in-call",
+              "label": "In Call — Disconnect",
+              "icon": "phone-off"
+            }
+          ]
+        },
+        "text-channel": {
+          "type": "button",
+          "label": "Text Channel",
+          "icon": "hash",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "guildId",
+              "type": "select",
+              "label": "Server"
+            },
+            {
+              "key": "channelId",
+              "type": "select",
+              "label": "Text Channel",
+              "showIf": {
+                "key": "guildId",
+                "truthy": true
+              }
+            }
+          ]
+        },
+        "server-jump": {
+          "type": "button",
+          "label": "Server Jump",
+          "icon": "hash",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "guildId",
+              "type": "select",
+              "label": "Server"
+            },
+            {
+              "key": "channelId",
+              "type": "select",
+              "label": "Landing Channel (optional)",
+              "showIf": {
+                "key": "guildId",
+                "truthy": true
+              }
+            }
+          ]
+        },
+        "open-direct-message": {
+          "type": "button",
+          "label": "Open Direct Message",
+          "icon": "hash",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "friendId",
+              "type": "select",
+              "label": "Friend"
+            }
+          ]
+        },
+        "video-toggle": {
+          "type": "toggle",
+          "label": "Video Toggle",
+          "icon": "video-off",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "off",
+              "label": "Camera Off",
+              "icon": "video-off"
+            },
+            {
+              "value": "on",
+              "label": "Camera On",
+              "icon": "video"
+            }
+          ]
+        },
+        "stream-toggle": {
+          "type": "toggle",
+          "label": "Stream Toggle",
+          "icon": "screen-share-off",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "states": [
+            {
+              "value": "off",
+              "label": "Share Off",
+              "icon": "screen-share-off"
+            },
+            {
+              "value": "on",
+              "label": "Sharing",
+              "icon": "screen-share"
+            }
+          ]
+        },
+        "volume-control": {
+          "type": "button",
+          "label": "Volume Control",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "device",
+              "type": "select",
+              "label": "Device",
+              "options": [
+                "output",
+                "input",
+                "both"
+              ]
+            },
+            {
+              "key": "mode",
+              "type": "select",
+              "label": "Mode",
+              "options": [
+                "adjust",
+                "set",
+                "mute"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step / Target Volume (0–200)",
+              "showIf": {
+                "key": "mode",
+                "in": [
+                  "adjust",
+                  "set"
+                ]
+              }
+            }
+          ]
+        },
+        "output-volume": {
+          "type": "slider",
+          "label": "Output Volume",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [],
+          "min": 0,
+          "max": 200,
+          "step": 1,
+          "unit": "%"
+        },
+        "output-volume-dial": {
+          "type": "dial",
+          "label": "Output Volume (dial)",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "user-volume-control": {
+          "type": "button",
+          "label": "User Volume",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "userId",
+              "type": "select",
+              "label": "Call Member"
+            },
+            {
+              "key": "mode",
+              "type": "select",
+              "label": "Mode",
+              "options": [
+                "adjust",
+                "set",
+                "mute"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step / Target (0–200)",
+              "showIf": {
+                "key": "mode",
+                "in": [
+                  "adjust",
+                  "set"
+                ]
+              }
+            }
+          ]
+        },
+        "set-audio-device": {
+          "type": "button",
+          "label": "Set Audio Device",
+          "icon": "headset",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "deviceType",
+              "type": "select",
+              "label": "Device Type",
+              "options": [
+                "output",
+                "input",
+                "both"
+              ]
+            },
+            {
+              "key": "deviceId",
+              "type": "select",
+              "label": "Device"
+            }
+          ]
+        },
+        "soundboard": {
+          "type": "button",
+          "label": "Soundboard",
+          "icon": "audio-waveform",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "guildId",
+              "type": "select",
+              "label": "Sound Source",
+              "default": "__default__",
+              "options": [
+                "__default__"
+              ]
+            },
+            {
+              "key": "soundId",
+              "type": "select",
+              "label": "Sound"
+            }
+          ]
+        },
+        "voice-channel-wheel": {
+          "type": "wheel",
+          "label": "Voice Channels",
+          "icon": "volume-2",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "guildId",
+              "type": "select",
+              "label": "Server"
+            },
+            {
+              "key": "force",
+              "type": "checkbox",
+              "label": "Force Join",
+              "default": true
+            }
+          ]
+        },
+        "call-member-mute-wheel": {
+          "type": "wheel",
+          "label": "Call Member Mute",
+          "icon": "mic",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        },
+        "activity-preset": {
+          "type": "button",
+          "label": "Activity Preset",
+          "icon": "discord-logo.svg",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "details",
+              "type": "text",
+              "label": "Details"
+            },
+            {
+              "key": "stateText",
+              "type": "text",
+              "label": "State"
+            },
+            {
+              "key": "clearExisting",
+              "type": "checkbox",
+              "label": "Clear current activity instead",
+              "default": false
+            }
+          ]
+        },
+        "soundboard-wheel": {
+          "type": "wheel",
+          "label": "Soundboard Wheel",
+          "icon": "audio-waveform",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "guildId",
+              "type": "select",
+              "label": "Sound Source",
+              "default": "__default__",
+              "options": [
+                "__default__"
+              ]
+            }
+          ]
+        },
+        "notifications": {
+          "type": "toggle",
+          "label": "Notifications",
+          "icon": "bell",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "onPress",
+              "type": "select",
+              "label": "On Press Action",
+              "options": [
+                "nothing",
+                "clear",
+                "open_channel"
+              ]
+            }
+          ],
+          "states": [
+            {
+              "value": "none",
+              "label": "No Alerts",
+              "icon": "bell"
+            },
+            {
+              "value": "active",
+              "label": "Unread!",
+              "icon": "bell"
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.3.0",
       "tag": "discord-v1.3.0",
       "released": "2026-11-17T14:20:24Z",

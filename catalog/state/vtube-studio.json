@@ -2,6 +2,269 @@
   "id": "vtube-studio",
   "versions": [
     {
+      "version": "1.1.0",
+      "tag": "vtube-studio-v1.1.0",
+      "released": "2026-11-29T10:57:22Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). Parameter Dial is now Parameter; place it again on tiles that used the old one.",
+      "meta": {
+        "dir": "vtube-studio",
+        "version": "1.1.0",
+        "name": "VTube Studio",
+        "summary": "Hotkeys, models and expressions on keys; move, resize or drive a parameter on a dial.",
+        "tags": [
+          "Streaming",
+          "VTubing"
+        ],
+        "sort": 99
+      },
+      "platforms": {
+        "macos": {
+          "id": "vtube-studio-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/vtube-studio-v1.1.0/vtube-studio_macos_1.1.0.knobdeck",
+          "sha256": "7f9fec2de20a2e2a263a90efbe06b73d6b6a2c6f3441b32aed3167f6284772c9",
+          "size": 1000608,
+          "file": "vtube-studio_macos_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/vtube-studio-v1.1.0/vtube-studio_macos_readme.md",
+          "readmeFile": "vtube-studio_macos_readme.md",
+          "name": "VTube Studio",
+          "description": "VTube Studio hotkeys, models and expressions on keys; move, resize and rotate the model or drive a tracking parameter on a dial; the current model on a key.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "vtube-studio-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/vtube-studio-v1.1.0/vtube-studio_windows_1.1.0.knobdeck",
+          "sha256": "a3e1c19c145d82b2c02b4fc768a261e9deb08ecd7908df5dea1e1d8572360e20",
+          "size": 368531,
+          "file": "vtube-studio_windows_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/vtube-studio-v1.1.0/vtube-studio_windows_readme.md",
+          "readmeFile": "vtube-studio_windows_readme.md",
+          "name": "VTube Studio",
+          "description": "VTube Studio hotkeys, models and expressions on keys; move, resize and rotate the model or drive a tracking parameter on a dial; the current model on a key.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "hotkey": {
+          "type": "button",
+          "label": "Trigger Hotkey",
+          "icon": "zap",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "hotkey",
+              "type": "combobox",
+              "label": "Hotkey"
+            }
+          ]
+        },
+        "model": {
+          "type": "toggle",
+          "label": "Load Model",
+          "icon": "user-round",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "model",
+              "type": "combobox",
+              "label": "Model"
+            }
+          ],
+          "states": [
+            {
+              "value": "other",
+              "label": "Load Model",
+              "icon": "user-round"
+            },
+            {
+              "value": "loaded",
+              "label": "Loaded",
+              "icon": "circle-check"
+            }
+          ]
+        },
+        "expression": {
+          "type": "toggle",
+          "label": "Toggle Expression",
+          "icon": "smile",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "expression",
+              "type": "combobox",
+              "label": "Expression"
+            },
+            {
+              "key": "fade",
+              "type": "text",
+              "label": "Fade (seconds)",
+              "default": "0.25"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Expression Off",
+              "icon": "meh"
+            },
+            {
+              "value": "on",
+              "label": "Expression On",
+              "icon": "smile"
+            }
+          ]
+        },
+        "move-model": {
+          "type": "slider",
+          "label": "Move / Resize Model",
+          "icon": "move",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "axis",
+              "type": "select",
+              "label": "What it changes",
+              "default": "size",
+              "options": [
+                "size",
+                "x",
+                "y",
+                "rotation"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step",
+              "default": "2"
+            }
+          ],
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "unit": null
+        },
+        "move-model-dial": {
+          "type": "dial",
+          "label": "Move / Resize Model (dial)",
+          "icon": "move",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "axis",
+              "type": "select",
+              "label": "What it changes",
+              "default": "size",
+              "options": [
+                "size",
+                "x",
+                "y",
+                "rotation"
+              ]
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step",
+              "default": "2"
+            }
+          ]
+        },
+        "parameter": {
+          "type": "slider",
+          "label": "Parameter",
+          "icon": "sliders-horizontal",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "parameter",
+              "type": "combobox",
+              "label": "Parameter"
+            },
+            {
+              "key": "hold",
+              "type": "checkbox",
+              "label": "Keep the value (VTube Studio returns a parameter to tracking a second after the last value)",
+              "default": true
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "parameter-dial": {
+          "type": "dial",
+          "label": "Parameter (dial)",
+          "icon": "sliders-horizontal",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "parameter",
+              "type": "combobox",
+              "label": "Parameter"
+            },
+            {
+              "key": "hold",
+              "type": "checkbox",
+              "label": "Keep the value (VTube Studio returns a parameter to tracking a second after the last value)",
+              "default": true
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "current-model": {
+          "type": "button",
+          "label": "Current Model",
+          "icon": "user-round",
+          "platforms": [
+            "macos",
+            "windows"
+          ],
+          "inputs": []
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.0.1",
       "tag": "vtube-studio-v1.0.1",
       "released": "2026-11-19T13:33:58Z",

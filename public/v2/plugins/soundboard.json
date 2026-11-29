@@ -4,35 +4,42 @@
   "name": "Soundboard",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:32:16Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:57:03Z",
     "platforms": {
       "linux": {
         "id": "soundboard-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.0.1/soundboard_linux_1.0.1.knobdeck",
-        "sha256": "2db692f80496ac6a0b163254005f80697729f12c75d349edfc3e51dfcbc97c14",
-        "size": 744960,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_linux_1.1.0.knobdeck",
+        "sha256": "4dadf2ad4c5ee303ff10c28610082bba7e781c84fafc13ed16b97072e40dd918",
+        "size": 750988,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/soundboard-linux/readme.md"
       },
       "macos": {
         "id": "soundboard-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.0.1/soundboard_macos_1.0.1.knobdeck",
-        "sha256": "353a68e50270f53860f1e282abad6ebe573779184cc8462459f557a20e68b211",
-        "size": 1303234,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_macos_1.1.0.knobdeck",
+        "sha256": "8d17f24d9931df1cd622e6f3626425564710e3ddb96de16ae4a45e95e3a3a9df",
+        "size": 1313620,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/soundboard-macos/readme.md"
       },
       "windows": {
         "id": "soundboard-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.0.1/soundboard_windows_1.0.1.knobdeck",
-        "sha256": "a0036bbe409812ab17326fcd1cc19cd6f99c746d0e869dea81717c966422ded8",
-        "size": 599333,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/soundboard-v1.1.0/soundboard_windows_1.1.0.knobdeck",
+        "sha256": "1e0d55dba405bae8dcbcc4cb3ef419d13efb86a70a1df2fb732a56af0108ba18",
+        "size": 604957,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/soundboard-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "soundboard-v1.1.0",
+      "released": "2026-11-29T10:57:03Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "soundboard-v1.0.1",
@@ -177,6 +184,24 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "master-volume-dial": {
+      "type": "dial",
+      "label": "Soundboard Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "soundpad-play": {
       "type": "button",

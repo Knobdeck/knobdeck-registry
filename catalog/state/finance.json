@@ -2,6 +2,239 @@
   "id": "finance",
   "versions": [
     {
+      "version": "1.1.0",
+      "tag": "finance-v1.1.0",
+      "released": "2026-11-29T10:56:11Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). Watchlist Dial is now Watchlist Position (id `watchlist-position`); place it again on tiles that used the old one.",
+      "meta": {
+        "dir": "finance",
+        "version": "1.1.0",
+        "name": "Finance",
+        "summary": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and dial. No account.",
+        "tags": [
+          "Finance",
+          "Information"
+        ],
+        "sort": 103
+      },
+      "platforms": {
+        "linux": {
+          "id": "finance-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_linux_1.1.0.knobdeck",
+          "sha256": "0f55f62f921a83f07c4c0ce161bce501cddb437ccc1d3297619c038a24d4805e",
+          "size": 2907588,
+          "file": "finance_linux_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_linux_readme.md",
+          "readmeFile": "finance_linux_readme.md",
+          "name": "Finance",
+          "description": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and a watchlist dial. No account needed.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "finance-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_macos_1.1.0.knobdeck",
+          "sha256": "863752d3fda3daee8571e4282fd6d566fbd223bf6d6b4e2ff93b82cd2ef37ae4",
+          "size": 3543875,
+          "file": "finance_macos_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_macos_readme.md",
+          "readmeFile": "finance_macos_readme.md",
+          "name": "Finance",
+          "description": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and a watchlist dial. No account needed.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "finance-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_windows_1.1.0.knobdeck",
+          "sha256": "bef3723d5b5d29b79154a458162941260801ee417fe8059554d5d7642e24303a",
+          "size": 1700061,
+          "file": "finance_windows_1.1.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/finance-v1.1.0/finance_windows_readme.md",
+          "readmeFile": "finance_windows_readme.md",
+          "name": "Finance",
+          "description": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and a watchlist dial. No account needed.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "ticker": {
+          "type": "button",
+          "label": "Ticker",
+          "icon": "chart-line",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "market",
+              "type": "select",
+              "label": "Market",
+              "default": "crypto",
+              "options": [
+                "crypto",
+                "stock"
+              ]
+            },
+            {
+              "key": "symbol",
+              "type": "text",
+              "label": "Symbol"
+            },
+            {
+              "key": "currency",
+              "type": "text",
+              "label": "Currency for coins",
+              "default": "usd",
+              "showIf": {
+                "key": "market",
+                "equals": "crypto"
+              }
+            },
+            {
+              "key": "span",
+              "type": "select",
+              "label": "Chart and change over",
+              "default": "day",
+              "options": [
+                "day",
+                "week"
+              ]
+            }
+          ]
+        },
+        "watchlist": {
+          "type": "wheel",
+          "label": "Watchlist Wheel",
+          "icon": "list",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "coins",
+              "type": "text",
+              "label": "Coins"
+            },
+            {
+              "key": "stocks",
+              "type": "text",
+              "label": "Stocks, ETFs, indices, forex"
+            },
+            {
+              "key": "currency",
+              "type": "text",
+              "label": "Currency for coins",
+              "default": "usd"
+            },
+            {
+              "key": "span",
+              "type": "select",
+              "label": "Chart and change over",
+              "default": "day",
+              "options": [
+                "day",
+                "week"
+              ]
+            }
+          ]
+        },
+        "watchlist-position": {
+          "type": "slider",
+          "label": "Watchlist Position",
+          "icon": "list",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "coins",
+              "type": "text",
+              "label": "Coins"
+            },
+            {
+              "key": "stocks",
+              "type": "text",
+              "label": "Stocks, ETFs, indices, forex"
+            },
+            {
+              "key": "currency",
+              "type": "text",
+              "label": "Currency for coins",
+              "default": "usd"
+            },
+            {
+              "key": "span",
+              "type": "select",
+              "label": "Chart and change over",
+              "default": "day",
+              "options": [
+                "day",
+                "week"
+              ]
+            }
+          ],
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "unit": null
+        },
+        "watchlist-position-dial": {
+          "type": "dial",
+          "label": "Watchlist Position (dial)",
+          "icon": "list",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "coins",
+              "type": "text",
+              "label": "Coins"
+            },
+            {
+              "key": "stocks",
+              "type": "text",
+              "label": "Stocks, ETFs, indices, forex"
+            },
+            {
+              "key": "currency",
+              "type": "text",
+              "label": "Currency for coins",
+              "default": "usd"
+            },
+            {
+              "key": "span",
+              "type": "select",
+              "label": "Chart and change over",
+              "default": "day",
+              "options": [
+                "day",
+                "week"
+              ]
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.0.1",
       "tag": "finance-v1.0.1",
       "released": "2026-11-19T13:31:18Z",

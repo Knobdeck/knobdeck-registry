@@ -4,35 +4,42 @@
   "name": "Home Assistant",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.2.1",
-    "released": "2026-11-19T13:31:34Z",
+    "version": "1.3.0",
+    "released": "2026-11-29T10:56:21Z",
     "platforms": {
       "linux": {
         "id": "home-assistant-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.2.1/home-assistant_linux_1.2.1.knobdeck",
-        "sha256": "a622086055114ab0ada3e8a46d8ecbde7bf5a5a89226b9bbd4505cd29f4c819f",
-        "size": 2950319,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.3.0/home-assistant_linux_1.3.0.knobdeck",
+        "sha256": "9f478d5db5a2010d7d79ccaa7cb4c7d5e9ba77c2a11a2e93960e68575a90042c",
+        "size": 2961247,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/home-assistant-linux/readme.md"
       },
       "macos": {
         "id": "home-assistant-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.2.1/home-assistant_macos_1.2.1.knobdeck",
-        "sha256": "f8943700a891e23dbe6c4edf254c596df26de2f924c0a4184a244a423f8967d4",
-        "size": 3654663,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.3.0/home-assistant_macos_1.3.0.knobdeck",
+        "sha256": "9fb2614e76672b484926411b133a7161f77e3d8ec751c5704a926b91c8f35a92",
+        "size": 3663070,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/home-assistant-macos/readme.md"
       },
       "windows": {
         "id": "home-assistant-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.2.1/home-assistant_windows_1.2.1.knobdeck",
-        "sha256": "20d15acd4d608aa37eae562e0c267851f43bcf0b5fbec5a2f100b70e05cc09cf",
-        "size": 1742604,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/home-assistant-v1.3.0/home-assistant_windows_1.3.0.knobdeck",
+        "sha256": "9a5aac0ef6491ab5e75a731e6c0a494ef81580002d213123c3ef2ba05d281197",
+        "size": 1746710,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/home-assistant-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": true,
   "versions": [
+    {
+      "version": "1.3.0",
+      "tag": "home-assistant-v1.3.0",
+      "released": "2026-11-29T10:56:21Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.2.1",
       "tag": "home-assistant-v1.2.1",
@@ -162,6 +169,29 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "level-dial": {
+      "type": "dial",
+      "label": "Level (dial)",
+      "icon": "sliders-horizontal",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "entity",
+          "type": "select",
+          "label": "Light, cover, fan, media player or number"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "call-service": {
       "type": "button",

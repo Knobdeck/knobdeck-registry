@@ -2,6 +2,297 @@
   "id": "elgato-lights",
   "versions": [
     {
+      "version": "1.2.0",
+      "tag": "elgato-lights-v1.2.0",
+      "released": "2026-11-29T10:56:08Z",
+      "notes": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+      "meta": {
+        "dir": "elgato-lights",
+        "version": "1.2.0",
+        "name": "Elgato Lights",
+        "summary": "Key Light, Ring Light and Light Strip: power, brightness, temperature, color.",
+        "tags": [
+          "Lighting",
+          "Streaming"
+        ],
+        "sort": 25
+      },
+      "platforms": {
+        "linux": {
+          "id": "elgato-lights-linux",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_linux_1.2.0.knobdeck",
+          "sha256": "88467ba03888f22acd1586a785e180b99306a64391d8a55aba92d6c710da64e3",
+          "size": 1891953,
+          "file": "elgato-lights_linux_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_linux_readme.md",
+          "readmeFile": "elgato-lights_linux_readme.md",
+          "name": "Elgato Lights",
+          "description": "Key Light, Ring Light and Light Strip: power, brightness, temperature and color.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "macos": {
+          "id": "elgato-lights-macos",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_macos_1.2.0.knobdeck",
+          "sha256": "b54f23fc212676f9572b6f1483b454f582369d06a474a8e45b6881801fadddc6",
+          "size": 3461836,
+          "file": "elgato-lights_macos_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_macos_readme.md",
+          "readmeFile": "elgato-lights_macos_readme.md",
+          "name": "Elgato Lights",
+          "description": "Key Light, Ring Light and Light Strip: power, brightness, temperature and color.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        },
+        "windows": {
+          "id": "elgato-lights-windows",
+          "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_windows_1.2.0.knobdeck",
+          "sha256": "c389ad948e903bc8d962532b5311f1bde0db076092411167a669ffdacf8f529e",
+          "size": 1640830,
+          "file": "elgato-lights_windows_1.2.0.knobdeck",
+          "readme": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/elgato-lights-v1.2.0/elgato-lights_windows_readme.md",
+          "readmeFile": "elgato-lights_windows_readme.md",
+          "name": "Elgato Lights",
+          "description": "Key Light, Ring Light and Light Strip: power, brightness, temperature and color.",
+          "author": "KnobDeck",
+          "icon": "app-icon.svg",
+          "iconInBundle": true,
+          "uses": []
+        }
+      },
+      "actions": {
+        "power": {
+          "type": "toggle",
+          "label": "Power",
+          "icon": "lightbulb",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light",
+              "default": "__all__"
+            }
+          ],
+          "states": [
+            {
+              "value": "off",
+              "label": "Off",
+              "icon": "lightbulb-off"
+            },
+            {
+              "value": "on",
+              "label": "On",
+              "icon": "lightbulb"
+            }
+          ]
+        },
+        "brightness": {
+          "type": "slider",
+          "label": "Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ],
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%"
+        },
+        "brightness-dial": {
+          "type": "dial",
+          "label": "Brightness (dial)",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (%)",
+              "default": "5"
+            }
+          ]
+        },
+        "set-brightness": {
+          "type": "button",
+          "label": "Set Brightness",
+          "icon": "sun",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light",
+              "default": "__all__"
+            },
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Brightness (%)",
+              "default": "50"
+            }
+          ]
+        },
+        "temperature": {
+          "type": "slider",
+          "label": "Temperature",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (K)",
+              "default": "100"
+            }
+          ],
+          "min": 2900,
+          "max": 7000,
+          "step": 50,
+          "unit": "K"
+        },
+        "temperature-dial": {
+          "type": "dial",
+          "label": "Temperature (dial)",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light",
+              "default": "__all__"
+            },
+            {
+              "key": "step",
+              "type": "text",
+              "label": "Step (K)",
+              "default": "100"
+            }
+          ]
+        },
+        "set-temperature": {
+          "type": "button",
+          "label": "Set Temperature",
+          "icon": "thermometer",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light",
+              "default": "__all__"
+            },
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Temperature (K, 2900–7000)",
+              "default": "5000"
+            }
+          ]
+        },
+        "set-color": {
+          "type": "button",
+          "label": "Set Color (Light Strip)",
+          "icon": "palette",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light",
+              "default": "__all__"
+            },
+            {
+              "key": "color",
+              "type": "text",
+              "label": "Color (#RRGGBB)",
+              "default": "#FF8800"
+            }
+          ]
+        },
+        "battery": {
+          "type": "button",
+          "label": "Battery (Key Light Mini)",
+          "icon": "battery",
+          "platforms": [
+            "linux",
+            "macos",
+            "windows"
+          ],
+          "inputs": [
+            {
+              "key": "light",
+              "type": "select",
+              "label": "Light"
+            }
+          ]
+        }
+      },
+      "setup": true,
+      "uses": []
+    },
+    {
       "version": "1.1.2",
       "tag": "elgato-lights-v1.1.2",
       "released": "2026-11-19T13:31:12Z",

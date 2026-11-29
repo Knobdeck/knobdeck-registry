@@ -4,35 +4,42 @@
   "name": "DAW Control (Mackie)",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:31:06Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:56:02Z",
     "platforms": {
       "linux": {
         "id": "daw-mackie-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.0.1/daw-mackie_linux_1.0.1.knobdeck",
-        "sha256": "aefe62e3e314349a9c8259faac4bbaebf8d656ee8d9bee8169ac83b6d770bf13",
-        "size": 496052,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.1.0/daw-mackie_linux_1.1.0.knobdeck",
+        "sha256": "25aa68c5748ba6e9e9566732bb16b81dc47e91bd41c419f80940b7f05b2498ff",
+        "size": 501856,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/daw-mackie-linux/readme.md"
       },
       "macos": {
         "id": "daw-mackie-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.0.1/daw-mackie_macos_1.0.1.knobdeck",
-        "sha256": "460b134edbc4ce4c52da92853a1c8e1f3f366c5a1157a2b02b27554ea09a87a9",
-        "size": 903540,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.1.0/daw-mackie_macos_1.1.0.knobdeck",
+        "sha256": "20c874acc7e7bafeb46a69ffc130ff8a0674df379fc6b5417166fc9297627bef",
+        "size": 913112,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/daw-mackie-macos/readme.md"
       },
       "windows": {
         "id": "daw-mackie-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.0.1/daw-mackie_windows_1.0.1.knobdeck",
-        "sha256": "25edcbc3166634a6d0ab034adb9b34aa4b3eec5f29db11ee9b524c46506a48c8",
-        "size": 319862,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/daw-mackie-v1.1.0/daw-mackie_windows_1.1.0.knobdeck",
+        "sha256": "abd400b1f58cda50af6efc348739f4173b864d3ec441af4c135437af313b5b56",
+        "size": 325153,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/daw-mackie-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). Bank / Track (dial) is now Bank / Track Scroll (id `bank-scroll`); place it again on tiles that used the old one.",
   "setup": true,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "daw-mackie-v1.1.0",
+      "released": "2026-11-29T10:56:02Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "daw-mackie-v1.0.1",
@@ -386,6 +393,41 @@
       "step": 1,
       "unit": "%"
     },
+    "fader-dial": {
+      "type": "dial",
+      "label": "Fader (dial)",
+      "icon": "sliders-vertical",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "strip",
+          "type": "select",
+          "label": "Strip",
+          "default": "1",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "master"
+          ]
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "2"
+        }
+      ]
+    },
     "vpot": {
       "type": "slider",
       "label": "V-Pot",
@@ -424,6 +466,40 @@
       "step": 1,
       "unit": null
     },
+    "vpot-dial": {
+      "type": "dial",
+      "label": "V-Pot (dial)",
+      "icon": "circle-gauge",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "strip",
+          "type": "select",
+          "label": "Strip",
+          "default": "1",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Ticks per step",
+          "default": "1"
+        }
+      ]
+    },
     "jog": {
       "type": "slider",
       "label": "Jog Wheel",
@@ -445,6 +521,24 @@
       "max": 100,
       "step": 1,
       "unit": null
+    },
+    "jog-dial": {
+      "type": "dial",
+      "label": "Jog Wheel (dial)",
+      "icon": "disc-3",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Ticks per step",
+          "default": "1"
+        }
+      ]
     },
     "bank": {
       "type": "button",
@@ -470,9 +564,9 @@
         }
       ]
     },
-    "bank-dial": {
+    "bank-scroll": {
       "type": "slider",
-      "label": "Bank / Track (dial)",
+      "label": "Bank / Track Scroll",
       "icon": "arrow-right-left",
       "platforms": [
         "linux",
@@ -495,6 +589,28 @@
       "max": 100,
       "step": 1,
       "unit": null
+    },
+    "bank-scroll-dial": {
+      "type": "dial",
+      "label": "Bank / Track Scroll (dial)",
+      "icon": "arrow-right-left",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "by",
+          "type": "select",
+          "label": "Turn moves by",
+          "default": "channel",
+          "options": [
+            "channel",
+            "bank"
+          ]
+        }
+      ]
     },
     "button": {
       "type": "hold",

@@ -4,35 +4,42 @@
   "name": "Now Playing",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.1.1",
-    "released": "2026-11-25T05:30:02Z",
+    "version": "1.2.0",
+    "released": "2026-11-29T10:56:51Z",
     "platforms": {
       "linux": {
         "id": "now-playing-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.1.1/now-playing_linux_1.1.1.knobdeck",
-        "sha256": "e7ee2975122c48b4845be22f3ffb92b27f19265697def56c173e796cd01f8bd4",
-        "size": 1717267,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.2.0/now-playing_linux_1.2.0.knobdeck",
+        "sha256": "aafe458c0ba8ed823dae902b77718b766c6cbad06fb4ff1b3d94e288f8ad8159",
+        "size": 1727756,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/now-playing-linux/readme.md"
       },
       "macos": {
         "id": "now-playing-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.1.1/now-playing_macos_1.1.1.knobdeck",
-        "sha256": "9869d6dcb9e70f92afe6efb58f4cf46376ab8a8a9f32abf58e5cd310e4338cf8",
-        "size": 2239735,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.2.0/now-playing_macos_1.2.0.knobdeck",
+        "sha256": "c62a485cdef27c051874f1d34697a2635e6f9c1da6b2e2ac4010663394405e16",
+        "size": 2249898,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/now-playing-macos/readme.md"
       },
       "windows": {
         "id": "now-playing-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.1.1/now-playing_windows_1.1.1.knobdeck",
-        "sha256": "e6b1ce827c7679d1e94b54e07030c3a088c9e38531011512d2014c98d46d4f93",
-        "size": 1071590,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/now-playing-v1.2.0/now-playing_windows_1.2.0.knobdeck",
+        "sha256": "e68f3665d2d0539682eedac4cc8e42e587e88728503b2d414a07f55da51e7060",
+        "size": 1076372,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/now-playing-windows/readme.md"
       }
     }
   },
-  "changelog": "- The tile shows the cover when there is one and otherwise your own icon for the action, not a built-in disc or pause icon.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step, a press plays or pauses).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.2.0",
+      "tag": "now-playing-v1.2.0",
+      "released": "2026-11-29T10:56:51Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.1.1",
       "tag": "now-playing-v1.1.1",
@@ -186,6 +193,30 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "position-dial": {
+      "type": "dial",
+      "label": "Position (dial)",
+      "icon": "fast-forward",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "player",
+          "type": "select",
+          "label": "Player",
+          "default": "__auto__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Seconds per dial step",
+          "default": "5"
+        }
+      ]
     },
     "players-wheel": {
       "type": "wheel",

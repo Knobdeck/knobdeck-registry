@@ -4,35 +4,42 @@
   "name": "Text to Speech",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:32:35Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:57:12Z",
     "platforms": {
       "linux": {
         "id": "text-to-speech-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.0.1/text-to-speech_linux_1.0.1.knobdeck",
-        "sha256": "ec9e5d32f53464b638042601b303c405f39f34a8d6adf27d6631cfae911234d0",
-        "size": 977150,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.1.0/text-to-speech_linux_1.1.0.knobdeck",
+        "sha256": "e75b18656bbf40274314d4bd13fa31cf91d75a833fa23b08850e8f7f2ffeb003",
+        "size": 984523,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/text-to-speech-linux/readme.md"
       },
       "macos": {
         "id": "text-to-speech-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.0.1/text-to-speech_macos_1.0.1.knobdeck",
-        "sha256": "ccf6bc250e57946f20f020638b0544a71eb8abbc4cd47094402abe31b384ca3d",
-        "size": 699047,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.1.0/text-to-speech_macos_1.1.0.knobdeck",
+        "sha256": "337c4aa091faee6300ba50eef5e58f0c0496db4087b7e1eccccdf5e23c8970f1",
+        "size": 709666,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/text-to-speech-macos/readme.md"
       },
       "windows": {
         "id": "text-to-speech-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.0.1/text-to-speech_windows_1.0.1.knobdeck",
-        "sha256": "6d92e4831b89c025fc07ab62e07d113bb17cb57306a9210a5bf0ac9b94e5d368",
-        "size": 299546,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/text-to-speech-v1.1.0/text-to-speech_windows_1.1.0.knobdeck",
+        "sha256": "19d91901dcbffdedf41e7941862f058a6711090585e68739367617564f8d08cc",
+        "size": 304980,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/text-to-speech-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": false,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "text-to-speech-v1.1.0",
+      "released": "2026-11-29T10:57:12Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "text-to-speech-v1.0.1",
@@ -157,6 +164,24 @@
       "step": 1,
       "unit": "%"
     },
+    "rate-dial": {
+      "type": "dial",
+      "label": "Speech Rate (dial)",
+      "icon": "gauge",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "10"
+        }
+      ]
+    },
     "volume": {
       "type": "slider",
       "label": "Speech Volume",
@@ -178,6 +203,24 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "volume-dial": {
+      "type": "dial",
+      "label": "Speech Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     }
   },
   "companions": []

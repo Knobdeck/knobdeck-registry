@@ -4,35 +4,42 @@
   "name": "REAPER",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:32:09Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:57:00Z",
     "platforms": {
       "linux": {
         "id": "reaper-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.0.1/reaper_linux_1.0.1.knobdeck",
-        "sha256": "259a5f9a3a100165420096f1adf6ee56e2dad6a8ce91872a421d8522f2760fe9",
-        "size": 2879652,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.1.0/reaper_linux_1.1.0.knobdeck",
+        "sha256": "a6b82a76917ece3fdb41d413c90d57bc394462f518145099f16de749b58f4850",
+        "size": 2889822,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/reaper-linux/readme.md"
       },
       "macos": {
         "id": "reaper-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.0.1/reaper_macos_1.0.1.knobdeck",
-        "sha256": "66c0cee0d0e272876f9fa552f1bb34a54c5300b01e6bffbb9c66ee664fdc7599",
-        "size": 3522851,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.1.0/reaper_macos_1.1.0.knobdeck",
+        "sha256": "492122c7b147fccbc9d29f0ab829b37d88467dd394973e2822231b47383fd18c",
+        "size": 3529474,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/reaper-macos/readme.md"
       },
       "windows": {
         "id": "reaper-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.0.1/reaper_windows_1.0.1.knobdeck",
-        "sha256": "5a21606b386f4c4eb21d24ba7ecba51f557ebc6bca001d9908d7bc6c40c1f7cc",
-        "size": 1673826,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/reaper-v1.1.0/reaper_windows_1.1.0.knobdeck",
+        "sha256": "a03609f550bba716e6c7c36b92807665c9f05d54b973115e8151ae339b094bf6",
+        "size": 1678080,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/reaper-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step). Select Track (dial) is now Select Track; place it again on tiles that used the old one.",
   "setup": true,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "reaper-v1.1.0",
+      "released": "2026-11-29T10:57:00Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "reaper-v1.0.1",
@@ -313,6 +320,30 @@
       "step": 0.1,
       "unit": "dB"
     },
+    "track-volume-dial": {
+      "type": "dial",
+      "label": "Track Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "track",
+          "type": "select",
+          "label": "Track",
+          "default": "selected"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (dB)",
+          "default": "1"
+        }
+      ]
+    },
     "track-pan": {
       "type": "slider",
       "label": "Track Pan",
@@ -340,6 +371,30 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "track-pan-dial": {
+      "type": "dial",
+      "label": "Track Pan (dial)",
+      "icon": "move-horizontal",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "track",
+          "type": "select",
+          "label": "Track",
+          "default": "selected"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "mute": {
       "type": "toggle",
@@ -444,7 +499,7 @@
     },
     "select-track": {
       "type": "slider",
-      "label": "Select Track (dial)",
+      "label": "Select Track",
       "icon": "list-music",
       "platforms": [
         "linux",
@@ -456,6 +511,17 @@
       "max": 256,
       "step": 1,
       "unit": null
+    },
+    "select-track-dial": {
+      "type": "dial",
+      "label": "Select Track (dial)",
+      "icon": "list-music",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": []
     }
   },
   "companions": []

@@ -4,35 +4,42 @@
   "name": "Discord",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.3.0",
-    "released": "2026-11-17T14:20:24Z",
+    "version": "1.4.0",
+    "released": "2026-11-29T10:56:05Z",
     "platforms": {
       "linux": {
         "id": "discord-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.3.0/discord_linux_1.3.0.knobdeck",
-        "sha256": "204ab62191dc0f4d9b5d6288d605f87699bb8833c1d33dde0efc49c24f217778",
-        "size": 2463339,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_linux_1.4.0.knobdeck",
+        "sha256": "0af18aec3224ac778b0625a55a20307e4b2646040f6b0f4910563f5dd0ee8286",
+        "size": 2470986,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/discord-linux/readme.md"
       },
       "macos": {
         "id": "discord-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.3.0/discord_macos_1.3.0.knobdeck",
-        "sha256": "7e6e833b8a40463053cb35c1bed4bf6fd3aa49956e824b2ca6d0378c9df04578",
-        "size": 3631780,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_macos_1.4.0.knobdeck",
+        "sha256": "dbb25fe0562530ed0c63eef52186a1162b7b9688b041f9b2f325a664ce1846fe",
+        "size": 3640958,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/discord-macos/readme.md"
       },
       "windows": {
         "id": "discord-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.3.0/discord_windows_1.3.0.knobdeck",
-        "sha256": "de195be5f3674b096ea76f3c3176974bfd285a6493c38cbf38d55e7bbfa07898",
-        "size": 1726788,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/discord-v1.4.0/discord_windows_1.4.0.knobdeck",
+        "sha256": "f74a61ffac09319c980cda873fc7394b15789e79e28fcff589282ae6135af2c0",
+        "size": 1731117,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/discord-windows/readme.md"
       }
     }
   },
-  "changelog": "Discord 1.3.0 for linux, macos, windows.",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": true,
   "versions": [
+    {
+      "version": "1.4.0",
+      "tag": "discord-v1.4.0",
+      "released": "2026-11-29T10:56:05Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.3.0",
       "tag": "discord-v1.3.0",
@@ -389,6 +396,17 @@
       "max": 200,
       "step": 1,
       "unit": "%"
+    },
+    "output-volume-dial": {
+      "type": "dial",
+      "label": "Output Volume (dial)",
+      "icon": "volume-2",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": []
     },
     "user-volume-control": {
       "type": "button",

@@ -4,35 +4,42 @@
   "name": "LIFX",
   "repository": "https://github.com/Knobdeck/knobdeck-plugins",
   "latest": {
-    "version": "1.0.1",
-    "released": "2026-11-19T13:31:39Z",
+    "version": "1.1.0",
+    "released": "2026-11-29T10:56:27Z",
     "platforms": {
       "linux": {
         "id": "lifx-linux",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.0.1/lifx_linux_1.0.1.knobdeck",
-        "sha256": "0b9a70de20c1fd4d457e91c6a6fb76dcd74cedc6ce4da919aaeff9ce40ad224f",
-        "size": 491264,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.1.0/lifx_linux_1.1.0.knobdeck",
+        "sha256": "722d715a5adccce4917f28169ab5a1ae8191d18b75d5662562651f009aa18126",
+        "size": 497216,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/lifx-linux/readme.md"
       },
       "macos": {
         "id": "lifx-macos",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.0.1/lifx_macos_1.0.1.knobdeck",
-        "sha256": "6014fb1ad8002b2b82c8743920f1dfc09c1ad93512066230a23f31758217929c",
-        "size": 894399,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.1.0/lifx_macos_1.1.0.knobdeck",
+        "sha256": "7f71d20f84a0f34331fd9c0d26a7d9c82f22ff98bc8ab839228104f7b99d7ead",
+        "size": 904454,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/lifx-macos/readme.md"
       },
       "windows": {
         "id": "lifx-windows",
-        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.0.1/lifx_windows_1.0.1.knobdeck",
-        "sha256": "44b986a06a74054ea264232b5609c65e4c40b11165cd984996d122a878b3fc3e",
-        "size": 318084,
+        "url": "https://github.com/Knobdeck/knobdeck-plugins/releases/download/lifx-v1.1.0/lifx_windows_1.1.0.knobdeck",
+        "sha256": "f621738eaada3cc04976051f21d6fbc2ac2af50fbfb1fe14235830a41330d059",
+        "size": 323667,
         "readmeUrl": "https://app.knobdeck.harshalkudale.com/plugins/lifx-windows/readme.md"
       }
     }
   },
-  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
   "setup": true,
   "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "lifx-v1.1.0",
+      "released": "2026-11-29T10:56:27Z",
+      "yanked": false,
+      "reason": null
+    },
     {
       "version": "1.0.1",
       "tag": "lifx-v1.0.1",
@@ -107,6 +114,30 @@
       "step": 1,
       "unit": "%"
     },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Brightness (dial)",
+      "icon": "sun",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "light",
+          "type": "select",
+          "label": "Light",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
+    },
     "set-brightness": {
       "type": "button",
       "label": "Set Brightness",
@@ -158,6 +189,30 @@
       "max": 9000,
       "step": 100,
       "unit": "K"
+    },
+    "temperature-dial": {
+      "type": "dial",
+      "label": "Color Temperature (dial)",
+      "icon": "thermometer",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "light",
+          "type": "select",
+          "label": "Light",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (K)",
+          "default": "100"
+        }
+      ]
     },
     "set-temperature": {
       "type": "button",
@@ -211,6 +266,30 @@
       "step": 1,
       "unit": "°"
     },
+    "hue-dial": {
+      "type": "dial",
+      "label": "Hue (dial)",
+      "icon": "palette",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "light",
+          "type": "select",
+          "label": "Light",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (°)",
+          "default": "10"
+        }
+      ]
+    },
     "saturation": {
       "type": "slider",
       "label": "Saturation",
@@ -238,6 +317,30 @@
       "max": 100,
       "step": 1,
       "unit": "%"
+    },
+    "saturation-dial": {
+      "type": "dial",
+      "label": "Saturation (dial)",
+      "icon": "droplet",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "inputs": [
+        {
+          "key": "light",
+          "type": "select",
+          "label": "Light",
+          "default": "__all__"
+        },
+        {
+          "key": "step",
+          "type": "text",
+          "label": "Step (%)",
+          "default": "5"
+        }
+      ]
     },
     "set-color": {
       "type": "button",
