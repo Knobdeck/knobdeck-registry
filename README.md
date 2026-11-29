@@ -12,7 +12,7 @@ updates never redeploy checkout or licensing.
 | `/v2/companions.json`, `/v2/themes.json` | Companion store links and versions; theme registry |
 | `/plugins/registry.json` | v1 plugin registry, generated from the catalog (older apps, website `/plugins`) |
 | `/plugins/<id>/readme.md` | Plugin readmes, the registries' `readmeUrl` |
-| `/themes/registry.json` | Dial theme registry |
+| `/themes/registry.json` | Overlay theme registry |
 | `/profiles/registry.json`, `/profiles/<id>/profile.json` | Profile registry (Get Profiles in the app), served from `knobdeck-profiles` master by the Worker, cached 5 minutes |
 | `POST /api/google/token` | OAuth token form (`authorization_code` with PKCE, or `refresh_token`) → Google tokens for the YouTube plugin; holds the client secret |
 
